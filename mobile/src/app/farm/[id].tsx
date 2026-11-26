@@ -1,0 +1,70 @@
+import { useState } from "react";
+import Feather from "@expo/vector-icons/Feather";
+import { grassFedInfo } from "../../lib/grass-fed";
+import { hasOrganicProducts, organicNote } from "../../lib/organic";
+import { OrganicBadge } from "../../components/OrganicBadge";
+import { FarmGallery } from "../../components/FarmGallery";
+import { ScrollView, View, Alert, Linking, Platform, Pressable } from "react-native";
+import { useLocalSearchParams, router } from "expo-router";
+import { Copy, Heading, Button, DataStatus, page } from "../../components/ui";
+import { useFarms } from "../../lib/data";
+import { theme as t } from "../../lib/theme";
+const days = ["Mandag", "Tirsdag", "Onsdag", "Torsdag", "Fredag", "Lørdag", "Søndag"];
+export default function Detail() {
+  const { id } = useLocalSearchParams<{ id: string }>();
+  const { farms, loading, error } = useFarms();
+  const [expandedHoursFor, setExpandedHoursFor] = useState<string | null>(null);
+  const hoursExpanded = expandedHoursFor === id;
+  const farm = farms.find(f => f.id === id);
+  async function open(url: string) {
+    try { await Linking.openURL(url); } catch { Alert.alert("Linket kunne ikke åbnes", "Prøv igen fra din telefon eller browser."); }
+  }
+  if (loading || error) return <View style={page}><DataStatus /></View>;
+  if (!farm) return <View style={[page, { padding: 24, gap: 18 }]}><Heading>Butikken findes ikke</Heading><Button label="Til oversigten" onPress={() => router.replace("/")} /></View>;
+  const grassFed = grassFedInfo(farm);
+  const address = [farm.address, farm.postal_code, farm.city].filter(Boolean).join(", ");
+  const destination = farm.id === "den-lille-mark" ? `${farm.latitude},${farm.longitude}` : address;
+  const images = [...(farm.farm_images ?? [])].sort((a,b) => a.sort_order - b.sort_order);
+  return <ScrollView style={page} contentContainerStyle={{ padding: 24, paddingBottom: 50, gap: 22 }}>
+    <Heading>{farm.name} {hasOrganicProducts(farm) && <OrganicBadge />}</Heading>
+    <FarmGallery key={farm.id} images={images} />
+    <Copy style={{ fontSize: 17, lineHeight: 27 }}>{farm.description}</Copy>
+    {organicNote(farm) && <Copy style={{ fontSize: 13, color: t.muted }}>{organicNote(farm)}</Copy>}
+    {grassFed && <View style={{ gap: 6 }}>
+      <Copy style={{ fontFamily: t.bold }}>Græsfodret</Copy>
+      <Copy style={{ fontSize: 13, lineHeight: 20, color: t.muted }}>{grassFed.note}</Copy>
+      <Button label="Læs hos producenten ↗" onPress={() => open(grassFed.source_url)} quiet />
+    </View>}
+    {!!address && <View style={{ padding: 20, backgroundColor: t.soft, borderRadius: 16, gap: 12 }}>
+      <Copy style={{ fontFamily: t.bold, textAlign: "center" }}>Adresse</Copy><Copy style={{ textAlign: "center" }}>{farm.address}{"\n"}{[farm.postal_code, farm.city].filter(Boolean).join(" ")}</Copy>
+      <Button label="Vis vej" onPress={() => open(Platform.OS === "ios" ? "https://maps.apple.com/?daddr=" + encodeURIComponent(destination) : "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(destination))} />
+    </View>}
+    <View style={{ gap: 10 }}>
+      {!!farm.phone && <Button label={"Ring · " + farm.phone} onPress={() => open("tel:" + (farm.phone!.startsWith("+") ? farm.phone : "+45" + farm.phone))} quiet />}
+      {!!farm.website_url && <Button label="Besøg hjemmeside ↗" onPress={() => open(farm.website_url!)} quiet />}
+      {!!farm.facebook_url && <Button label="Se på Facebook ↗" onPress={() => open(farm.facebook_url!)} quiet />}
+    </View>
+    <View style={{ gap: 12, borderTopWidth: 1, borderColor: t.line, paddingTop: 24 }}>
+      <Pressable accessibilityRole="button" accessibilityLabel="Åbningstider" accessibilityState={{ expanded: hoursExpanded }}
+        onPress={() => setExpandedHoursFor(hoursExpanded ? null : id)}
+        style={({ pressed }) => ({ minHeight: 48, flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: 16, opacity: pressed ? .65 : 1 })}>
+        <Copy style={{ fontFamily: t.heading, fontSize: 28, lineHeight: 34 }}>Åbningstider</Copy>
+        <Feather name={hoursExpanded ? "chevron-up" : "chevron-down"} size={22} color={t.forest} />
+      </Pressable>
+      {hoursExpanded && <View style={{ gap: 12 }}>
+      {farm.farm_opening_hours?.length ? days.map((day, i) => {
+        const hours = farm.farm_opening_hours?.find(h => h.weekday === i + 1);
+        const value = !hours ? "Ikke oplyst" : hours.status === "closed" ? "Lukket" : hours.status === "appointment" ? "Efter aftale" : hours.status === "all_day" ? "Døgnåbent" : hours.periods.map(p => p.opens + "–" + p.closes).join(", ");
+        return <View key={day} style={{ flexDirection: "row", justifyContent: "space-between", gap: 16 }}><Copy>{day}</Copy><Copy style={{ flexShrink: 1, textAlign: "right" }}>{value}</Copy></View>;
+      }) : !farm.opening_hours_note ? <Copy>Vi har endnu ikke registreret åbningstider for dette sted.</Copy> : null}
+      {!!farm.opening_hours_note && <Copy>{farm.opening_hours_note}</Copy>}
+      {(!!farm.farm_opening_hours?.length || !!farm.opening_hours_note) && !!farm.opening_hours_source_name && <Copy style={{ color: t.muted, fontSize: 13 }}>
+        Ifølge {farm.opening_hours_source_name}{farm.opening_hours_checked_at ? " · Kontrolleret " + farm.opening_hours_checked_at.split("-").reverse().join(".") : ""}
+      </Copy>}
+      {(!!farm.farm_opening_hours?.length || !!farm.opening_hours_note) && !!farm.opening_hours_source_url && /^https?:\/\//.test(farm.opening_hours_source_url) &&
+        <Button label="Se kilden til åbningstider ↗" onPress={() => open(farm.opening_hours_source_url!)} quiet />}
+      <Copy style={{ color: t.muted, fontSize: 13 }}>Kontakt butikken før dit besøg for at bekræfte åbningstider og udvalg.</Copy>
+      </View>}
+    </View>
+  </ScrollView>;
+}

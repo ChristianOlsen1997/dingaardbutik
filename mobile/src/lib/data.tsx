@@ -1,0 +1,69 @@
+import descriptions from "../../../shared/production/reviewed-descriptions.json";
+import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import type { Farm, FarmImage, FarmOpeningDay } from "../../../shared/types/farm";
+export type AppFarmImage = FarmImage & { local_source?: number; thumbnail_source?: number };
+export type AppFarm = Farm & { farm_images?: AppFarmImage[]; farm_opening_hours?: FarmOpeningDay[] };
+const url = process.env.EXPO_PUBLIC_SUPABASE_URL;
+const key = process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
+export const localData = !url && !key;
+async function loadFarms(): Promise<AppFarm[]> {
+  if (url || key) {
+    if (!url || !key) throw new Error("Supabase-forbindelsen er ikke færdigkonfigureret.");
+    const all: AppFarm[] = [];
+    for (let offset = 0; ; offset += 500) {
+      const response = await fetch(url.replace(/\/$/, "") + "/rest/v1/farms?select=*,farm_images(*),farm_opening_hours(*)&published=eq.true&order=id&limit=500&offset=" + offset,
+        { headers: { apikey: key }, signal: AbortSignal.timeout(15000) });
+      if (!response.ok) throw new Error("Butikkerne kunne ikke hentes. Prøv igen om lidt.");
+      const page: AppFarm[] = await response.json();
+      if (!Array.isArray(page) || page.some(f => typeof f.id !== "string" || typeof f.name !== "string")) throw new Error("Butiksdata har et uventet format.");
+      all.push(...page);
+      if (page.length < 500) break;
+    }
+    return all;
+  }
+  if (__DEV__) {
+    // Metro cannot lazy-load files outside its app root; keep this require development-only.
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const { locations } = require("../../../src/data/locations") as typeof import("../../../src/data/locations");
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const { onlineShops } = require("../../../src/data/online-shops") as typeof import("../../../src/data/online-shops");
+    return [...locations, ...onlineShops].map(entry => {
+      const physical = entry.kind !== "webshop" ? entry : null;
+      const host = entry.website ? new URL(entry.website).hostname : "";
+      const facebook = /(^|\.)(facebook\.com|fb\.com|fb\.me)$/.test(host);
+      return {
+        id: entry.id, name: entry.name, description: entry.description, kind: physical ? "farm" : "webshop",
+        region_id: physical?.region ?? null, address: physical?.address ?? null,
+        postal_code: physical?.postalCode ?? null, city: physical?.city ?? null,
+        latitude: physical?.coordinates.latitude ?? null, longitude: physical?.coordinates.longitude ?? null,
+        phone: entry.phone ?? null, website_url: facebook ? null : entry.website ?? null,
+        facebook_url: facebook ? entry.website ?? null : null, source_url: entry.source ?? null,
+        legacy_map_position: physical?.mapPosition ?? null, opening_hours_note: null,
+        timezone: "Europe/Copenhagen", published: true,
+      };
+    });
+  }
+  throw new Error("Appen mangler forbindelse til butiksdatabasen.");
+}
+type Data = { organicOnly: boolean; setOrganicOnly: (value: boolean) => void; farms: AppFarm[]; loading: boolean; error: string | null; reload: () => void };
+const Context = createContext<Data>({ organicOnly: false, setOrganicOnly: () => {}, farms: [], loading: true, error: null, reload: () => {} });
+export function FarmProvider({ children }: { children: ReactNode }) {
+  const [organicOnly, setOrganicOnly] = useState(false);
+  const [farms, setFarms] = useState<AppFarm[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [attempt, setAttempt] = useState(0);
+  useEffect(() => {
+    let active = true;
+
+    loadFarms().then(loaded => {
+      const overrides: Record<string, string> = descriptions;
+      const data = loaded.map(farm => overrides[farm.id] ? { ...farm, description: overrides[farm.id] } : farm);
+      if (active) { setFarms(data); setError(null); } })
+      .catch(e => { if (active) setError(e instanceof Error ? e.message : "Der opstod en fejl."); })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
+  }, [attempt]);
+  return <Context.Provider value={{ organicOnly, setOrganicOnly, farms, loading, error, reload: () => { setLoading(true); setError(null); setAttempt(n => n + 1); } }}>{children}</Context.Provider>;
+}
+export const useFarms = () => useContext(Context);
