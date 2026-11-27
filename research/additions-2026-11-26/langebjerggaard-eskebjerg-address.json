@@ -1,0 +1,81 @@
+{
+  "id_lokalid": "0a3f5082-74df-32b8-e044-0003ba298018",
+  "husnummertekst": "66",
+  "adgangsadressebetegnelse": "Alleshavevej 66, 4593 Eskebjerg",
+  "vejnavn": "Alleshavevej",
+  "status": "3",
+  "virkningfra": "2020-09-03T10:57:55.824Z",
+  "virkningtil": null,
+  "registreringfra": "2020-09-03T10:57:55.824Z",
+  "registreringtil": null,
+  "adgangspunkt": {
+    "id_lokalid": "0a3f5082-74df-32b8-e044-0003ba298018",
+    "status": "8",
+    "virkningfra": "2011-10-04T12:30:14.277+00:00",
+    "virkningtil": null,
+    "registreringfra": "2018-05-03T16:58:34+00:00",
+    "registreringtil": null,
+    "geometri": {
+      "type": "Point",
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:25832"
+        }
+      },
+      "coordinates": [
+        639163.47,
+        6178295.09
+      ]
+    },
+    "koordinater": {
+      "x": 639163.47,
+      "y": 6178295.09
+    }
+  },
+  "postnummer": {
+    "id_lokalid": "f6c5d364-bd44-4557-b3c1-799df1488106",
+    "navn": "Eskebjerg",
+    "postnr": "4593",
+    "status": "3",
+    "virkningfra": "2023-03-24T14:03:44.863001+00:00",
+    "virkningtil": null,
+    "registreringfra": "2023-03-24T14:03:44.863001+00:00",
+    "registreringtil": null
+  },
+  "navngivenvej": {
+    "id_lokalid": "887cb2a4-2f9c-495c-a2a8-ce0b2505774f",
+    "vejnavn": "Alleshavevej",
+    "virkningfra": "2022-11-13T07:06:42.008477+00:00",
+    "virkningtil": null,
+    "registreringfra": "2022-11-13T07:06:42.008477+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejkommunedel": {
+    "id_lokalid": "5ca35fc4-4eae-11e8-93fd-066cff24d637",
+    "kommune": "0326",
+    "vejkode": "0031",
+    "navngivenvej": "887cb2a4-2f9c-495c-a2a8-ce0b2505774f",
+    "virkningfra": "2022-11-13T07:06:42.008477+00:00",
+    "virkningtil": null,
+    "registreringfra": "2022-11-13T07:06:42.008477+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejpostnummer": {
+    "id_lokalid": "62af09e6-ec3f-4ab6-b675-41939dd9a57e",
+    "virkningfra": "2020-12-18T15:17:19.000774+00:00",
+    "virkningtil": null,
+    "registreringfra": "2020-12-18T15:17:19.000774+00:00",
+    "registreringtil": null
+  },
+  "supplerendebynavn": {
+    "id_lokalid": null,
+    "status": null,
+    "supplerendebynavn": null,
+    "navn": null,
+    "virkningfra": null,
+    "virkningtil": null,
+    "registreringfra": null,
+    "registreringtil": null
+  }
+}

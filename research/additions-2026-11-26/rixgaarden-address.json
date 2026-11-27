@@ -1,0 +1,81 @@
+{
+  "id_lokalid": "0a3f5094-8be9-32b8-e044-0003ba298018",
+  "husnummertekst": "9",
+  "adgangsadressebetegnelse": "Gjandrup Byvej 9, Gjandrup, 8920 Randers NV",
+  "vejnavn": "Gjandrup Byvej",
+  "status": "3",
+  "virkningfra": "2018-07-04T16:00:00.000Z",
+  "virkningtil": null,
+  "registreringfra": "2018-07-04T16:00:00.000Z",
+  "registreringtil": null,
+  "adgangspunkt": {
+    "id_lokalid": "0a3f5094-8be9-32b8-e044-0003ba298018",
+    "status": "8",
+    "virkningfra": "2015-12-25T05:52:21.133+00:00",
+    "virkningtil": null,
+    "registreringfra": "2018-05-03T16:58:34+00:00",
+    "registreringtil": null,
+    "geometri": {
+      "type": "Point",
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:25832"
+        }
+      },
+      "coordinates": [
+        554922.99,
+        6257154
+      ]
+    },
+    "koordinater": {
+      "x": 554922.99,
+      "y": 6257154
+    }
+  },
+  "postnummer": {
+    "id_lokalid": "cb2c2daa-c832-43ae-ad88-cec586e45a01",
+    "navn": "Randers NV",
+    "postnr": "8920",
+    "status": "3",
+    "virkningfra": "2023-03-24T18:47:41.196267+00:00",
+    "virkningtil": null,
+    "registreringfra": "2023-03-24T18:47:41.196267+00:00",
+    "registreringtil": null
+  },
+  "navngivenvej": {
+    "id_lokalid": "e3546dda-0e2a-4e20-9d23-8e00c9d8202e",
+    "vejnavn": "Gjandrup Byvej",
+    "virkningfra": "2024-03-21T04:20:21.478811+00:00",
+    "virkningtil": null,
+    "registreringfra": "2024-03-21T04:20:21.478811+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejkommunedel": {
+    "id_lokalid": "5cb8b30e-4eae-11e8-93fd-066cff24d637",
+    "kommune": "0730",
+    "vejkode": "0626",
+    "navngivenvej": "e3546dda-0e2a-4e20-9d23-8e00c9d8202e",
+    "virkningfra": "2020-10-12T14:03:08.281622+00:00",
+    "virkningtil": null,
+    "registreringfra": "2020-10-12T14:03:08.281622+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejpostnummer": {
+    "id_lokalid": "e37d7faa-6e9c-49b7-995c-9b8de9ea69b2",
+    "virkningfra": "2020-12-18T15:17:19.000774+00:00",
+    "virkningtil": null,
+    "registreringfra": "2020-12-18T15:17:19.000774+00:00",
+    "registreringtil": null
+  },
+  "supplerendebynavn": {
+    "id_lokalid": "5a8a6540-3d82-48a5-a964-7b39c69c2ec1",
+    "status": "3",
+    "supplerendebynavn": "698250",
+    "navn": "Gjandrup",
+    "virkningfra": "2023-03-24T17:04:14.576281+00:00",
+    "virkningtil": null,
+    "registreringfra": "2023-03-24T17:04:14.576281+00:00",
+    "registreringtil": null
+  }
+}

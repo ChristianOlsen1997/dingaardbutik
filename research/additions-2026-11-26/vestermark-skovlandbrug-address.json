@@ -1,0 +1,81 @@
+{
+  "id_lokalid": "0a3f509c-4dbe-32b8-e044-0003ba298018",
+  "husnummertekst": "81",
+  "adgangsadressebetegnelse": "Hammervej 81, 9381 Sulsted",
+  "vejnavn": "Hammervej",
+  "status": "3",
+  "virkningfra": "2023-04-14T11:29:20.998Z",
+  "virkningtil": null,
+  "registreringfra": "2023-04-14T11:29:20.998Z",
+  "registreringtil": null,
+  "adgangspunkt": {
+    "id_lokalid": "0a3f509c-4dbe-32b8-e044-0003ba298018",
+    "status": "8",
+    "virkningfra": "2012-11-13T13:18:08.61+00:00",
+    "virkningtil": null,
+    "registreringfra": "2018-05-03T16:58:34+00:00",
+    "registreringtil": null,
+    "geometri": {
+      "type": "Point",
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:25832"
+        }
+      },
+      "coordinates": [
+        562373.1,
+        6335078.23
+      ]
+    },
+    "koordinater": {
+      "x": 562373.1,
+      "y": 6335078.23
+    }
+  },
+  "postnummer": {
+    "id_lokalid": "3b723836-fa80-45bb-95dd-8847009ee518",
+    "navn": "Sulsted",
+    "postnr": "9381",
+    "status": "3",
+    "virkningfra": "2023-03-24T16:01:59.796335+00:00",
+    "virkningtil": null,
+    "registreringfra": "2023-03-24T16:01:59.796335+00:00",
+    "registreringtil": null
+  },
+  "navngivenvej": {
+    "id_lokalid": "2618446c-5ed8-42e6-ace1-2f1a9800fc19",
+    "vejnavn": "Hammervej",
+    "virkningfra": "1900-01-01T12:00:00+00:00",
+    "virkningtil": null,
+    "registreringfra": "2018-05-29T15:30:00.004005+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejkommunedel": {
+    "id_lokalid": "5cc3df7d-4eae-11e8-93fd-066cff24d637",
+    "kommune": "0851",
+    "vejkode": "2930",
+    "navngivenvej": "2618446c-5ed8-42e6-ace1-2f1a9800fc19",
+    "virkningfra": "1900-01-01T12:00:00+00:00",
+    "virkningtil": null,
+    "registreringfra": "2018-05-03T16:58:34+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejpostnummer": {
+    "id_lokalid": "635d6d50-e1c9-46c0-81d8-195d39aa9bb2",
+    "virkningfra": "2020-12-18T15:17:19.000774+00:00",
+    "virkningtil": null,
+    "registreringfra": "2020-12-18T15:17:19.000774+00:00",
+    "registreringtil": null
+  },
+  "supplerendebynavn": {
+    "id_lokalid": null,
+    "status": null,
+    "supplerendebynavn": null,
+    "navn": null,
+    "virkningfra": null,
+    "virkningtil": null,
+    "registreringfra": null,
+    "registreringtil": null
+  }
+}

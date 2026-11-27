@@ -1,0 +1,78 @@
+{
+  "krastrupsoegaard": [
+    {
+      "source_id": "31de9d97-dd1b-4a50-8afe-cc3201af19f3",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/krastrupsoegaard/gallery-03-1b202884f7e2-galleri.webp",
+      "caption": null,
+      "bytes": 132122
+    },
+    {
+      "source_id": "958bd5a2-11d5-4273-9322-0aa974540268",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/krastrupsoegaard/gallery-02-49dce46d8de9-galleri.webp",
+      "caption": null,
+      "bytes": 89860
+    },
+    {
+      "source_id": "38540495-c496-4776-9879-85396280fa5a",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/krastrupsoegaard/forside-ac0540908175-galleri.webp",
+      "caption": null,
+      "bytes": 72718
+    },
+    {
+      "source_id": "62a4a9f3-4fe9-4f4b-bb01-2ac8a1dc4c1f",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/krastrupsoegaard/gallery-01-e163685727e2-galleri.webp",
+      "caption": null,
+      "bytes": 112186
+    },
+    {
+      "source_id": "40f342cf-3278-4e49-b5f7-93fef9319e50",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/krastrupsoegaard/gallery-04-0fc7a09ab326-galleri.webp",
+      "caption": null,
+      "bytes": 71526
+    },
+    {
+      "source_id": "70f30ced-bae6-4fc9-bad3-00b2c96e05af",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/krastrupsoegaard/gallery-05-6e8080b5ee8a-galleri.webp",
+      "caption": null,
+      "bytes": 281734
+    }
+  ],
+  "rosenbeck": [
+    {
+      "source_id": "d6a24647-6f25-44c6-be1f-1cc0b7b5c71a",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/rosenbeck/forside-40451a5a6b10-galleri.webp",
+      "caption": null,
+      "bytes": 52314
+    },
+    {
+      "source_id": "7c70dc80-dcba-4482-8e05-6d6b711f855a",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/rosenbeck/gallery-01-3e0cee966e4c-galleri.webp",
+      "caption": null,
+      "bytes": 46472
+    },
+    {
+      "source_id": "1ba77e83-373f-45cb-badd-28749d008c7a",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/rosenbeck/gallery-02-456dab4097ff-galleri.webp",
+      "caption": null,
+      "bytes": 55560
+    },
+    {
+      "source_id": "f9ea2bde-35b0-4d94-b943-6fc90cf7b40a",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/rosenbeck/gallery-03-21786a9fd617-galleri.webp",
+      "caption": null,
+      "bytes": 108622
+    },
+    {
+      "source_id": "ceb8014e-d4df-4470-b6ff-3ff3d77cd81a",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/rosenbeck/gallery-04-215bcd3c3642-galleri.webp",
+      "caption": null,
+      "bytes": 201442
+    },
+    {
+      "source_id": "b2c20859-3ef8-4969-9616-7f27f0044eab",
+      "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/rosenbeck/gallery-05-d52e163fcadb-galleri.webp",
+      "caption": null,
+      "bytes": 102852
+    }
+  ]
+}

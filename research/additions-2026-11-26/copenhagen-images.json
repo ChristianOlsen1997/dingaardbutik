@@ -1,0 +1,42 @@
+[
+  {
+    "src": "/images/copenhagen-goat-milk/gaardbesoeg-1.webp",
+    "alt": "Geder på marken og en ged i en trillebør hos Copenhagen Goat Milk",
+    "width": 1200,
+    "height": 675,
+    "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/copenhagen-goat-milk/forside-ccdc42868d17-galleri.webp",
+    "source_id": "c123eb71-2ed6-4a09-a6ce-95562894cb6d",
+    "caption": null,
+    "bytes": 191432
+  },
+  {
+    "src": "/images/copenhagen-goat-milk/gaardbesoeg-2.webp",
+    "alt": "En mand blandt geder på marken hos Copenhagen Goat Milk",
+    "width": 1200,
+    "height": 675,
+    "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/copenhagen-goat-milk/gallery-01-24b697b0d346-galleri.webp",
+    "source_id": "cb2c3d6b-43cb-42bc-ae37-837baaeef6dc",
+    "caption": null,
+    "bytes": 193278
+  },
+  {
+    "src": "/images/copenhagen-goat-milk/gaardbesoeg-3.webp",
+    "alt": "Oste, yoghurt og mælk i gårdbutikkens køleskab",
+    "width": 1200,
+    "height": 675,
+    "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/copenhagen-goat-milk/gallery-02-640fc9bf1aa1-galleri.webp",
+    "source_id": "f2d6451a-1ff6-491c-a512-2e6c6fce0531",
+    "caption": null,
+    "bytes": 79736
+  },
+  {
+    "src": "/images/copenhagen-goat-milk/gaardbesoeg-4.webp",
+    "alt": "Gårdbutikken hos Copenhagen Goat Milk",
+    "width": 1200,
+    "height": 675,
+    "source_url": "https://twwybampjkjbqvdmyhgf.supabase.co/storage/v1/object/public/farm-images/copenhagen-goat-milk/gallery-03-94544d057c6b-galleri.webp",
+    "source_id": "bd79791c-2804-4cbe-bd9b-38a79ec62999",
+    "caption": null,
+    "bytes": 88312
+  }
+]

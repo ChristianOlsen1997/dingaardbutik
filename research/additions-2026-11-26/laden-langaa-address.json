@@ -1,0 +1,81 @@
+{
+  "id_lokalid": "0a3f5094-02f0-32b8-e044-0003ba298018",
+  "husnummertekst": "2",
+  "adgangsadressebetegnelse": "Højvangsvej 2, 8870 Langå",
+  "vejnavn": "Højvangsvej",
+  "status": "3",
+  "virkningfra": "2022-02-07T15:19:13.888Z",
+  "virkningtil": null,
+  "registreringfra": "2022-02-07T15:19:13.888Z",
+  "registreringtil": null,
+  "adgangspunkt": {
+    "id_lokalid": "0a3f5094-02f0-32b8-e044-0003ba298018",
+    "status": "8",
+    "virkningfra": "2015-12-24T14:31:05.75+00:00",
+    "virkningtil": null,
+    "registreringfra": "2018-05-03T16:58:34+00:00",
+    "registreringtil": null,
+    "geometri": {
+      "type": "Point",
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:25832"
+        }
+      },
+      "coordinates": [
+        553742,
+        6251055.99
+      ]
+    },
+    "koordinater": {
+      "x": 553742,
+      "y": 6251055.99
+    }
+  },
+  "postnummer": {
+    "id_lokalid": "78ff39f8-1532-417b-ad87-3540d271640b",
+    "navn": "Langå",
+    "postnr": "8870",
+    "status": "3",
+    "virkningfra": "2023-03-24T14:24:00.009764+00:00",
+    "virkningtil": null,
+    "registreringfra": "2023-03-24T14:24:00.009764+00:00",
+    "registreringtil": null
+  },
+  "navngivenvej": {
+    "id_lokalid": "4afbe6ca-4d78-46f7-a409-725e29b6b016",
+    "vejnavn": "Højvangsvej",
+    "virkningfra": "2021-01-13T17:01:16.724818+00:00",
+    "virkningtil": null,
+    "registreringfra": "2021-01-13T17:01:16.724818+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejkommunedel": {
+    "id_lokalid": "5cb8b3f4-4eae-11e8-93fd-066cff24d637",
+    "kommune": "0730",
+    "vejkode": "0911",
+    "navngivenvej": "4afbe6ca-4d78-46f7-a409-725e29b6b016",
+    "virkningfra": "2021-01-13T17:01:16.724818+00:00",
+    "virkningtil": null,
+    "registreringfra": "2021-01-13T17:01:16.724818+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejpostnummer": {
+    "id_lokalid": "6dda5b40-9101-4755-accb-48daa0ff875d",
+    "virkningfra": "2020-12-18T15:17:19.000774+00:00",
+    "virkningtil": null,
+    "registreringfra": "2020-12-18T15:17:19.000774+00:00",
+    "registreringtil": null
+  },
+  "supplerendebynavn": {
+    "id_lokalid": null,
+    "status": null,
+    "supplerendebynavn": null,
+    "navn": null,
+    "virkningfra": null,
+    "virkningtil": null,
+    "registreringfra": null,
+    "registreringtil": null
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "krastrupsoegaard": [
+    {
+      "src": "/images/krastrupsoegaard/gaardbillede-1.webp",
+      "alt": "Kvæg på græs hos Krastrupsøgaard",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/krastrupsoegaard/gaardbillede-2.webp",
+      "alt": "Inde i Krastrupsøgaards gårdbutik",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/krastrupsoegaard/gaardbillede-3.webp",
+      "alt": "Oksekødsudskæringer i gårdbutikken hos Krastrupsøgaard",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/krastrupsoegaard/gaardbillede-4.webp",
+      "alt": "Udvalg af kød i frysedisken hos Krastrupsøgaard",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/krastrupsoegaard/gaardbillede-5.webp",
+      "alt": "Krastrupsøgaards gårdbutik set udefra",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/krastrupsoegaard/gaardbillede-6.webp",
+      "alt": "Dronefoto af Krastrupsøgaard og markerne",
+      "width": 1200,
+      "height": 675
+    }
+  ],
+  "rosenbeck": [
+    {
+      "src": "/images/rosenbeck/gaardbillede-1.webp",
+      "alt": "Indgangen til Rosenbeck Frilandskøds gårdbutik",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/rosenbeck/gaardbillede-2.webp",
+      "alt": "Inde i gårdbutikken hos Rosenbeck Frilandskød",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/rosenbeck/gaardbillede-3.webp",
+      "alt": "Udskæring af kød hos Rosenbeck Frilandskød",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/rosenbeck/gaardbillede-4.webp",
+      "alt": "Grise på græs hos Rosenbeck Frilandskød",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/rosenbeck/gaardbillede-5.webp",
+      "alt": "Grise og en person på marken hos Rosenbeck Frilandskød",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/rosenbeck/gaardbillede-6.webp",
+      "alt": "Kvæg og en person på marken hos Rosenbeck Frilandskød",
+      "width": 1200,
+      "height": 675
+    }
+  ]
+}

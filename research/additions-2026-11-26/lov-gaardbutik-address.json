@@ -1,0 +1,81 @@
+{
+  "id_lokalid": "0a3f5085-3ab2-32b8-e044-0003ba298018",
+  "husnummertekst": "6",
+  "adgangsadressebetegnelse": "Østre Kærvej 6, Lov, 4700 Næstved",
+  "vejnavn": "Østre Kærvej",
+  "status": "3",
+  "virkningfra": "2024-03-06T11:04:32.660Z",
+  "virkningtil": null,
+  "registreringfra": "2024-03-06T11:04:32.660Z",
+  "registreringtil": null,
+  "adgangspunkt": {
+    "id_lokalid": "0a3f5085-3ab2-32b8-e044-0003ba298018",
+    "status": "8",
+    "virkningfra": "2011-03-28T09:08:42.65+00:00",
+    "virkningtil": null,
+    "registreringfra": "2018-05-03T16:58:34+00:00",
+    "registreringtil": null,
+    "geometri": {
+      "type": "Point",
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:25832"
+        }
+      },
+      "coordinates": [
+        681462.22,
+        6116688.79
+      ]
+    },
+    "koordinater": {
+      "x": 681462.22,
+      "y": 6116688.79
+    }
+  },
+  "postnummer": {
+    "id_lokalid": "aa2db801-c7c1-460c-a65d-d4482a984fb1",
+    "navn": "Næstved",
+    "postnr": "4700",
+    "status": "3",
+    "virkningfra": "2023-03-24T19:13:58.348568+00:00",
+    "virkningtil": null,
+    "registreringfra": "2023-03-24T19:13:58.348568+00:00",
+    "registreringtil": null
+  },
+  "navngivenvej": {
+    "id_lokalid": "02b779c3-1a7a-4fd6-811e-b5cdfe91b341",
+    "vejnavn": "Østre Kærvej",
+    "virkningfra": "1900-01-01T12:00:00+00:00",
+    "virkningtil": null,
+    "registreringfra": "2018-05-29T15:30:00.004005+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejkommunedel": {
+    "id_lokalid": "5ca70467-4eae-11e8-93fd-066cff24d637",
+    "kommune": "0370",
+    "vejkode": "2038",
+    "navngivenvej": "02b779c3-1a7a-4fd6-811e-b5cdfe91b341",
+    "virkningfra": "1900-01-01T12:00:00+00:00",
+    "virkningtil": null,
+    "registreringfra": "2018-05-03T16:58:34+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejpostnummer": {
+    "id_lokalid": "982e08eb-0ba4-4a8e-87da-21ce41d918a2",
+    "virkningfra": "2020-12-18T15:17:19.000774+00:00",
+    "virkningtil": null,
+    "registreringfra": "2020-12-18T15:17:19.000774+00:00",
+    "registreringtil": null
+  },
+  "supplerendebynavn": {
+    "id_lokalid": "e4017557-3ad6-4d99-9b5e-4722ff4ab55e",
+    "status": "3",
+    "supplerendebynavn": "671516",
+    "navn": "Lov",
+    "virkningfra": "2023-03-24T21:47:49.895223+00:00",
+    "virkningtil": null,
+    "registreringfra": "2023-03-24T21:47:49.895223+00:00",
+    "registreringtil": null
+  }
+}

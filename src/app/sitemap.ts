@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { regions } from "@/data/regions";
 import { siteUrl } from "@/data/site";
+import { locations } from "@/data/locations";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -8,5 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/privatliv` },
     { url: `${siteUrl}/kontakt` },
     ...regions.map((region) => ({ url: `${siteUrl}/gaardbutikker/${region.id}` })),
+    ...locations.map((farm) => ({ url: `${siteUrl}/gaardbutik/${farm.id}` })),
   ];
 }

@@ -1,0 +1,140 @@
+[
+  {
+    "id": "calendula-gaardbutik",
+    "name": "Calendula Gårdbutik",
+    "region": "syddanmark",
+    "address": "Snødevej 142",
+    "postalCode": "5953",
+    "city": "Tranekær",
+    "coordinates": {
+      "latitude": 55.08826253652538,
+      "longitude": 10.904739869110573
+    },
+    "mapPosition": {
+      "x": 407.5,
+      "y": 657.3
+    },
+    "description": "Gårdbutik i Snøde på Langeland med egne sæsongrøntsager og udvalgte fødevarer fra Langeland og Sydfyn, blandt andet kød fra lokale producenter.",
+    "source": "https://www.visitdenmark.dk/danmark/explore/calendula-gaardbutik-i-snoede-gdk1162293",
+    "phone": "53628898",
+    "website": "https://www.facebook.com/calendulapermakultur"
+  },
+  {
+    "id": "rixgaarden",
+    "name": "Rixgården Gårdbutik",
+    "region": "midtjylland",
+    "address": "Gjandrup Byvej 9",
+    "postalCode": "8920",
+    "city": "Randers NV",
+    "coordinates": {
+      "latitude": 56.455685181661096,
+      "longitude": 9.891158203962961
+    },
+    "mapPosition": {
+      "x": 277,
+      "y": 344.1
+    },
+    "description": "Gårdbutik ved Gjandrup nær Randers med æg, frugt og grønt. Kontakt butikken for aktuelt udvalg og åbningstider.",
+    "source": "https://akra.dk/producenter/rixgaarden/"
+  },
+  {
+    "id": "laden-langaa",
+    "name": "Laden Langå Gårdbutik",
+    "region": "midtjylland",
+    "address": "Højvangsvej 2",
+    "postalCode": "8870",
+    "city": "Langå",
+    "coordinates": {
+      "latitude": 56.401041121084646,
+      "longitude": 9.870745671606528
+    },
+    "mapPosition": {
+      "x": 274.3,
+      "y": 356.8
+    },
+    "description": "Gårdbutik på Højvangsvej i Langå med surdejsbrød og kager samt lokale produkter og håndværk. Se butikkens Facebook-side for det aktuelle udvalg og åbningstider.",
+    "source": "https://langaa.dk/langaas-nye-gaardbutik-er-et-tilloebsstykke/",
+    "website": "https://www.facebook.com/p/Laden-Lang%C3%A5-G%C3%A5rdbutik-61589205001997/"
+  },
+  {
+    "id": "lov-gaardbutik",
+    "name": "Lov Gårdbutik",
+    "region": "sjaelland",
+    "address": "Østre Kærvej 6",
+    "postalCode": "4700",
+    "city": "Næstved",
+    "coordinates": {
+      "latitude": 55.163491547558316,
+      "longitude": 11.848742800016401
+    },
+    "mapPosition": {
+      "x": 529.2,
+      "y": 640.3
+    },
+    "description": "Gårdbutik i Lov ved Næstved. Følg butikken på Facebook for aktuelt udvalg og åbningstider.",
+    "source": "https://www.krak.dk/lov%2Bg%C3%A5rdbutik%2Bn%C3%A6stved/305067162/firma",
+    "phone": "27246477",
+    "website": "https://www.facebook.com/p/Lov-G%C3%A5rdbutik-61595226936745/"
+  },
+  {
+    "id": "langebjerggaard-eskebjerg",
+    "name": "Langebjerggård",
+    "region": "sjaelland",
+    "address": "Alleshavevej 66",
+    "postalCode": "4593",
+    "city": "Eskebjerg",
+    "coordinates": {
+      "latitude": 55.730364258441014,
+      "longitude": 11.216133529194355
+    },
+    "mapPosition": {
+      "x": 447.7,
+      "y": 511.6
+    },
+    "description": "Gårdbutik ved Eskebjerg med æg, kylling, kaninkød, lammekød og røgvarer samt uld, strikkevarer, honning, øl og marmelade. Spørg gården om sæsonens udvalg.",
+    "source": "https://aabentlandbrug.dk/besoeg-en-gaardbutik/kort/langebjerggaard/",
+    "phone": "22969684",
+    "website": "https://langebjerggard.dk/"
+  },
+  {
+    "id": "by-nygaard",
+    "name": "by Nygaard",
+    "region": "sjaelland",
+    "address": "Basnæsvej 2",
+    "postalCode": "4230",
+    "city": "Skælskør",
+    "coordinates": {
+      "latitude": 55.232128361702266,
+      "longitude": 11.323785561428567
+    },
+    "mapPosition": {
+      "x": 461.5,
+      "y": 624.9
+    },
+    "description": "Gårdbutik nær Skælskør med salg af æg, ifølge ejerens henvendelse. På stedet er der også garnbutik med garn og tilbehør til strik, hækling og broderi.",
+    "source": "https://bynygaard.dk/",
+    "phone": "24487893",
+    "website": "https://bynygaard.dk/"
+  },
+  {
+    "id": "vestermark-skovlandbrug",
+    "name": "Vestermark Skovlandbrug",
+    "region": "nordjylland",
+    "address": "Hammervej 81",
+    "postalCode": "9381",
+    "city": "Sulsted",
+    "coordinates": {
+      "latitude": 57.15470086663873,
+      "longitude": 10.031058444397225
+    },
+    "mapPosition": {
+      "x": 295,
+      "y": 179.6
+    },
+    "description": "Vestermark Skovlandbrug ved Sulsted er et mangfoldigt skovlandbrug med vejbod og planteskole. I vejboden finder du sæsonens frugt, grøntsager og andre produkter fra egen produktion – blandt andet kartofler, jordbær, ærter, æbler, græskar, squash, æg og æblemost. Der er også mulighed for pluk-selv-blomster i sæsonen. Produktionen bygger på økologiske dyrkningsprincipper, men ikke alle varer er økologisk certificerede. I planteskolen produceres frugttræer og bærbuske, og der sælges desuden podede valnødde- og ægte kastanjetræer med afhentning efter aftale.",
+    "source": "https://skovlandbruget.dk/",
+    "phone": "60640626",
+    "website": "https://skovlandbruget.dk/",
+    "openingHoursNote": "Træer og planter afhentes efter aftale. Udvalget i vejboden varierer med sæsonen."
+  }
+]

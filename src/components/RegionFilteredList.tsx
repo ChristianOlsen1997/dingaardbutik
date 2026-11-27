@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import type { Location } from "@/types/locations";
 import { ProductionBadges, ProductionFilterProvider, ProductionFilters, useProductionFilters } from "./ProductionFilters";
 import { descriptionFor, productionNotes } from "../../shared/production";
@@ -8,7 +9,7 @@ function List({ locations }: { locations: Location[] }) {
  const matches = locations.filter(accepts);
  return <><ProductionFilters /><p role="status">{matches.length} gårdbutikker</p><div className="region-list">
  {matches.map(location => <article className="region-entry" key={location.id} id={location.id}>
-  <h2>{location.name} <ProductionBadges farm={location} /></h2><p>{descriptionFor(location)}</p>
+  <h2><Link href={`/gaardbutik/${location.id}`}>{location.name}</Link> <ProductionBadges farm={location} /></h2><p>{descriptionFor(location)}</p>
   {productionNotes(location).map((info, index) => <p className="travel-note" key={index}>{info.note} {info.source_url && <a href={info.source_url} target="_blank" rel="noreferrer">Se producentens oplysninger ↗</a>}</p>)}
   <address>{location.address}<br />{location.postalCode} {location.city}</address>
   {location.openingHoursNote && <p className="travel-note">{location.openingHoursNote} {location.source && <a href={location.source} target="_blank" rel="noreferrer">Se kilden ↗</a>}</p>}

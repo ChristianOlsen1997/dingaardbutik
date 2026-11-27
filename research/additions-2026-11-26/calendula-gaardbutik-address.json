@@ -1,0 +1,81 @@
+{
+  "id_lokalid": "0a3f508a-d17b-32b8-e044-0003ba298018",
+  "husnummertekst": "142",
+  "adgangsadressebetegnelse": "Snødevej 142, Snøde, 5953 Tranekær",
+  "vejnavn": "Snødevej",
+  "status": "3",
+  "virkningfra": "2025-09-15T23:05:56.077Z",
+  "virkningtil": null,
+  "registreringfra": "2025-09-15T23:05:56.077Z",
+  "registreringtil": null,
+  "adgangspunkt": {
+    "id_lokalid": "0a3f508a-d17b-32b8-e044-0003ba298018",
+    "status": "8",
+    "virkningfra": "2009-11-23T22:27:19+00:00",
+    "virkningtil": null,
+    "registreringfra": "2018-05-03T16:58:34+00:00",
+    "registreringtil": null,
+    "geometri": {
+      "type": "Point",
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:25832"
+        }
+      },
+      "coordinates": [
+        621568.09,
+        6106270.56
+      ]
+    },
+    "koordinater": {
+      "x": 621568.09,
+      "y": 6106270.56
+    }
+  },
+  "postnummer": {
+    "id_lokalid": "08f2fbbd-5f0c-4095-8b6d-131379e7bf1b",
+    "navn": "Tranekær",
+    "postnr": "5953",
+    "status": "3",
+    "virkningfra": "2023-03-24T16:14:07.128275+00:00",
+    "virkningtil": null,
+    "registreringfra": "2023-03-24T16:14:07.128275+00:00",
+    "registreringtil": null
+  },
+  "navngivenvej": {
+    "id_lokalid": "0a207ed5-57f6-4d76-84dd-77e73034d8c6",
+    "vejnavn": "Snødevej",
+    "virkningfra": "2025-09-15T23:05:56.07765+00:00",
+    "virkningtil": null,
+    "registreringfra": "2025-09-15T23:05:56.07765+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejkommunedel": {
+    "id_lokalid": "5cad09cd-4eae-11e8-93fd-066cff24d637",
+    "kommune": "0482",
+    "vejkode": "0684",
+    "navngivenvej": "0a207ed5-57f6-4d76-84dd-77e73034d8c6",
+    "virkningfra": "2025-09-15T23:05:56.07765+00:00",
+    "virkningtil": null,
+    "registreringfra": "2025-09-15T23:05:56.07765+00:00",
+    "registreringtil": null
+  },
+  "navngivenvejpostnummer": {
+    "id_lokalid": "4b254354-6604-4688-bffe-a6a6ed873a06",
+    "virkningfra": "2020-12-18T15:17:19.000774+00:00",
+    "virkningtil": null,
+    "registreringfra": "2020-12-18T15:17:19.000774+00:00",
+    "registreringtil": null
+  },
+  "supplerendebynavn": {
+    "id_lokalid": "5209558f-417c-4dda-803d-6976088cfbd4",
+    "status": "3",
+    "supplerendebynavn": "673782",
+    "navn": "Snøde",
+    "virkningfra": "2023-03-25T07:10:35.966039+00:00",
+    "virkningtil": null,
+    "registreringfra": "2023-03-25T07:10:35.966039+00:00",
+    "registreringtil": null
+  }
+}

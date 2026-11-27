@@ -9,12 +9,12 @@ const links = [
   { label: "Om", href: "#om" },
 ];
 
-export function Header() {
+export function Header({ homePage = true }: { homePage?: boolean }) {
   const [open, setOpen] = useState(false);
 
   return (
     <header className="site-header">
-      <a className={`wordmark ${styles.brand}`} href="#top" aria-label="dingårdbutik, gå til toppen">
+      <a className={`wordmark ${styles.brand}`} href={homePage ? '#top' : '/'} aria-label="dingårdbutik, gå til forsiden">
         <Image className={styles.logo} src="/brand-logo.png" alt="" width={40} height={40} />
         <span>dingårdbutik</span>
       </a>
@@ -26,7 +26,7 @@ export function Header() {
         {open ? "Luk" : "Menu"}
       </button>
       <nav id="site-nav" className={open ? "site-nav is-open" : "site-nav"} aria-label="Primær navigation">
-        {links.map((link) => <a key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</a>)}
+        {links.map((link) => <a key={link.href} href={`${homePage ? '' : '/'}${link.href}`} onClick={() => setOpen(false)}>{link.label}</a>)}
       </nav>
     </header>
   );

@@ -46,6 +46,10 @@ export function LocationSearch({ regionId, onLocationSelect, query, onQueryChang
           <span>Følg os på Instagram</span>
           <span aria-hidden="true">↗</span>
         </a>
+        <a className={styles.instagram} href="https://apps.apple.com/dk/app/id6829737371" target="_blank" rel="noopener noreferrer">
+          <Image src="/images/app-store-icon.webp" alt="" width={22} height={22} />
+          <span>Hent i App Store</span>
+        </a>
       </div>
       <p id={`${inputId}-status`} className="search-status" role="status">
         {searching ? `${resultLabel} fundet i ${scope}` : `Søg blandt ${resultLabel} i ${scope}.`}

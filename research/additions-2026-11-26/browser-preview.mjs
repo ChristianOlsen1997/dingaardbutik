@@ -1,0 +1,33 @@
+import { chromium } from 'playwright';
+import assert from 'node:assert/strict';
+const browser=await chromium.launch({channel:'msedge',headless:true});
+try {
+ const page=await browser.newPage({viewport:{width:1440,height:1100},deviceScaleFactor:1});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://localhost:3014/gaardbutik/vestermark-skovlandbrug');
+ const reject=page.getByRole('button',{name:'Afvis statistik',exact:true});
+ if(await reject.isVisible())await reject.click();
+ await page.locator('.location-gallery img').first().waitFor();
+ await page.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));});
+ assert.equal(await page.locator('.location-gallery img').count(),6);
+ await page.screenshot({path:'research/additions-2026-11-26/vestermark-desktop.png',fullPage:true});
+ await page.screenshot({path:'research/additions-2026-11-26/preview.png'});
+ await page.setViewportSize({width:390,height:844});
+ await page.screenshot({path:'research/additions-2026-11-26/vestermark-mobile.png',fullPage:true});
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Mobile horizontal overflow');
+ await page.goto('http://localhost:3014');
+ await page.getByRole('searchbox').fill('Vestermark');
+ await page.getByRole('button',{name:/Vestermark Skovlandbrug/}).click();
+ const detail=page.locator('#location-vestermark-skovlandbrug');
+ await detail.getByRole('link',{name:'Se gårdbutikkens profil'}).waitFor();
+ assert.equal(await detail.locator('img').count(),1);
+ await page.screenshot({path:'research/additions-2026-11-26/kort-mobile.png',fullPage:true});
+ await page.getByRole('searchbox').fill('Copenhagen');
+ await page.getByRole('button',{name:/Copenhagen Goat Milk/}).click();
+ assert.equal(await page.locator('#location-copenhagen-goat-milk').getByRole('link',{name:'Se vores besøg på Facebook'}).getAttribute('href'),'https://www.facebook.com/reel/2141817236694818');
+ await page.goto('http://localhost:3014/gaardbutik/krastrupsoegaard');
+ assert.equal(await page.getByRole('link',{name:'Se vores besøg på Facebook'}).getAttribute('href'),'https://www.facebook.com/reel/1474408214656370');
+ await page.screenshot({path:'research/additions-2026-11-26/video-mobile.png',fullPage:true});
+ assert.deepEqual(errors,[]);
+ console.log('Desktop/mobile gallery, search expansion, profile/video links and no browser errors: OK');
+} finally {await browser.close();}

@@ -1,0 +1,52 @@
+export type LocationImage = { src: string; alt: string; width: number; height: number };
+export type LocationMedia = { logo?: LocationImage; images?: LocationImage[]; videoUrl?: string; videoThumbnail?: LocationImage; facebook?: string; instagram?: string };
+const base = '/images/vestermark-skovlandbrug';
+export const locationMedia: Record<string, LocationMedia> = {
+  'rixgaarden': { instagram: 'https://www.instagram.com/rixgaarden/' },
+  'vestermark-skovlandbrug': {
+    logo: { src: `${base}/logo.webp`, alt: 'Vestermark Skovlandbrugs logo', width: 150, height: 84 },
+    images: [
+      { src: `${base}/skovlandbrug.webp`, alt: 'Rækker af unge træer i skovlandbruget ved Sulsted', width: 1600, height: 1067 },
+      { src: `${base}/graeskar.webp`, alt: 'Græskar på marken hos Vestermark Skovlandbrug', width: 1600, height: 1067 },
+      { src: `${base}/frugttraeer.webp`, alt: 'Unge træer i efterårslys på gården', width: 1600, height: 1067 },
+      { src: `${base}/kastanje.webp`, alt: 'En kastanje på en gren i hænderne på en person', width: 1600, height: 1067 },
+      { src: `${base}/pluk-selv-skilt.webp`, alt: 'Gårdens skilt med pluk-selv-blomster', width: 1600, height: 2400 },
+      { src: `${base}/livet-paa-gaarden.webp`, alt: 'Arbejdet med træerne hos Vestermark Skovlandbrug', width: 1600, height: 2400 },
+    ],
+  },
+  'copenhagen-goat-milk': {
+    videoUrl: 'https://www.facebook.com/reel/2141817236694818',
+    videoThumbnail: { src: '/images/visits/copenhagen-goat-milk.webp', alt: 'Thumbnail til vores besøg hos Copenhagen Goat Milk', width: 640, height: 1138 },
+    images: [
+      {
+        "src": "/images/copenhagen-goat-milk/gaardbesoeg-1.webp",
+        "alt": "Geder på marken og en ged i en trillebør hos Copenhagen Goat Milk",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "/images/copenhagen-goat-milk/gaardbesoeg-2.webp",
+        "alt": "En mand blandt geder på marken hos Copenhagen Goat Milk",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "/images/copenhagen-goat-milk/gaardbesoeg-3.webp",
+        "alt": "Oste, yoghurt og mælk i gårdbutikkens køleskab",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "/images/copenhagen-goat-milk/gaardbesoeg-4.webp",
+        "alt": "Gårdbutikken hos Copenhagen Goat Milk",
+        "width": 1200,
+        "height": 675
+      }
+    ],
+  },
+  'krastrupsoegaard': { images: importedImages.krastrupsoegaard, videoUrl: 'https://www.facebook.com/reel/1474408214656370', videoThumbnail: { src: '/images/visits/krastrupsoegaard.webp', alt: 'Thumbnail til vores besøg hos Krastrupsøgaard', width: 640, height: 1138 } },
+  'rosenbeck': { images: importedImages.rosenbeck },
+  'langebjerggaard-eskebjerg': { facebook: 'https://www.facebook.com/langebjerggard', instagram: 'https://www.instagram.com/langebjerggard/' },
+};
+import importedImages from './imported-location-images.json';
+

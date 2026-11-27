@@ -3,6 +3,8 @@
 import { ProductionBadges } from "./ProductionFilters";
 import { descriptionFor, productionNotes } from "../../shared/production";
 import type { DirectoryEntry } from "@/types/locations";
+import { LocationGallery } from "./LocationGallery";
+import { LocationActions } from "./LocationActions";
 
 function formatPhone(phone: string) {
   return phone.replace(/(\d{2})(?=\d)/g, "$1 ");
@@ -11,10 +13,9 @@ function formatPhone(phone: string) {
 export function LocationItem({ location, expanded, onExpandedChange, distance }: { location: DirectoryEntry; expanded: boolean; onExpandedChange: (location: DirectoryEntry, expanded: boolean) => void; distance?: number }) {
   const panelId = `location-${location.id}`;
   const isOnline = location.kind === "webshop";
-  const mapsUrl = isOnline ? null : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location.id === "den-lille-mark" ? `${location.coordinates.latitude},${location.coordinates.longitude}` : `${location.address}, ${location.postalCode} ${location.city}`)}`;
 
   return (
-    <article className="location-item">
+    <article className="location-item" data-selected={expanded}>
       <button id={`select-${location.id}`} className="location-summary" type="button" aria-expanded={expanded} aria-controls={panelId} onClick={() => {
         const next = !expanded;
         onExpandedChange(location, next);
@@ -30,15 +31,12 @@ export function LocationItem({ location, expanded, onExpandedChange, distance }:
       </button>
       <div id={panelId} className="location-details" data-open={expanded} inert={!expanded}>
         <div className="location-details-inner">
-          <p>{descriptionFor(location)}</p>
+          <LocationGallery id={location.id} compact />
+          <p className="location-preview-description">{descriptionFor(location)}</p>
           {productionNotes(location).map((info, index) => <p className="travel-note" key={index}>{info.note} {info.source_url && <a href={info.source_url} target="_blank" rel="noreferrer">Se producentens oplysninger ↗</a>}</p>)}
           {location.openingHoursNote && <p className="travel-note">{location.openingHoursNote} {location.source && <a href={location.source} target="_blank" rel="noreferrer">Se kilden ↗</a>}</p>}
-          <div className="location-actions">
-            {location.phone && <a href={`tel:+45${location.phone}`} aria-label={`Ring til ${location.name} på ${formatPhone(location.phone)}`}>Ring {formatPhone(location.phone)}</a>}
-            {location.website && <a href={location.website} target="_blank" rel="noreferrer">Besøg {isOnline ? "webshoppen" : new URL(location.website).hostname.endsWith("facebook.com") ? "Facebook" : "hjemmesiden"} <span aria-hidden="true">↗</span></a>}
-            {mapsUrl && <a href={mapsUrl} target="_blank" rel="noreferrer">Se adresse på Google Maps <span aria-hidden="true">↗</span></a>}
-          </div>
-          <p className="travel-note">{isOnline ? "Se aktuelle leveringsvilkår og udvalg i webshoppen." : "Kontakt gerne gårdbutikken før dit besøg for at høre om det aktuelle udvalg."}</p>
+          <LocationActions location={location} showProfile />
+          {isOnline && <p className="travel-note">Se aktuelle leveringsvilkår og udvalg i webshoppen.</p>}
         </div>
       </div>
     </article>
