@@ -1,22 +1,33 @@
 "use client";
 import { createContext, useContext, useState, type ReactNode } from "react";
-import { isOrganic } from "../../shared/production";
-const Context = createContext<{ organic: boolean; setOrganic: (value: boolean) => void } | null>(null);
+import { isOrganic, matchesProductionFilters } from "../../shared/production";
+import { DirectoryContentProvider, useDirectoryContent } from './DirectoryContent';
+import type { ContentFarm } from '../../shared/content-types';
+const Context = createContext<{ organic: boolean; setOrganic: (value: boolean) => void; sprayFree: boolean; setSprayFree: (value: boolean) => void; grassFed: boolean; setGrassFed: (value: boolean) => void } | null>(null);
 export function ProductionFilterProvider({ children }: { children: ReactNode }) {
   const [organic, setOrganic] = useState(false);
-  return <Context.Provider value={{ organic, setOrganic }}>{children}</Context.Provider>;
+  const [sprayFree, setSprayFree] = useState(false);
+  const [grassFed, setGrassFed] = useState(false);
+  return <DirectoryContentProvider><Context.Provider value={{ organic, setOrganic, sprayFree, setSprayFree, grassFed, setGrassFed }}>{children}</Context.Provider></DirectoryContentProvider>;
 }
 export function useProductionFilters() {
   const state = useContext(Context);
+  const {enrich} = useDirectoryContent();
   if (!state) throw new Error("ProductionFilterProvider is required");
-  return { ...state, active: state.organic, accepts: (farm: { id: string }) => (!state.organic || isOrganic(farm)) };
+  return { ...state, active: state.organic || state.sprayFree || state.grassFed, accepts: (farm: ContentFarm) => matchesProductionFilters(enrich(farm), state) };
 }
 export function ProductionFilters({ onChange }: { onChange?: () => void }) {
-  const { organic, setOrganic } = useProductionFilters();
+  const { organic, setOrganic, sprayFree, setSprayFree, grassFed, setGrassFed } = useProductionFilters();
+  const options = [
+    { label: 'Økologisk', checked: organic, set: setOrganic, note: 'Kildebekræftede økologiske varer. Se afgrænsning på profilen.' },
+    { label: 'Sprøjtefri', checked: sprayFree, set: setSprayFree, note: 'Sprøjtefri dyrkning. Se hvilke afgrøder, arealer eller foder oplysningen gælder på profilen.' },
+    { label: 'Græsfodret', checked: grassFed, set: setGrassFed, note: 'Helt eller delvist græsfodrede varer, eller varer markedsført som græsfodrede. Se afgrænsningen på profilen.' },
+  ];
   return <fieldset className="production-filters"><legend>Filtre</legend>
-    <label><span>Økologisk</span><input role="switch" aria-label="Økologisk" type="checkbox" checked={organic} onChange={event => { setOrganic(event.target.checked); onChange?.(); }} /><span className="filter-switch" aria-hidden="true" /></label>
+    {options.map(option => <label key={option.label} title={option.note}><span>{option.label}</span><input role="switch" aria-label={option.label} type="checkbox" checked={option.checked} onChange={event => { option.set(event.target.checked); onChange?.(); }} /><span className="filter-switch" aria-hidden="true" /></label>)}
   </fieldset>;
 }
-export function ProductionBadges({ farm }: { farm: { id: string } }) {
-  return <>{isOrganic(farm) && <span className="production-badge" aria-label="Økologisk">ØKO</span>}</>;
+export function ProductionBadges({ farm }: { farm: ContentFarm }) {
+  const {enrich} = useDirectoryContent();
+  return <>{isOrganic(enrich(farm)) && <span className="production-badge" aria-label="Økologisk">ØKO</span>}</>;
 }

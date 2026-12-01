@@ -12,10 +12,10 @@
     "checked_at": "2026-11-02"
   },
   "abildskaer": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://abildskaergaard.dk/okse/",
+    "note": "Galloway-kvæget oplyses at leve af græs, urter og hø fra egne marker. Oplysningen gælder oksekødet.",
+    "checked_at": "2026-11-30"
   },
   "adamsgaarden": {
     "status": "unconfirmed",
@@ -48,10 +48,10 @@
     "checked_at": "2026-11-02"
   },
   "avernakoe-gaardbutik": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://xn--avernak-grdbutik-lob35a.dk/lammekoed",
+    "note": "Lammene græsser om sommeren og får ensilage og korn om vinteren. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "baaring-vig-frugtplantage": {
     "status": "unconfirmed",
@@ -62,8 +62,8 @@
   "baastrup-skovgaard": {
     "status": "source-confirmed",
     "source_url": "https://baastrupskovgaard.dk/",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Producenten oplyser 100 % græsfodret oksekød og fodring med eget wrap og hø.",
+    "checked_at": "2026-11-30"
   },
   "babberup": {
     "status": "unconfirmed",
@@ -134,14 +134,14 @@
   "brodamgaard": {
     "status": "source-confirmed",
     "source_url": "https://brodamgaard.dk/",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Producenten oplyser græsfodret kvæg. Det gælder oksekødet, ikke automatisk øvrige varer eller dokumenteret 100 % græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "buresoedal": {
     "status": "source-confirmed",
-    "source_url": "https://xn--buresdal-94a.dk/",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "source_url": "https://xn--buresdal-94a.dk/nyheder-2/",
+    "note": "Producenten oplyser, at kvæget udelukkende får græs og hø og ikke korn eller majs.",
+    "checked_at": "2026-11-30"
   },
   "butik-pilti": {
     "status": "unconfirmed",
@@ -174,10 +174,10 @@
     "checked_at": "2026-11-02"
   },
   "den-glade-bondemand": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://blokhus.dk/spegepoelser-og-oksegriller-hitter/",
+    "note": "Producenten beskriver dyr, der får græs og hø. Medtaget som delvis græsfodring; ikke en oplysning om 100 % græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "den-glade-gris": {
     "status": "unconfirmed",
@@ -228,10 +228,10 @@
     "checked_at": "2026-11-02"
   },
   "dreyers": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://xn--dreyersgrdbutik-olb.dk/gaardbutikken/lammekoed/",
+    "note": "Gårdens får afgræsser egne økologiske marker året rundt. Medtaget som delvis græsfodring; øvrigt foder er ikke fuldt afklaret.",
+    "checked_at": "2026-11-30"
   },
   "drivhuset": {
     "status": "unconfirmed",
@@ -258,10 +258,10 @@
     "checked_at": "2026-11-02"
   },
   "elmegaarden": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://elmegaarden.dk/elmegaarden/",
+    "note": "Hereford-besætningen græsser på gårdens miljøfølsomme arealer. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "enemaerkegaards-hereford": {
     "status": "unconfirmed",
@@ -402,16 +402,16 @@
     "checked_at": "2026-11-02"
   },
   "fyns-graesaeg": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://fynsgraesaeg.dk/",
+    "note": "Hønsene søger græs og insekter som en del af deres føde. Oplysningen gælder delvis græsfodring af æglæggende høns, ikke 100 % græsfoder.",
+    "checked_at": "2026-11-30"
   },
   "fynshoved-cafe": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://fynshovedgaardbutik.dk/",
+    "note": "Gården beskriver eget Galloway-kvæg og lam, der græsser på Fynshoved. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "gaardagergaard": {
     "status": "unconfirmed",
@@ -450,10 +450,10 @@
     "checked_at": "2026-11-02"
   },
   "gartneriet-lumbygaard": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://www.lumbygaard.dk/produkter.html",
+    "note": "Producenten beskriver græs og urter som en del af dyrenes føde og wrap, hø og korn om vinteren. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "gartneriet-roedmose": {
     "status": "unconfirmed",
@@ -462,16 +462,16 @@
     "checked_at": "2026-11-02"
   },
   "gloevermosegaard": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://glovermosegaard.dk/",
+    "note": "Dyrene får græs, korn og hø fra egne marker. Lammene får modermælk, græs og lidt korn. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "gothenborg": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://gothenborg.dk/om-gothenborg/fjerkrae-fra-gothenborg/",
+    "note": "Producenten beskriver fjerkræ, der spiser kløvergræs på gården. Medtaget som delvis græsfodring, ikke som udelukkende græsfodret.",
+    "checked_at": "2026-11-30"
   },
   "graasten-fjerkrae-gaardbutik": {
     "status": "unconfirmed",
@@ -566,8 +566,8 @@
   "hedeagergaard": {
     "status": "source-confirmed",
     "source_url": "https://hedeager.info/",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Producenten oplyser, at kvæget kun fodres med græs og ikke korn. Det gælder oksekødet, ikke gris eller fjerkræ.",
+    "checked_at": "2026-11-30"
   },
   "hegnsholt": {
     "status": "unconfirmed",
@@ -600,10 +600,10 @@
     "checked_at": "2026-11-02"
   },
   "hoejgaard": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://hojgaard-hereford.dk/om-hoejgaard/",
+    "note": "Hereford-kvægets foder oplyses at bestå af ensileret græs, hø og halm.",
+    "checked_at": "2026-11-30"
   },
   "hoejlund-gaardbutik": {
     "status": "unconfirmed",
@@ -630,10 +630,10 @@
     "checked_at": "2026-11-02"
   },
   "holmelund": {
-    "status": "mixed-feed",
-    "source_url": "https://holmelund-ko.dk/",
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://holmelund-ko.dk/vores-dyr/",
+    "note": "Kvæget græsser og får hø eller wrap samt egen havre. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "hopballe-moelle": {
     "status": "unconfirmed",
@@ -680,8 +680,8 @@
   "jysk-naturkoed": {
     "status": "source-confirmed",
     "source_url": "https://www.jysknaturkoed.dk/",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Butikken fører græsfodret kvæg. Oplysningen gælder disse varer, ikke automatisk hele sortimentet.",
+    "checked_at": "2026-11-30"
   },
   "kaloe-oekologisk-gaardbutik": {
     "status": "unconfirmed",
@@ -714,10 +714,10 @@
     "checked_at": "2026-11-02"
   },
   "klintholm-gods": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://www.klintholm.dk/gaardbutik",
+    "note": "Producenten beskriver eget Hereford-kvæg, som lever af græs og urter. Oplysningen gælder gårdens oksekød.",
+    "checked_at": "2026-11-30"
   },
   "klippingegaard": {
     "status": "unconfirmed",
@@ -740,8 +740,8 @@
   "koed-og-ko": {
     "status": "source-confirmed",
     "source_url": "https://www.koedogko.dk/om-os",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Kreaturerne oplyses at leve udelukkende af græs, hø og wrap efter mælkekalvestadiet.",
+    "checked_at": "2026-11-30"
   },
   "koeng": {
     "status": "unconfirmed",
@@ -786,16 +786,16 @@
     "checked_at": "2026-11-02"
   },
   "laboellegaard": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://laboellegaard.dk/Webshoplaboellegaard/gaardbutiklaboellegaard/gluten--og-laktosefri.html",
+    "note": "Producenten oplyser 100 % græsfodret biodynamisk skotsk højlandskvæg. Det gælder oksekødet.",
+    "checked_at": "2026-11-30"
   },
   "lamdrup-naturkoed": {
     "status": "source-confirmed",
     "source_url": "https://xn--lamdrupnaturkd-2qb.dk/gaardbutik/",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Kvæg oplyses at leve af græs og kun få eget hø, halm og wrap som tilskud.",
+    "checked_at": "2026-11-30"
   },
   "lammefjordens-spisekammer": {
     "status": "unconfirmed",
@@ -804,10 +804,10 @@
     "checked_at": "2026-11-02"
   },
   "lammehave": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://www.lammehaveoekologi.dk/",
+    "note": "Gården dyrker kløvergræs til fårene, som også græsser på eng- og mosearealer. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "langemarksgaard": {
     "status": "unconfirmed",
@@ -824,14 +824,14 @@
   "lille-jord": {
     "status": "source-confirmed",
     "source_url": "https://lillejord.dk/products/hakket-oksekod",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Producenten oplyser 100 % græsfodret Galloway-oksekød. Oplysningen gælder oksekødet; lagerstatus varierer.",
+    "checked_at": "2026-11-30"
   },
   "lindbjerggaard": {
     "status": "source-confirmed",
     "source_url": "https://lindbjerggaard.dk/",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Producenten oplyser græsfodret kvæg. Det gælder oksekødet, ikke automatisk fjerkræ eller alle øvrige varer.",
+    "checked_at": "2026-11-30"
   },
   "lindegaarden": {
     "status": "unconfirmed",
@@ -852,10 +852,10 @@
     "checked_at": "2026-11-02"
   },
   "lophave": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://lophave.dk/",
+    "note": "Producenten beskriver eget Hereford-kvæg, der græsser ved Rubjerg Knude. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "lundsbjerggaard": {
     "status": "unconfirmed",
@@ -912,10 +912,10 @@
     "checked_at": "2026-11-02"
   },
   "moellebakkegaard-gaardbutik": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://moellebakkegaard.dk/om-vores-gaard",
+    "note": "Gårdens gotlandske får græsser på markerne. Oplysningen gælder delvis græsfodring af fårene.",
+    "checked_at": "2026-11-30"
   },
   "moellehoej": {
     "status": "unconfirmed",
@@ -972,22 +972,22 @@
     "checked_at": "2026-11-02"
   },
   "noergaards-geder": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://noergaards-geder.dk/om-os/",
+    "note": "Gederne får frisk græs forår og sommer samt eget foder om vinteren. Oplysningen gælder gedemejeriets delvise græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "noerregaarden": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://www.norregaardens.dk/vores-kod/",
+    "note": "Producenten oplyser 100 % græsfodret Hereford-kvæg. Oplysningen gælder oksekødet.",
+    "checked_at": "2026-11-30"
   },
   "norlin-wagyu": {
     "status": "source-confirmed",
     "source_url": "https://www.norlinwagyu.com/",
     "note": "Græsfodringen gælder det almindelige oksekød. Wagyu-kvæget får en anden, sammensat diæt.",
-    "checked_at": "2026-11-02"
+    "checked_at": "2026-11-30"
   },
   "nybro-frugtplantage": {
     "status": "unconfirmed",
@@ -1002,22 +1002,22 @@
     "checked_at": "2026-11-02"
   },
   "oekobo-bjoernoe": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://www.okobo.dk/om-os",
+    "note": "Kvæget afgræsser øens naturarealer året rundt, og gården producerer eget hø. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "oekogaardene": {
     "status": "source-confirmed",
     "source_url": "https://oekogaardene.dk/",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Angus-kvæget fra St. Gaasdal oplyses at leve 100 % af græs. Butikken sælger også varer fra andre producenter, som oplysningen ikke automatisk gælder.",
+    "checked_at": "2026-11-30"
   },
   "oekoladen": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://www.okoladen.dk/index.php/omklubben/landbrug",
+    "note": "Producenten beskriver dyr, der græsser hele udesæsonen. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "oellingegaard": {
     "status": "unconfirmed",
@@ -1044,10 +1044,10 @@
     "checked_at": "2026-11-02"
   },
   "omfaun": {
-    "status": "unavailable-product",
-    "source_url": "https://omfaun.dk/",
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://omfaun.dk/products/culottesteg-100-graesfodret-frossent",
+    "note": "Producenten oplyser 100 % græsfodret oksekød uden kraftfoder samt græsfodrede lam.",
+    "checked_at": "2026-11-30"
   },
   "over-ugilt": {
     "status": "unconfirmed",
@@ -1086,10 +1086,10 @@
     "checked_at": "2026-11-02"
   },
   "poetgaard-faareost-gaardmejeri": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://poetgaard.dk/produkter/ost",
+    "note": "Producenten beskriver fåreoste fremstillet af hø- og græsningsmælk fra egne får. Oplysningen gælder fåremejeriets varer.",
+    "checked_at": "2026-11-30"
   },
   "raevhede": {
     "status": "unconfirmed",
@@ -1104,10 +1104,10 @@
     "checked_at": "2026-11-02"
   },
   "ravnsminde": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://ravnsminde.com/gaardbutikken/",
+    "note": "Gården beskriver kvæg, får og geder, som afgræsser de omkringliggende enge. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "rishoejgaard": {
     "status": "unconfirmed",
@@ -1122,10 +1122,10 @@
     "checked_at": "2026-11-02"
   },
   "roenhave-slagteren": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://www.ronhaveslagteren.dk/collections/black-month-2026",
+    "note": "Butikken annoncerer dansk græsfodret oksekød. Det gælder de angivne oksekødsvarer, ikke automatisk alt kød.",
+    "checked_at": "2026-11-30"
   },
   "roenhoejgaard": {
     "status": "unconfirmed",
@@ -1146,10 +1146,10 @@
     "checked_at": "2026-11-02"
   },
   "rosenbeck": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://frilandskoed.dk/respekt-for-dyrevelfaerd/",
+    "note": "Kalvene græsser på marker og enge om sommeren. Medtaget som delvis græsfodring; gården beskriver også andet foder.",
+    "checked_at": "2026-11-30"
   },
   "rosilde-hoejgaard": {
     "status": "unconfirmed",
@@ -1158,10 +1158,10 @@
     "checked_at": "2026-11-02"
   },
   "rydskovgaard": {
-    "status": "mixed-feed",
-    "source_url": "https://rydskovgaard.dk/",
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://rydskovgaard.dk/index.php/salg-af-kod/udvalg-og-priser",
+    "note": "Producenten sælger græsfodret oksekød. Der oplyses også lidt korn på marken som tilvænning; derfor beskrives det ikke som 100 % kornfrit.",
+    "checked_at": "2026-11-30"
   },
   "ryttergaarden": {
     "status": "unconfirmed",
@@ -1226,20 +1226,20 @@
   "soeagergaard": {
     "status": "source-confirmed",
     "source_url": "https://soeagergaard.com/",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Producenten annoncerer 100 % græsfodret oksekød. Malkekøernes foder beskrives særskilt og omfatter også lidt melasse under malkning.",
+    "checked_at": "2026-11-30"
   },
   "soenderho": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://sonderhogaardbutik.dk/kvaeget-koedet/",
+    "note": "Kvæget beskrives som græssende på egne marker indtil slagtevægt. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "soetofte-gaardmejeri": {
     "status": "source-confirmed",
     "source_url": "https://www.xn--stoftegrdmejeri-nlb03a.dk/oksekoed",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Producenten beskriver oksekød fra græsfodrede køer. Oplysningen gælder oksekødet.",
+    "checked_at": "2026-11-30"
   },
   "solhoejgaard-oekologi": {
     "status": "unconfirmed",
@@ -1250,14 +1250,14 @@
   "solkaergaard": {
     "status": "source-confirmed",
     "source_url": "https://solkaergaard.dk/vare/nyretapper-hanger-steak-graesfodret-koedkvaeg-koeb/",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Producenten oplyser 100 % græsfodret Angus-kvæg, uden korn og majs.",
+    "checked_at": "2026-11-30"
   },
   "solskin": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://solskin.biz/okse-og-kalvekoed-jersey-102/",
+    "note": "Jersey-kvæget oplyses kun at få græs og mælk hos koen samt ensilage og hø om vinteren. Oplysningen gælder okse- og kalvekødet.",
+    "checked_at": "2026-11-30"
   },
   "sommergroent": {
     "status": "unconfirmed",
@@ -1272,22 +1272,22 @@
     "checked_at": "2026-11-02"
   },
   "steensgaard": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://steensgaard.dk/om-os/",
+    "note": "Gårdens Rød Angus græsser om sommeren og fodres med græs om vinteren. Oplysningen gælder oksekødet.",
+    "checked_at": "2026-11-30"
   },
   "stengaarden": {
     "status": "source-confirmed",
     "source_url": "https://stengaardenoko.dk/pages/landbruget",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "note": "Producenten beskriver oksekød fra græsfodret kvæg. Oplysningen dokumenterer ikke i sig selv 100 % græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "stensboelgaard": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://stensbolgaard.dk/oekologisk-juleand/",
+    "note": "Producenten beskriver ænder, der spiser kløvergræs. Oplysningen gælder delvis græsfodring af ænder.",
+    "checked_at": "2026-11-30"
   },
   "stevninggaard-frugt-og-baer": {
     "status": "unconfirmed",
@@ -1314,10 +1314,10 @@
     "checked_at": "2026-11-02"
   },
   "thorshoejgaard": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://www.thorshoejgaard-biodynamisk.dk/",
+    "note": "Dyrenes foder omfatter græs, urter, hø og eget korn. Medtaget som delvis græsfodring; det gælder ikke automatisk alle varer.",
+    "checked_at": "2026-11-30"
   },
   "thorslundgaard-gaardbutik": {
     "status": "unconfirmed",
@@ -1344,10 +1344,10 @@
     "checked_at": "2026-11-02"
   },
   "tinnetgaard": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://tinnetgaard.dk/kodsalg-okologisk-hereford-kvaeg/",
+    "note": "Græs fra egne marker beskrives som en vigtig del af Hereford-kvægets foder; der fodres også med ensileret græs. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "toftegaard-oekologi": {
     "status": "unconfirmed",
@@ -1364,8 +1364,8 @@
   "toftegaards-oerbaek": {
     "status": "source-confirmed",
     "source_url": "https://toftegaards-gaardbutik.dk/oekologisk-koed-fyn/",
-    "note": "Oksekød fra græsfodret naturplejekvæg. Bekræftet i uddrag fra producentens egen side.",
-    "checked_at": "2026-11-02"
+    "note": "Producenten oplyser full-grass-fed naturplejekvæg. Oplysningen gælder oksekødet.",
+    "checked_at": "2026-11-30"
   },
   "torup-bakkegaard-orelund": {
     "status": "unconfirmed",
@@ -1374,10 +1374,10 @@
     "checked_at": "2026-11-02"
   },
   "tothaven": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://tothaven.dk/",
+    "note": "Gederne spiser græs i udesæsonen. Oplysningen gælder delvis græsfodring af malkegederne, ikke alle butikkens varer.",
+    "checked_at": "2026-11-30"
   },
   "tranum-oekobrug": {
     "status": "unconfirmed",
@@ -1393,9 +1393,9 @@
   },
   "troldgaarden": {
     "status": "source-confirmed",
-    "source_url": "https://troldgaarden.dk/",
-    "note": "Producenten oplyser græsfodret oksekød. Det gælder ikke automatisk alle varer eller 100 % græsfodring.",
-    "checked_at": "2026-11-02"
+    "source_url": "https://troldgaarden.dk/gaardbutik/",
+    "note": "Producenten oplyser økologisk græsfodret oksekød. Det gælder ikke automatisk gris eller alle øvrige varer.",
+    "checked_at": "2026-11-30"
   },
   "tvis-gaardbutik": {
     "status": "unconfirmed",
@@ -1410,16 +1410,16 @@
     "checked_at": "2026-11-02"
   },
   "varde-aadal": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://www.vardeaadallam.dk/hvem-er-vi",
+    "note": "Fårene sommergræsser i Nationalpark Vadehavet. Medtaget som delvis græsfodring; ikke en oplysning om 100 % græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "velfaerdskoed-v-karen-torben": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://xn--velfrdskd-j3a6r.dk/vores-gaard.php",
+    "note": "Kalvene får hjemmedyrket græs og majs som grovfoder. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "verningelund": {
     "status": "unconfirmed",
@@ -1428,10 +1428,10 @@
     "checked_at": "2026-11-02"
   },
   "vester-krogsgaard": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://www.vesterkrogsgaard.dk/",
+    "note": "Gårdens kreaturer græsser på engen fra april til november. Medtaget som delvis græsfodring.",
+    "checked_at": "2026-11-30"
   },
   "vesterborg-fjerkrae": {
     "status": "unconfirmed",
@@ -1458,16 +1458,16 @@
     "checked_at": "2026-11-02"
   },
   "vores-lille-gaard": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://voreslillegaard.dk/kvaeg/",
+    "note": "Producenten oplyser 100 % græsfodret kvæg, med økologisk wrap om vinteren.",
+    "checked_at": "2026-11-30"
   },
   "wagyu-bornholm": {
-    "status": "unconfirmed",
-    "source_url": null,
-    "note": null,
-    "checked_at": "2026-11-02"
+    "status": "source-confirmed",
+    "source_url": "https://wagyubornholm.dk/om/",
+    "note": "Kvæget græsser på lokale naturarealer om sommeren. Medtaget som delvis græsfodring, ikke 100 % græsfodret Wagyu.",
+    "checked_at": "2026-11-30"
   },
   "yduns-have": {
     "status": "unconfirmed",
@@ -1540,5 +1540,13 @@
     "source_url": "https://www.facebook.com/p/K%C3%A6ragerg%C3%A5rd-Grisen-100083066150967/",
     "note": null,
     "checked_at": "2026-11-02"
+  },
+  "copenhagen-goat-milk": {
+    "status": "source-confirmed",
+    "source_url": null,
+    "note": "Gederne lever primært af græs. Oplysningen gælder gedernes fodring og gårdens gedemælksprodukter.",
+    "checked_at": "2026-11-30",
+    "source_kind": "user-provided",
+    "source_note": "Oplyst af Christian i samtalen; ingen uafhængig webbekræftelse tilføjet."
   }
 }

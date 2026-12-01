@@ -1,0 +1,212 @@
+{
+  "gothenborg": {
+    "status": "source-confirmed",
+    "source_url": "https://gothenborg.dk/om-gothenborg/fjerkrae-fra-gothenborg/",
+    "note": "Producenten beskriver fjerkræ, der spiser usprøjtet kløvergræs. Oplysningen gælder kløvergræsset på gården, ikke automatisk alt øvrigt foder.",
+    "checked_at": "2026-11-30"
+  },
+  "den-glade-bondemand": {
+    "status": "source-confirmed",
+    "source_url": "https://dengladebondemand.dk/om",
+    "note": "Gården oplyser, at den drives uden sprøjtning. Det gælder gårdens dyrkning og markdrift.",
+    "checked_at": "2026-11-30"
+  },
+  "jordkaergaard": {
+    "status": "source-confirmed",
+    "source_url": "https://jordkaergaard.dk/",
+    "note": "Det regenerative minilandbrug oplyser, at der hverken pløjes eller sprøjtes i egen grøntsagsdyrkning.",
+    "checked_at": "2026-11-30"
+  },
+  "thorshoejgaard": {
+    "status": "source-confirmed",
+    "source_url": "https://www.thorshoejgaard-biodynamisk.dk/",
+    "note": "Gården beskriver dyrkning uden tilførsel af kemikalier til jorden. Oplysningen gælder gårdens egen dyrkning.",
+    "checked_at": "2026-11-30"
+  },
+  "holmelund": {
+    "status": "source-confirmed",
+    "source_url": "https://holmelund-ko.dk/vores-dyr/",
+    "note": "Gården oplyser, at hø og wrap kommer fra usprøjtede engarealer, og at egen havre heller ikke sprøjtes. Oplysningen gælder kvægets foder.",
+    "checked_at": "2026-11-30"
+  },
+  "den-lille-mark": {
+    "status": "source-confirmed",
+    "source_url": "https://www.denlillemark.dk/grntsager",
+    "note": "Producenten beskriver sine lokalt dyrkede grøntsager som giftfri. Oplysningen gælder egen grøntsagsproduktion.",
+    "checked_at": "2026-11-30"
+  },
+  "fam-christoffersens": {
+    "status": "source-confirmed",
+    "source_url": "https://www.foodbevg.com/DK/N%C3%A6stved/851391235009448/Fam.-Christoffersens-G%C3%A5rdbutik",
+    "note": "Gårdens opslag oplyser, at egne kartofler dyrkes uden sprøjtning. Oplysningen gælder kartoflerne og er læst i en offentlig gengivelse af gårdens opslag.",
+    "checked_at": "2026-11-30"
+  },
+  "elmegaarden": {
+    "status": "source-confirmed",
+    "source_url": "https://elmegaarden.dk/elmegaarden/",
+    "note": "Gården oplyser, at de miljøfølsomme arealer, hvor Hereford-kvæget græsser, ikke må sprøjtes. Oplysningen gælder disse arealer, ikke automatisk alle marker eller varer.",
+    "checked_at": "2026-11-30"
+  },
+  "abildskaer": {
+    "status": "source-confirmed",
+    "source_url": "https://abildskaergaard.dk/",
+    "note": "Producenten oplyser, at gården drives uden sprøjtemidler og pesticider. Oplysningen gælder gårdens dyrkning; den er ikke en analyse af alle varer.",
+    "checked_at": "2026-11-30"
+  },
+  "byaasgaard-gaardbutik": {
+    "status": "source-confirmed",
+    "source_url": "https://byaas.dk/mikrolandbrug/",
+    "note": "Mikrolandbrugets egne grøntsager oplyses dyrket usprøjtet og uden kemi. Det gælder ikke automatisk indkøbte varer.",
+    "checked_at": "2026-11-30"
+  },
+  "egebjerggaard-groent": {
+    "status": "source-confirmed",
+    "source_url": "https://egebjerggaardgroent.dk/produkter/g%C3%A5rdbutik/",
+    "note": "Egne grøntsager og bær fra den regenerative køkkenhave oplyses dyrket sprøjtefrit.",
+    "checked_at": "2026-11-30"
+  },
+  "fuglhoejgaard": {
+    "status": "source-confirmed",
+    "source_url": "https://www.fuglhojgaard.dk/pages/garden",
+    "note": "Gården oplyser, at jorden drives uden sprøjtemidler og kunstgødning. Det gælder markdriften og er ikke en garanti for alt indkøbt foder eller alle varer.",
+    "checked_at": "2026-11-30"
+  },
+  "fuglsanggaard": {
+    "status": "source-confirmed",
+    "source_url": "https://www.fuglsanggaard.info/grdbutik",
+    "note": "Egne bær, æbler og grøntsager fra haven oplyses usprøjtede. Selvpluk og gårdbutik følger sæsonen.",
+    "checked_at": "2026-11-30"
+  },
+  "grantoftegaard": {
+    "status": "source-confirmed",
+    "source_url": "https://grantoftegaard.dk/besoeg-os/oekologiske-groentsager/",
+    "note": "Gårdens egne grøntsager oplyses dyrket uden sprøjtning mod skadedyr og ukrudt.",
+    "checked_at": "2026-11-30"
+  },
+  "gaardbutik-paa-ajstrupvej": {
+    "status": "source-confirmed",
+    "source_url": "https://gaardbutik-paa-ajstrupvej.dk/",
+    "note": "Egen dyrkning oplyses sprøjtefri siden 1982. Butikken køber også frugt og grønt hos andre producenter, som oplysningen ikke automatisk gælder.",
+    "checked_at": "2026-11-30"
+  },
+  "hegnstrup-oekologisk-jordbrug": {
+    "status": "source-confirmed",
+    "source_url": "https://www.hegnstrup.dk/",
+    "note": "Gårdens egne grøntsager oplyses dyrket uden sprøjtning; naturlige rovinsekter og fugle bruges mod skadedyr.",
+    "checked_at": "2026-11-30"
+  },
+  "haekbaek-oekologiske-frugtplantage": {
+    "status": "source-confirmed",
+    "source_url": "https://www.haekbaek.dk/",
+    "note": "Frugtplantagen oplyser, at dens afgrøder dyrkes uden nogen form for pesticider eller anden kemi.",
+    "checked_at": "2026-11-30"
+  },
+  "knoldbjerggaard": {
+    "status": "source-confirmed",
+    "source_url": "https://www.knoldbjerggaard.dk/pages/om-os",
+    "note": "Markedshavens egne grøntsager oplyses dyrket uden kemi og sprøjtegifte.",
+    "checked_at": "2026-11-30"
+  },
+  "krogsholm-frugt": {
+    "status": "source-confirmed",
+    "source_url": "https://krogsholmfrugt.dk/om-os/",
+    "note": "Egen frugt, bær og grøntsager oplyses dyrket uden sprøjtemidler.",
+    "checked_at": "2026-11-30"
+  },
+  "mejnerts-gaardbutik": {
+    "status": "source-confirmed",
+    "source_url": "https://mejnerts.dk/fra-muld-til-mund/stenkvaernen/",
+    "note": "Gårdens eget korn til mel oplyses dyrket uden pesticider og kunstgødning. Oplysningen gælder kornet.",
+    "checked_at": "2026-11-30"
+  },
+  "peters-gartneri": {
+    "status": "source-confirmed",
+    "source_url": "https://petersgartneri.dk/om/dyrkning",
+    "note": "Gartneriet oplyser, at der slet ikke sprøjtes i dyrkningen. Oplysningen gælder egen produktion.",
+    "checked_at": "2026-11-30"
+  },
+  "skovloekke": {
+    "status": "source-confirmed",
+    "source_url": "https://skovloekke.dk/",
+    "note": "Egne grøntsager oplyses usprøjtede under vækst. Jordbær og hvidløg beskrives også som dyrket uden sprøjtemidler.",
+    "checked_at": "2026-11-30"
+  },
+  "skovloekke-munkebo": {
+    "status": "source-confirmed",
+    "source_url": "https://skovloekke.dk/",
+    "note": "Egne grøntsager oplyses usprøjtede under vækst. Jordbær og hvidløg beskrives også som dyrket uden sprøjtemidler.",
+    "checked_at": "2026-11-30"
+  },
+  "toftegaarden": {
+    "status": "source-confirmed",
+    "source_url": "https://toftegaarden.albertslund.dk/oekologi-og-naturpleje",
+    "note": "Gården oplyser, at der ikke anvendes sprøjtemidler på dens marker. Oplysningen gælder markdriften, ikke en analyse af kødvarerne.",
+    "checked_at": "2026-11-30"
+  },
+  "vores-lille-gaard": {
+    "status": "source-confirmed",
+    "source_url": "https://voreslillegaard.dk/regenerativt-landbrug/",
+    "note": "Gården oplyser, at dens jord er sprøjtefri. Oplysningen gælder markdriften og er ikke en garanti for alt indkøbt foder eller alle varer.",
+    "checked_at": "2026-11-30"
+  },
+  "oekobo-bjoernoe": {
+    "status": "source-confirmed",
+    "source_url": "https://www.okobo.dk/om-os",
+    "note": "Gården oplyser dyrkning af grøntsager, urter, frugt og bær uden sprøjtegift og kunstgødning.",
+    "checked_at": "2026-11-30"
+  },
+  "aakandegaard": {
+    "status": "source-confirmed",
+    "source_url": "https://aakandegaard.dk/",
+    "note": "Producenten oplyser usprøjtet squash og dyrkning uden sprøjtning af marker eller grøntsager. Oplysningen gælder egen dyrkning.",
+    "checked_at": "2026-11-30"
+  },
+  "gartnergaarden": {
+    "status": "source-confirmed",
+    "source_url": "https://www.ggaarhus.dk/om-gartnergaarden",
+    "note": "Gartnergården Djurs oplyser sprøjtefri egen produktion af bær, frugt og grøntsager. Det gælder ikke automatisk alle indkøbte varer.",
+    "checked_at": "2026-11-30"
+  },
+  "grennessminde": {
+    "status": "source-confirmed",
+    "source_url": "https://gminde.dk/om-grennessminde/kvalitetsmaerker/",
+    "note": "Gartneriet i Taastrup oplyses dyrket uden sprøjtemidler og pesticider. Oplysningen gælder gartneriets produktion.",
+    "checked_at": "2026-11-30"
+  },
+  "hestehavegaard-frugtplantage": {
+    "status": "source-confirmed",
+    "source_url": "https://hestehavefrugt.dk/jordbaer/",
+    "note": "Producenten oplyser 100 % sprøjtefri jordbær. Oplysningen gælder jordbærrene, ikke automatisk plantagens øvrige frugt.",
+    "checked_at": "2026-11-30"
+  },
+  "kokaergaard": {
+    "status": "source-confirmed",
+    "source_url": "https://kokaergaard.dk/frugtplantage.html",
+    "note": "Æbleplantagen oplyses helt sprøjtefri. Oplysningen gælder æblerne.",
+    "checked_at": "2026-11-30"
+  },
+  "peterslyst": {
+    "status": "source-confirmed",
+    "source_url": "https://peterslyst.com/udvalg",
+    "note": "Producenten oplyser, at ærterne ikke sprøjtes. Oplysningen gælder ærterne, ikke automatisk øvrige grøntsager.",
+    "checked_at": "2026-11-30"
+  },
+  "lamdrup-naturkoed": {
+    "status": "source-confirmed",
+    "source_url": "https://xn--lamdrupnaturkd-2qb.dk/gaardbutik/",
+    "note": "Kvæg går på usprøjtede naturarealer og får eget hø, halm og wrap, som også oplyses usprøjtet. Oplysningen gælder arealer og foder.",
+    "checked_at": "2026-11-30"
+  },
+  "soeagergaard": {
+    "status": "source-confirmed",
+    "source_url": "https://soeagergaard.com/pages/high-welfare-virtual-farm-tour",
+    "note": "Malkekøernes græs, hø, wrap og lidt melasse under malkning oplyses usprøjtet. Oplysningen gælder malkekøernes foder, ikke automatisk alle gårdens varer.",
+    "checked_at": "2026-11-30"
+  },
+  "toftegaards-oerbaek": {
+    "status": "source-confirmed",
+    "source_url": "https://toftegaards-gaardbutik.dk/oekologisk-koed-fyn/",
+    "note": "Producenten oplyser, at kvæget græsser på usprøjtede arealer og vinterfodres med græs fra usprøjtede arealer. Oplysningen gælder kvægets arealer og foder.",
+    "checked_at": "2026-11-30"
+  }
+}

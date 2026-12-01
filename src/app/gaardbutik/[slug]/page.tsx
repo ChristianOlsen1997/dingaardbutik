@@ -9,22 +9,32 @@ import { SiteFooter } from '@/components/SiteFooter';
 import { LocationGallery } from '@/components/LocationGallery';
 import { LocationActions } from '@/components/LocationActions';
 import { Header } from '@/components/Header';
-import { descriptionFor, productionNotes } from '../../../../shared/production';
+import { descriptionFor, productionDetails } from '../../../../shared/production';
+import { profileContent } from '../../../../shared/profile-content';
+import { readFarmContent } from '@/lib/farm-content';
 import { locationMedia } from '../../../../shared/location-media';
+import type { FarmContent } from '../../../../shared/content-types';
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
 export function generateStaticParams() { return locations.map(farm => ({ slug: farm.id })); }
 function find(slug: string) { const farm = locations.find(f => f.id === slug); if (!farm) notFound(); return farm; }
+async function findWithContent(slug: string) {
+  const farm = find(slug);
+  const records = await readFarmContent(farm.id).catch(():Record<string,FarmContent>=>({}));
+  return {...farm,editorial:records[farm.id]};
+}
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const farm = find((await params).slug);
+  const farm = await findWithContent((await params).slug);
   const summary = `${farm.name} i ${farm.city}. ${descriptionFor(farm)}`;
   const description = summary.length > 160 ? `${summary.slice(0, 157).replace(/\s+\S*$/, '')}…` : summary;
   const images = locationMedia[farm.id]?.images?.slice(0, 1).map(photo => ({ url: photo.src, alt: photo.alt, width: photo.width, height: photo.height }));
   return { title: `${farm.name} i ${farm.city} | Din Gårdbutik`, description, alternates: { canonical: `/gaardbutik/${farm.id}` }, openGraph: { title: `${farm.name} i ${farm.city}`, description, url: `/gaardbutik/${farm.id}`, ...(images?.length ? { images } : {}) } };
 }
 export default async function FarmPage({ params }: Props) {
-  const farm = find((await params).slug);
+  const farm = await findWithContent((await params).slug);
+  const content = profileContent(farm);
+  const methods = productionDetails(farm);
   const media = locationMedia[farm.id];
   const region = regions.find(r => r.id === farm.region)!;
   const canonical = `${siteUrl}/gaardbutik/${farm.id}`;
@@ -47,7 +57,15 @@ export default async function FarmPage({ params }: Props) {
       <div className="profile-contact"><LocationActions location={farm} /></div>
       <div className="profile-content">
         <div className={`profile-overview${hero ? '' : ' no-gallery'}`}>
-          <section className="profile-about"><h2>Om {farm.name}</h2><p className="profile-description">{descriptionFor(farm)}</p>{productionNotes(farm).map((note, i) => <p className="profile-production" key={i}>{note.note} {note.source_url && <a href={note.source_url} target="_blank" rel="noreferrer">Se producentens oplysninger</a>}</p>)}</section>
+          <section className="profile-about">
+            <p className="profile-lead">{content.intro}</p>
+            <div className="profile-story">{content.paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</div>
+            {methods.length > 0 && <section className="profile-methods" aria-label="Produktionsforhold">
+              <div className="profile-method-list">{methods.map(note => <article className="profile-method" key={note.id}>
+                <h4>{note.label}</h4><p>{note.note}</p>
+              </article>)}</div>
+            </section>}
+          </section>
           {media?.images && <section className="profile-photos" aria-label={`Billeder fra ${farm.name}`}><LocationGallery id={farm.id} /><p className="profile-photo-note">Billeder fra {farm.name}. Udvalget varierer med sæsonen.</p></section>}
         </div>
         {media?.videoUrl && <section className="profile-visit">

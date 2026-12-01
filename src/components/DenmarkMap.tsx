@@ -1,6 +1,7 @@
 "use client";
 
-import { isOrganic } from "../../shared/production";
+import { matchesProductionFilters } from "../../shared/production";
+import { useDirectoryContent } from './DirectoryContent';
 import DenmarkSvg from "@/assets/danmark-regioner.svg";
 import { regionIds } from "@/data/regions";
 import { locations } from "@/data/locations";
@@ -50,8 +51,9 @@ function findRegion(target: EventTarget | null, boundary: EventTarget): RegionId
 }
 
 export function DenmarkMap({ selectedRegion, markerPosition, onSelect, selectedLocationId, onLocationSelect }: DenmarkMapProps) {
-  const { organic, accepts } = useProductionFilters();
-  const markersByRegion = useMemo(() => Object.fromEntries(regionIds.map(region => [region, groupMarkers(locations.filter(location => location.region === region && (!organic || isOrganic(location))))])) as Record<RegionId, ReturnType<typeof groupMarkers>>, [organic]);
+  const { organic, sprayFree, grassFed, accepts } = useProductionFilters();
+  const {records} = useDirectoryContent();
+  const markersByRegion = useMemo(() => Object.fromEntries(regionIds.map(region => [region, groupMarkers(locations.filter(location => location.region === region && matchesProductionFilters({...location,editorial:records[location.id]}, { organic, sprayFree, grassFed })))])) as Record<RegionId, ReturnType<typeof groupMarkers>>, [organic, sprayFree, grassFed, records]);
   const [hoveredRegion, setHoveredRegion] = useState<RegionId | null>(null);
   const [openGroup, setOpenGroup] = useState<{ region: RegionId; locations: Location[] } | null>(null);
   const groups = selectedRegion ? markersByRegion[selectedRegion] : [];

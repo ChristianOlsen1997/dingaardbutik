@@ -6,6 +6,7 @@ export type MapPosition = {
 };
 
 export type Location = {
+  editorial?: import('../../shared/content-types').FarmContent;
   kind?: "farm";
   id: string;
   name: string;
@@ -23,6 +24,7 @@ export type Location = {
 };
 
 export type OnlineShop = {
+  editorial?: import('../../shared/content-types').FarmContent;
   kind: "webshop";
   id: string;
   name: string;

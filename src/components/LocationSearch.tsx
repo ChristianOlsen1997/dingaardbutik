@@ -2,7 +2,7 @@
 
 import { ProductionFilters, useProductionFilters } from "./ProductionFilters";
 import { useId } from "react";
-import Image from "next/image";
+import { useDirectoryContent } from './DirectoryContent';
 import styles from "./LocationSearch.module.css";
 import { LocationItem } from "@/components/LocationItem";
 import { locations } from "@/data/locations";
@@ -21,9 +21,10 @@ export function LocationSearch({ regionId, onLocationSelect, query, onQueryChang
 }) {
   const inputId = useId();
   const filters = useProductionFilters();
+  const {enrich} = useDirectoryContent();
   const searching = query.trim().length > 0;
   const scope = regions.find((region) => region.id === regionId)?.name ?? "hele Danmark";
-  const entries: DirectoryEntry[] = [...locations, ...onlineShops].filter(filters.accepts);
+  const entries: DirectoryEntry[] = [...locations, ...onlineShops].map(enrich).filter(filters.accepts);
   const { matches, postcode, center } = searchLocations(entries, query, regionId);
   const resultLabel = `${matches.length} ${matches.length === 1 ? "gårdbutik" : "gårdbutikker"}`;
 
@@ -41,15 +42,6 @@ export function LocationSearch({ regionId, onLocationSelect, query, onQueryChang
       </div>
       <div className={styles.actions}>
         <ProductionFilters onChange={() => onLocationSelect(null)} />
-        <a className={styles.instagram} href="https://www.instagram.com/dingaardbutik.dk/" target="_blank" rel="noopener noreferrer">
-          <Image src="/instagram-logo.png" alt="" width={20} height={20} />
-          <span>Følg os på Instagram</span>
-          <span aria-hidden="true">↗</span>
-        </a>
-        <a className={styles.instagram} href="https://apps.apple.com/dk/app/id6829737371" target="_blank" rel="noopener noreferrer">
-          <Image src="/images/app-store-icon.webp" alt="" width={22} height={22} />
-          <span>Hent i App Store</span>
-        </a>
       </div>
       <p id={`${inputId}-status`} className="search-status" role="status">
         {searching ? `${resultLabel} fundet i ${scope}` : `Søg blandt ${resultLabel} i ${scope}.`}

@@ -3,10 +3,12 @@ import Link from "next/link";
 import type { Location } from "@/types/locations";
 import { ProductionBadges, ProductionFilterProvider, ProductionFilters, useProductionFilters } from "./ProductionFilters";
 import { descriptionFor, productionNotes } from "../../shared/production";
+import { useDirectoryContent } from './DirectoryContent';
 export function RegionFilteredList({ locations }: { locations: Location[] }) { return <ProductionFilterProvider><List locations={locations} /></ProductionFilterProvider>; }
 function List({ locations }: { locations: Location[] }) {
  const { accepts } = useProductionFilters();
- const matches = locations.filter(accepts);
+ const {enrich} = useDirectoryContent();
+ const matches = locations.map(enrich).filter(accepts);
  return <><ProductionFilters /><p role="status">{matches.length} gårdbutikker</p><div className="region-list">
  {matches.map(location => <article className="region-entry" key={location.id} id={location.id}>
   <h2><Link href={`/gaardbutik/${location.id}`}>{location.name}</Link> <ProductionBadges farm={location} /></h2><p>{descriptionFor(location)}</p>
