@@ -1,0 +1,31 @@
+import { locationMedia } from '../../../shared/location-media';
+import type { Farm, FarmImage } from '../../../shared/types/farm';
+
+/** Supply editorial photos when the database has no gallery. Keep uploaded galleries intact. */
+export function withEditorialImages<T extends { id: string; farm_images?: FarmImage[] }>(farm: T): T {
+  if (farm.farm_images?.length) return farm;
+  const photos = locationMedia[farm.id]?.images;
+  if (!photos?.length) return farm;
+  return { ...farm, farm_images: photos.map((photo, index) => ({
+    id: farm.id + '-editorial-' + index, farm_id: farm.id,
+    url: 'https://www.dingaardbutik.dk' + photo.src,
+    alt_text: photo.alt, caption: null, sort_order: index,
+  })) };
+}
+
+/** Keep this verified listing available until the remote catalogue is updated. */
+export function withEditorialFarms<T extends Farm>(farms: T[]): (T | Farm)[] {
+  const id = 'langebjerggaard-eskebjerg';
+  if (farms.some(farm => farm.id === id)) return farms;
+  return [...farms, {
+    id, kind: 'farm', name: 'Langebjerggård',
+    description: 'Gårdbutik ved Eskebjerg med æg, kylling, kaninkød, lammekød og røgvarer samt uld, strikkevarer, honning, øl og marmelade. Spørg gården om sæsonens udvalg.',
+    region_id: 'sjaelland', address: 'Alleshavevej 66', postal_code: '4593', city: 'Eskebjerg',
+    latitude: 55.730364258441014, longitude: 11.216133529194355,
+    phone: '22969684', website_url: 'https://langebjerggard.dk/',
+    facebook_url: 'https://www.facebook.com/langebjerggard',
+    source_url: 'https://aabentlandbrug.dk/besoeg-en-gaardbutik/kort/langebjerggaard/',
+    legacy_map_position: { x: 447.7, y: 511.6 }, opening_hours_note: null,
+    timezone: 'Europe/Copenhagen', published: true,
+  }];
+}

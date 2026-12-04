@@ -1,3 +1,4 @@
+import importedImages from './imported-location-images.json';
 export type LocationImage = { src: string; alt: string; width: number; height: number };
 export type LocationMedia = { logo?: LocationImage; images?: LocationImage[]; videoUrl?: string; videoThumbnail?: LocationImage; facebook?: string; instagram?: string };
 const base = '/images/vestermark-skovlandbrug';
@@ -46,7 +47,30 @@ export const locationMedia: Record<string, LocationMedia> = {
   },
   'krastrupsoegaard': { images: importedImages.krastrupsoegaard, videoUrl: 'https://www.facebook.com/reel/1474408214656370', videoThumbnail: { src: '/images/visits/krastrupsoegaard.webp', alt: 'Thumbnail til vores besøg hos Krastrupsøgaard', width: 640, height: 1138 } },
   'rosenbeck': { images: importedImages.rosenbeck },
-  'langebjerggaard-eskebjerg': { facebook: 'https://www.facebook.com/langebjerggard', instagram: 'https://www.instagram.com/langebjerggard/' },
+  'langebjerggaard-eskebjerg': { images: [
+  {
+    "src": "/images/langebjerggaard-eskebjerg/markedsbod.webp",
+    "alt": "Langebjerggårds salgsbod på Grønt Marked med kunder og lammeskind",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "src": "/images/langebjerggaard-eskebjerg/lammespegepoelse.webp",
+    "alt": "Smagsprøver på lammespegepølse ved Langebjerggårds bod",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "src": "/images/langebjerggaard-eskebjerg/kanin.webp",
+    "alt": "Vakuumpakket kanin fra Langebjerggård i markedsboden",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "src": "/images/langebjerggaard-eskebjerg/koed.webp",
+    "alt": "Vakuumpakket kød i Langebjerggårds markedsbod",
+    "width": 1600,
+    "height": 900
+  }
+], facebook: 'https://www.facebook.com/langebjerggard', instagram: 'https://www.instagram.com/langebjerggard/' },
 };
-import importedImages from './imported-location-images.json';
-

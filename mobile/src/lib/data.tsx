@@ -1,3 +1,4 @@
+import { withEditorialImages, withEditorialFarms } from './editorial-images';
 import descriptions from "../../../shared/production/reviewed-descriptions.json";
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import type { Farm, FarmImage, FarmOpeningDay } from "../../../shared/types/farm";
@@ -19,7 +20,7 @@ async function loadFarms(): Promise<AppFarm[]> {
       all.push(...page);
       if (page.length < 500) break;
     }
-    return all;
+    return withEditorialFarms(all).map(withEditorialImages);
   }
   if (__DEV__) {
     // Metro cannot lazy-load files outside its app root; keep this require development-only.
@@ -41,7 +42,7 @@ async function loadFarms(): Promise<AppFarm[]> {
         legacy_map_position: physical?.mapPosition ?? null, opening_hours_note: null,
         timezone: "Europe/Copenhagen", published: true,
       };
-    });
+    }).map(withEditorialImages);
   }
   throw new Error("Appen mangler forbindelse til butiksdatabasen.");
 }
