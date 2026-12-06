@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
 require('./lib/load-ts.cjs');
 const assert = require('node:assert/strict');
 const { parseFarmContent } = require('../shared/content-types.ts');
@@ -16,6 +17,11 @@ async function main() {
   const farm={id:'abildskaer',description:'Bundled introduction',editorial:parseFarmContent({farm_id:'abildskaer',intro:'Ny tekst fra databasen',paragraphs:[],production:blank,source_url:null})};
   assert.equal(descriptionFor(farm),'Ny tekst fra databasen');
   assert.deepEqual(profileContent(farm).paragraphs,[],'Deleting online paragraphs must not revive old local stories');
+  const buresoedal = {id:'buresoedal',description:'Kort introduktion',editorial:{...farm.editorial,farm_id:'buresoedal',updated_at:'2026-11-30T15:20:19.20317+00:00'}};
+  assert.equal(profileContent(buresoedal).paragraphs.length,3,'A newer local story must be visible on both platforms before database sync');
+  assert.match(profileContent(buresoedal).intro,/æg og kød/);
+  buresoedal.editorial.updated_at='2026-12-07T00:00:00.000Z';
+  assert.deepEqual(profileContent(buresoedal).paragraphs,[],'A later online edit/removal must supersede the dated local story');
   assert.deepEqual(productionDetails(farm),[],'Removing online claims must not revive old local claims');
   assert.equal(matchesProductionFilters(farm,{organic:true,sprayFree:false,grassFed:false}),false);
   const claim={status:'source-confirmed',note:'Delvis græsfodring',source_url:null};

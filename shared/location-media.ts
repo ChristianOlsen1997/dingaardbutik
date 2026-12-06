@@ -4,6 +4,15 @@ export type LocationMedia = { logo?: LocationImage; images?: LocationImage[]; vi
 const base = '/images/vestermark-skovlandbrug';
 export const locationMedia: Record<string, LocationMedia> = {
   'rixgaarden': { instagram: 'https://www.instagram.com/rixgaarden/' },
+  'buresoedal': {
+    images: [
+      { src: '/images/buresoedal/kvaeg.webp', alt: 'Kvæg på en græsmark hos Buresødal', width: 1600, height: 900 },
+      { src: '/images/buresoedal/gaardbutik.webp', alt: 'Buresødals gårdbutik med grøntsager i trækasser og køleskab', width: 1600, height: 900 },
+      { src: '/images/buresoedal/kaal.webp', alt: 'Kål på køl i Buresødals gårdbutik', width: 1600, height: 900 },
+      { src: '/images/buresoedal/loeg.webp', alt: 'Røde og gule løg i trækasser hos Buresødal', width: 1600, height: 900 },
+      { src: '/images/buresoedal/oksekoed.webp', alt: 'Pakker med hakket oksekød i Buresødals gårdbutik', width: 1600, height: 900 },
+    ],
+  },
   'vestermark-skovlandbrug': {
     logo: { src: `${base}/logo.webp`, alt: 'Vestermark Skovlandbrugs logo', width: 150, height: 84 },
     images: [

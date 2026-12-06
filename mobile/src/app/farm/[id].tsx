@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Feather from "@expo/vector-icons/Feather";
+import { profileContent } from "../../../../shared/profile-content";
 import { grassFedInfo } from "../../lib/grass-fed";
 import { hasOrganicProducts, organicNote } from "../../lib/organic";
 import { OrganicBadge } from "../../components/OrganicBadge";
@@ -22,13 +23,17 @@ export default function Detail() {
   if (loading || error) return <View style={page}><DataStatus /></View>;
   if (!farm) return <View style={[page, { padding: 24, gap: 18 }]}><Heading>Butikken findes ikke</Heading><Button label="Til oversigten" onPress={() => router.replace("/")} /></View>;
   const grassFed = grassFedInfo(farm);
+  const content = profileContent(farm);
   const address = [farm.address, farm.postal_code, farm.city].filter(Boolean).join(", ");
   const destination = farm.id === "den-lille-mark" ? `${farm.latitude},${farm.longitude}` : address;
   const images = [...(farm.farm_images ?? [])].sort((a,b) => a.sort_order - b.sort_order);
   return <ScrollView style={page} contentContainerStyle={{ padding: 24, paddingBottom: 50, gap: 22 }}>
     <Heading>{farm.name} {hasOrganicProducts(farm) && <OrganicBadge />}</Heading>
     <FarmGallery key={farm.id} images={images} />
-    <Copy style={{ fontSize: 17, lineHeight: 27 }}>{farm.description}</Copy>
+    <View style={{ gap: 14 }}>
+      <Copy style={{ fontFamily: t.bold, fontSize: 17, lineHeight: 27 }}>{content.intro}</Copy>
+      {content.paragraphs.map((paragraph, i) => <Copy key={i} style={{ fontSize: 15, lineHeight: 25, color: "#626b65" }}>{paragraph}</Copy>)}
+    </View>
     {organicNote(farm) && <Copy style={{ fontSize: 13, color: t.muted }}>{organicNote(farm)}</Copy>}
     {grassFed && <View style={{ gap: 6 }}>
       <Copy style={{ fontFamily: t.bold }}>Græsfodret</Copy>

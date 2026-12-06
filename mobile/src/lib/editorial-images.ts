@@ -1,6 +1,17 @@
 import { locationMedia } from '../../../shared/location-media';
 import type { Farm, FarmImage } from '../../../shared/types/farm';
 
+// Static asset references also work before the website photos have been deployed.
+const bundledImages: Record<string, number[]> = {
+  buresoedal: [
+    require('../../../public/images/buresoedal/kvaeg.webp'),
+    require('../../../public/images/buresoedal/gaardbutik.webp'),
+    require('../../../public/images/buresoedal/kaal.webp'),
+    require('../../../public/images/buresoedal/loeg.webp'),
+    require('../../../public/images/buresoedal/oksekoed.webp'),
+  ],
+};
+
 /** Supply editorial photos when the database has no gallery. Keep uploaded galleries intact. */
 export function withEditorialImages<T extends { id: string; farm_images?: FarmImage[] }>(farm: T): T {
   if (farm.farm_images?.length) return farm;
@@ -9,6 +20,7 @@ export function withEditorialImages<T extends { id: string; farm_images?: FarmIm
   return { ...farm, farm_images: photos.map((photo, index) => ({
     id: farm.id + '-editorial-' + index, farm_id: farm.id,
     url: 'https://www.dingaardbutik.dk' + photo.src,
+    ...(bundledImages[farm.id]?.[index] !== undefined ? { local_source: bundledImages[farm.id][index] } : {}),
     alt_text: photo.alt, caption: null, sort_order: index,
   })) };
 }
