@@ -1278,26 +1278,6 @@ export const locations: Location[] = [
     "website": "https://www.facebook.com/61562716573919"
   },
   {
-    "id": "den-glade-bondemand",
-    "name": "Den Glade Bondemand",
-    "region": "nordjylland",
-    "address": "Stavadvej 351",
-    "postalCode": "9700",
-    "city": "Brønderslev",
-    "mapPosition": {
-      "x": 260.2,
-      "y": 157.0
-    },
-    "coordinates": {
-      "latitude": 57.24959809,
-      "longitude": 9.76096056
-    },
-    "description": "Kød, æg, grøntsager og lokale råvarer.",
-    "source": "https://danskegaarde.dk/den-glade-bondemand",
-    "phone": "40134349",
-    "website": "https://www.facebook.com/DenGladeBondemand"
-  },
-  {
     "id": "hvolbaekgaard",
     "name": "Hvolbækgaard Økoæg",
     "region": "midtjylland",

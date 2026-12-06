@@ -173,12 +173,6 @@
     "note": null,
     "checked_at": "2026-11-02"
   },
-  "den-glade-bondemand": {
-    "status": "source-confirmed",
-    "source_url": "https://blokhus.dk/spegepoelser-og-oksegriller-hitter/",
-    "note": "Producenten beskriver dyr, der får græs og hø. Medtaget som delvis græsfodring; ikke en oplysning om 100 % græsfodring.",
-    "checked_at": "2026-11-30"
-  },
   "den-glade-gris": {
     "status": "unconfirmed",
     "source_url": null,
