@@ -1,0 +1,2066 @@
+[
+  {
+    "id": "aakandegaard",
+    "name": "Åkandegård",
+    "description": "Selvbetjent gårdbutik med græsæg og sæsonens frugt og grønt.",
+    "city": "Vemmelev",
+    "website_url": "https://aakandegaard.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "aarstiderne",
+    "name": "Aarstidernes Gårdbutik – Krogerup",
+    "description": "Økologisk frugt og grønt, brød, mejeriprodukter og kolonialvarer. Café ved siden af gårdbutikken.",
+    "city": "Humlebæk",
+    "website_url": "https://kundeservice.aarstiderne.com/da/articles/3919-vores-cafe-og-gardbutik-pa-krogerup-i-humlebaek",
+    "facebook_url": null
+  },
+  {
+    "id": "abildskaer",
+    "name": "Abildskær Gård",
+    "description": "Økologisk kød fra familiegården.",
+    "city": "Rødding",
+    "website_url": "https://abildskaergaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "adamsgaarden",
+    "name": "Adamsgården",
+    "description": "Familiedrevet gårdbutik med kartofler, jordbær, grøntsager og sæsonvarer.",
+    "city": "Jyderup",
+    "website_url": "https://www.adamsgaarden.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "ausumgaard",
+    "name": "Ausumgaard",
+    "description": "Selvbetjent gårdbutik ved Ausumgaard med gårdens egne kødvarer og mel.",
+    "city": "Hjerm",
+    "website_url": "https://ausumgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "baaring-vig-frugtplantage",
+    "name": "Båring Vig Frugtplantage",
+    "description": "Familiedrevet frugtplantage med gårdbutik, æbler, pærer, most og selvpluk i sæsonen.",
+    "city": "Asperup",
+    "website_url": "https://www.baaringvigfrugt.com/",
+    "facebook_url": null
+  },
+  {
+    "id": "bigaard-oekologisk-gartneri",
+    "name": "Bigaard Økologisk Gartneri",
+    "description": "Økologisk gartneri med gårdbutik, sæsonens grøntsager, kartofler og jordbær.",
+    "city": "Padborg",
+    "website_url": "http://bigaard.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "birkemosegaard",
+    "name": "Birkemosegaard",
+    "description": "Økologiske grøntsager, frugt, bær og oksekød samt delikatesser og gårdrestaurant.",
+    "city": "Sjællands Odde",
+    "website_url": "https://www.birkemosegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "birthesminde",
+    "name": "Birthesminde",
+    "description": "Gårdbutik med selvbetjent salg af kød og charcuteri fra gårdens egne grise og får.",
+    "city": "Vipperød",
+    "website_url": "https://www.birthesminde.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "bodebjergvej-42",
+    "name": "Gårdbutikken Bodebjergvej 42",
+    "description": "Økologisk oksekød og lammekød fra gårdens egne dyr samt most, marmelade og lokale specialiteter på Vestfyn.",
+    "city": "Glamsbjerg",
+    "website_url": "https://www.bodebjergvej.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "boegebjerggaard",
+    "name": "Bøgebjerggaard",
+    "description": "Gårdbutik med selvbetjening og hjemmelavede delikatesser.",
+    "city": "Assens",
+    "website_url": "https://bogebjerggardsgaardbutik.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "brodamgaard",
+    "name": "Brodamgaard",
+    "description": "Selvbetjent gårdbutik med sæsonens økologiske grøntsager og æg fra frilandshøns ved Vodskov.",
+    "city": "Vodskov",
+    "website_url": "https://brodamgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "butik-pilti",
+    "name": "Butik Pilti",
+    "description": "Socialøkonomisk gårdbutik under Marjatta med grøntsager og udvalgte fødevarer.",
+    "city": "Tappernøje",
+    "website_url": "https://marjatta.dk/om-marjatta/butik-pilti/",
+    "facebook_url": null
+  },
+  {
+    "id": "byaasgaard-gaardbutik",
+    "name": "Byaasgaard Gårdbutik",
+    "description": "Gårdbutik og kaffebar med egne grøntsager, æg og lokale fødevarer.",
+    "city": "Hundested",
+    "website_url": "https://byaas.dk/farmshop/",
+    "facebook_url": null
+  },
+  {
+    "id": "ditlevsdal-bison-farm",
+    "name": "Ditlevsdal Bison Farm",
+    "description": "Gårdbutik på bisonfarmen med bisonkød fra egne dyr.",
+    "city": "Morud",
+    "website_url": "https://ditlevsdal.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "dreyers",
+    "name": "Dreyers Gårdbutik",
+    "description": "Økologisk okse- og kalvekød samt lam, gris, fjerkræ og æg.",
+    "city": "Odense SV",
+    "website_url": "https://xn--dreyersgrdbutik-olb.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "drivhuset",
+    "name": "Drivhuset",
+    "description": "Gårdbutik med grøntsager og mulighed for bestilling af grøntsagskasser. Ring inden besøget.",
+    "city": "Gedsted",
+    "website_url": "https://www.drivhuset-eva.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "elkaerholm-aroniabaer",
+    "name": "Elkærholm Aroniabær",
+    "description": "Gårdbutik ved aroniaplantagen med aroniasaft og andre bærprodukter.",
+    "city": "Egtved",
+    "website_url": "https://www.elkaerholm.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "elmegaarden",
+    "name": "Elmegaarden",
+    "description": "Gårdbutik med ost og andre produkter fra gårdens eget mejeri.",
+    "city": "Sommersted",
+    "website_url": "https://elmegaarden.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "faellinggaard",
+    "name": "Fællinggaard",
+    "description": "Gårdbutik med kød fra gårdens skotske højlandskvæg samt udvalgte delikatesser.",
+    "city": "Broby",
+    "website_url": "https://www.faellinggaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "fiskbaek",
+    "name": "Fiskbæk Gårdbutik",
+    "description": "Æg fra fritgående høns, pasteuriseret mælk, æblemost og honning ved Gråsten Landbrugsskole.",
+    "city": "Gråsten",
+    "website_url": "https://gl.dk/fiskbaek-gaardbutik/",
+    "facebook_url": null
+  },
+  {
+    "id": "fjordvang-frugtplantage",
+    "name": "Fjordvang Frugtplantage",
+    "description": "Frugtplantage med gårdbutik og håndplukkede æbler og pærer. Kør ind fra Hasmarkmosen ved nr. 18.",
+    "city": "Otterup",
+    "website_url": "http://www.fjordvangfrugtplantage.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "freerslev-kotel",
+    "name": "Freerslev Kotel",
+    "description": "Gårdbutik med oksekød fra eget kvæg, friske æg samt hjemmelavet syltetøj og saft.",
+    "city": "Gørløse",
+    "website_url": "https://www.freerslevkotel.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "fridalund",
+    "name": "Fridalund",
+    "description": "Gårdbutik med økologiske grøntsager og æg fra gårdens egen produktion.",
+    "city": "Martofte",
+    "website_url": "https://www.fridalund.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "fru-hansens",
+    "name": "Fru Hansens Butik & Café",
+    "description": "Butik med delikatesser og café i Drastrup.",
+    "city": "Randers SØ",
+    "website_url": "https://fru.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "frugthaven",
+    "name": "Frugthaven",
+    "description": "Gårdbutik med æbler og pærer efter sæson, egen æblemost, marmelade og honning.",
+    "city": "Skørping",
+    "website_url": "http://www.frugtogmost.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "frydendal-ismejeri",
+    "name": "Frydendal Ismejeri",
+    "description": "Gårdbutik med hjemmelavet is og danske grøntsager i sæsonen.",
+    "city": "Sønderborg",
+    "website_url": "http://frydendal-ismejeri.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "frydenlund-slots-frugtplantage-gaardbutikken",
+    "name": "Frydenlund Slots Frugtplantage, Gårdbutikken",
+    "description": "Gårdbutik ved frugtplantagen med håndplukket frugt, most, marmelade og is.",
+    "city": "Vedbæk",
+    "website_url": "https://www.frydenlundslot.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "fuglehal-landbrug",
+    "name": "Fuglehal Landbrug",
+    "description": "Gårdbutik med okse-, kalve- og lammekød samt pålæg fra egne dyr. Der sælges også æg.",
+    "city": "Ølsted",
+    "website_url": "https://www.fuglehal.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "fynshoved-cafe",
+    "name": "Fynshoved Café",
+    "description": "Gårdbutik og café med okse- og lammekød fra egne naturplejedyr.",
+    "city": "Martofte",
+    "website_url": "https://fynshovedgaardbutik.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "gaardagergaard",
+    "name": "Gårdagergård",
+    "description": "Gårdbutik med selvbetjening, sæsonens frugt, most og andre produkter fra gården.",
+    "city": "Slagelse",
+    "website_url": "https://www.gaardagergaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "gaardstoften",
+    "name": "Gårdstoften",
+    "description": "Gårdbutik med svinekød, pølser, bacon og leverpostej fra egne grise samt salg af æbletræer.",
+    "city": "Ringsted",
+    "website_url": "https://gaardstoften.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "gartneriet-lumbygaard",
+    "name": "Gartneriet Lumbygaard",
+    "description": "Gartneri med stalddørssalg af grøntsager, æg og kød fra egne dyr.",
+    "city": "Odense N",
+    "website_url": "https://www.lumbygaard.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "gartneriet-roedmose",
+    "name": "Gartneriet Rødmose",
+    "description": "Biodynamiske og økologiske grøntsager og frugt. Vejbod ved gartneriet i Tiufkær samt torvesalg.",
+    "city": "Viuf",
+    "website_url": "https://www.roedmose.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "gloevermosegaard",
+    "name": "Gløvermosegaard",
+    "description": "Gårdbutik og besøgslandbrug med kød, æg og sæsonens fjerkræ. Begrænset åbningstid; tjek før besøget.",
+    "city": "Havdrup",
+    "website_url": "https://glovermosegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "grennessminde",
+    "name": "Grennessminde Gårdbutik",
+    "description": "Økologisk gartneri med grøntsager, planter, bagværk, café og gårdbutik.",
+    "city": "Taastrup",
+    "website_url": "https://gminde.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "guldager-highland-cattle",
+    "name": "Guldager Highland Cattle",
+    "description": "Gårdbutik med oksekød fra skotsk højlandskvæg og produkter fra eget slagteri.",
+    "city": "Esbjerg N",
+    "website_url": "https://www.guldagerhighlandcattle.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "haekbaek-oekologiske-frugtplantage",
+    "name": "Hækbæk Økologiske Frugtplantage",
+    "description": "Økologisk frugtplantage med vejbod, æbler, pærer, jordbær og most efter sæson.",
+    "city": "Asnæs",
+    "website_url": "https://www.haekbaek.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "hallegaard",
+    "name": "Hallegård",
+    "description": "Gårdbutik og pølsemageri på Bornholm med kød, spegepølser, grillpølser og charcuteri. Også webshop.",
+    "city": "Østermarie",
+    "website_url": "https://hallegaard.eu/",
+    "facebook_url": null
+  },
+  {
+    "id": "hegnsholt",
+    "name": "Hegnsholt",
+    "description": "Økologisk smålandbrug og gårdbutik med æg, grøntsager og surdejsbageri ved Lejre.",
+    "city": "Lejre",
+    "website_url": "https://www.hegnsholt.net/",
+    "facebook_url": null
+  },
+  {
+    "id": "hegnstrup-oekologisk-jordbrug",
+    "name": "Hegnstrup Økologisk Jordbrug",
+    "description": "Gårdbutik med æg, grøntsager, frugt, bær og honning fra eget økologisk jordbrug.",
+    "city": "Slangerup",
+    "website_url": "https://www.hegnstrup.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "hestehavegaard-frugtplantage",
+    "name": "Hestehavegård Frugtplantage",
+    "description": "Frugtplantage med gårdbutik, der sælger æbler, pærer, most og sæsonens øvrige frugt og grønt.",
+    "city": "Sønderborg",
+    "website_url": "https://hestehavefrugt.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "hoejgaard",
+    "name": "Højgaard Hereford",
+    "description": "Hereford-oksekød fra gårdens egne dyr.",
+    "city": "Gadstrup",
+    "website_url": "https://hojgaard-hereford.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "holistia",
+    "name": "Holistia",
+    "description": "Gartneri med gårdbutik og sæsonvarer. Se hjemmesiden for det aktuelle udvalg.",
+    "city": "Odense N",
+    "website_url": "https://holistia.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "holmelund",
+    "name": "Holmelund & Ko",
+    "description": "Græsfodret oksekød fra gårdens egne dyr.",
+    "city": "Ringe",
+    "website_url": "https://holmelund-ko.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "jysk-naturkoed",
+    "name": "Jysk Naturkød",
+    "description": "Webshop med økologisk kød.",
+    "city": "Låsby",
+    "website_url": "https://www.jysknaturkoed.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "kaloe-oekologisk-gaardbutik",
+    "name": "Kalø Økologisk Gårdbutik",
+    "description": "Økologisk gårdbutik ved Kalø Landbrugsskole med sæsonens grøntsager og kød fra skolens landbrug og lokale producenter.",
+    "city": "Rønde",
+    "website_url": "https://videndjurs.dk/kaloe-oekologisk-landbrugsskole/kaloe-oekologisk-gaardbutik",
+    "facebook_url": null
+  },
+  {
+    "id": "gaardbutikken-marielyst",
+    "name": "Gårdbutikken Marielyst",
+    "description": "Grøntsager og bær fra egne marker, bl.a. kartofler, jordbær, asparges og rabarber. Desuden most, honning og andre lokale specialiteter.",
+    "city": "Væggerløse",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "karensminde-frugtplantage",
+    "name": "Karensminde Frugtplantage",
+    "description": "Frugtplantage med gårdbutik og selvpluk. Æbler, pærer og bær efter sæson.",
+    "city": "Odder",
+    "website_url": "https://www.karensminde-frugt.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "kildegaarden-highland-cattle",
+    "name": "KildeGaarden Highland Cattle",
+    "description": "Gårdbutik med oksekød fra eget skotsk højlandskvæg.",
+    "city": "Nyborg",
+    "website_url": "https://kildegaarden-hlc.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "kirstineborg",
+    "name": "Kirstineborg",
+    "description": "Frugtplantage med gårdbutik og frugt fra egen avl. Sæsonen starter typisk sidst i august og varer, til høsten er solgt.",
+    "city": "Hjortshøj",
+    "website_url": "https://kirstineborg.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "klippingegaard",
+    "name": "Klippingegård",
+    "description": "Gårdbutik på Stevns med grøntsager fra gårdens egen dyrkning. Udvalget følger sæsonen.",
+    "city": "Klippinge",
+    "website_url": "https://www.klippingegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "knabegaarden",
+    "name": "Knabegaarden",
+    "description": "Familiedrevet gårdbutik med grønne, hvide og violette asparges, kartofler, rabarber og andre sæsongrøntsager. Sæsonåben typisk fra slutningen af april til Sankt Hans, afhængigt af vejret.",
+    "city": "Faaborg",
+    "website_url": "https://www.knabegaarden.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "kokaergaard",
+    "name": "Kokærgård",
+    "description": "Økologisk grisekød, græsæg, æblemost og honning.",
+    "city": "Christiansfeld",
+    "website_url": "https://kokaergaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "kraemmergaard",
+    "name": "Kræmmergård",
+    "description": "Gårdbutik og frilandsgartneri med kartofler, jordbær, æbler og most fra egen produktion samt lokale specialiteter. Selvpluk i sæsonen.",
+    "city": "Bækmarksbro",
+    "website_url": "https://kraemmergaard.dk/gaardbutik/",
+    "facebook_url": null
+  },
+  {
+    "id": "krastrupsoegaard",
+    "name": "Krastrupsøgaard",
+    "description": "Gårdbutik med kød, kødpakker og tilberedte madvarer.",
+    "city": "Skørping",
+    "website_url": "https://krastrupsoegaard.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "kroghs-groent",
+    "name": "Kroghs Grønt",
+    "description": "Gårdbutik med jordbær, ærter, kartofler og asparges fra egne marker samt øvrige sæsonvarer.",
+    "city": "Bylderup-Bov",
+    "website_url": "https://kroghs-groent.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "krogsholm-frugt",
+    "name": "Krogsholm Frugt",
+    "description": "Gårdbutik og mosteri på Bornholm med frugt, grøntsager, æblemost, saft og marmelade. Egne afgrøder dyrkes uden sprøjtemidler.",
+    "city": "Rønne",
+    "website_url": "https://krogsholmfrugt.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "lammefjordens-spisekammer",
+    "name": "Lammefjordens spisekammer",
+    "description": "Gårdbutik med kartofler og sæsonens grøntsager fra Lammefjorden.",
+    "city": "Fårevejle",
+    "website_url": "https://lammefjordens-spisekammer.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "lindegaarden",
+    "name": "Lindegaardens Gårdbutik",
+    "description": "Gårdbutik i Hajstrup med kød, frugt, grøntsager og lokale varer.",
+    "city": "Haderslev",
+    "website_url": "https://www.lindegaardens.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "lolle-frugt",
+    "name": "Lolle Frugt",
+    "description": "Frugtplantage med gårdbutik, selvbetjening, frugt og æblemost. Mulighed for selvpluk i sæsonen.",
+    "city": "Sakskøbing",
+    "website_url": "https://www.lollefrugt.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "lundsbjerggaard",
+    "name": "Lundsbjerggaard",
+    "description": "Gårdbutik med is og oksekød fra gårdens Jersey-køer.",
+    "city": "Søndersø",
+    "website_url": "https://lundsbjerggaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "lystbaekgaard",
+    "name": "Lystbækgaard",
+    "description": "Gårdbutik på fåregården Lystbækgaard med varer fra fåreholdet.",
+    "city": "Ulfborg",
+    "website_url": "https://www.lystbaekgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "lystlunden",
+    "name": "Lystlunden",
+    "description": "Gårdbutik med jordbær og kartofler. Udvalget følger høstsæsonen.",
+    "city": "Almind",
+    "website_url": "https://lystlunden.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "madsens",
+    "name": "Madsen’s Gårdbutik",
+    "description": "Gårdbutik med kød og slagtervarer ved Nr. Onsild Slagtehus.",
+    "city": "Hobro",
+    "website_url": "https://www.madsensgaardbutik.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "moeltrup",
+    "name": "Møltrup",
+    "description": "Gårdbutik på Møltrup med kød, pølser og varer fra stedets eget køkken.",
+    "city": "Vildbjerg",
+    "website_url": "https://moltrup.dk/mad/gardbutikken",
+    "facebook_url": null
+  },
+  {
+    "id": "munkebjerggaard",
+    "name": "Munkebjerggård",
+    "description": "Gårdbutik med sæsonens grøntsager, frugt og bær fra marken samt madvarer fra eget køkken.",
+    "city": "Fårevejle",
+    "website_url": "https://munkebjerggaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "naturmaelk-butikken",
+    "name": "Naturmælk – Butikken",
+    "description": "Selvbetjent mejeriudsalg med økologiske mejeriprodukter og ost fra Naturmælk. Gavekurve og specialbestillinger aftales på forhånd.",
+    "city": "Tinglev",
+    "website_url": "https://www.xn--naturmlk-o0a.dk/besoeg-vores-butik/",
+    "facebook_url": null
+  },
+  {
+    "id": "noerbys-groentsager",
+    "name": "Nørbys Grøntsager",
+    "description": "Økologisk gårdbutik på Stevns med årstidens grøntsager, kartofler og jordbær fra egen produktion.",
+    "city": "Klippinge",
+    "website_url": "https://norbysgrontsager.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "noerregaarden",
+    "name": "Nørregaarden Gårdbutik",
+    "description": "Kød, grøntsager, æg, honning og lokale specialiteter.",
+    "city": "Løgstør",
+    "website_url": "https://www.norregaardens.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "oekogaardene",
+    "name": "Økogårdene Skjern Enge",
+    "description": "Økologisk kød, æg og specialiteter. Gårdbutik og afhentning hos St. Gaasdal.",
+    "city": "Skjern",
+    "website_url": "https://oekogaardene.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "oekoladen",
+    "name": "Økoladen",
+    "description": "Økologiske grøntsager, kød, oste, mejerivarer og kolonialvarer.",
+    "city": "Ringkøbing",
+    "website_url": "https://www.okoladen.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "oester-hegnet",
+    "name": "Øster Hegnet",
+    "description": "Gårdbutik med jordbær, kartofler, saft og honning. Selvpluk af jordbær i sæsonen.",
+    "city": "Roslev",
+    "website_url": "https://oesterhegnet.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "oestergaard-frugt-most",
+    "name": "Østergaard Frugt & Most",
+    "description": "Gårdbutik ved frugtplantagen med æbler, pærer, most og honning. Frugtsalget følger sæsonen.",
+    "city": "Jægerspris",
+    "website_url": "https://oefm.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "over-ugilt",
+    "name": "Over Ugilt Gårdbutik",
+    "description": "Gårdbutik med oksekød, svinekød, kylling, æg og lokale specialiteter ved Hjørring.",
+    "city": "Hjørring",
+    "website_url": "https://www.over-ugilt.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "palleshavegaard",
+    "name": "Palleshavegaard",
+    "description": "Økologiske grøntsager, kød, mel, most og biodynamiske produkter.",
+    "city": "Ringe",
+    "website_url": "https://palleshavegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "paradiset",
+    "name": "Paradiset",
+    "description": "Gårdbutik og stalddørssalg med sæsonens grøntsager og udvalgte fødevarer.",
+    "city": "Malling",
+    "website_url": "https://paradiset-gb.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "peters-gartneri",
+    "name": "Peters Gartneri",
+    "description": "Økologisk gårdbutik med grøntsager, frugt, bær og krydderurter fra gartneriet. Udvalget følger sæsonen.",
+    "city": "Beder",
+    "website_url": "https://petersgartneri.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "peterslyst",
+    "name": "Peterslyst",
+    "description": "Gårdbutik med kartofler, jordbær, grøntsager, æg og honning. Udvalget følger sæsonen.",
+    "city": "Hasselager",
+    "website_url": "https://peterslyst.com/",
+    "facebook_url": null
+  },
+  {
+    "id": "pluk-selv-aarhus",
+    "name": "Pluk Selv Aarhus",
+    "description": "Økologisk selvpluk af jordbær, ærter, kartofler, kål, græskar og blomster efter sæson. Tjek hjemmesiden for aktuelle afgrøder og sæsonåbning.",
+    "city": "Aarhus N",
+    "website_url": "https://pluk-selv.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "poetgaard-faareost-gaardmejeri",
+    "name": "Pøtgaard - Fåreost Gårdmejeri",
+    "description": "Gårdmejeri med selvbetjent gårdbutik, fåreoste samt kød og pølser fra egne lam og frilandsgrise.",
+    "city": "Tjele",
+    "website_url": "https://poetgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "raunsmed-fjerkraefarm",
+    "name": "Raunsmed fjerkræfarm",
+    "description": "Gårdbutik ved fjerkræfarmen med fjerkræ, æg og andre varer fra gården.",
+    "city": "Løkken",
+    "website_url": "https://raunsmed.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "roenhave-slagteren",
+    "name": "RønhaveSlagteren",
+    "description": "Slagterbutik på Rønhave med fersk kød, pølser, pålæg og færdigretter. Også webshop.",
+    "city": "Sønderborg",
+    "website_url": "https://www.ronhaveslagteren.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "rokkedysse",
+    "name": "Rokkedysse",
+    "description": "Gårdbutik ved bærplantagen med sæsonens bær og frugt. Butikken er sæsonåben, og der tilbydes også selvpluk.",
+    "city": "Værløse",
+    "website_url": "https://rokkedysse.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "rosagergaard-gaardbutik",
+    "name": "Rosagergaard Gaardbutik",
+    "description": "Gårdbutik med kød og æg fra egne dyr. Vinterlukket; tjek sæson og åbning før besøget.",
+    "city": "Marstal",
+    "website_url": "http://www.rosagergaard.com/",
+    "facebook_url": null
+  },
+  {
+    "id": "rosenbeck",
+    "name": "Rosenbeck Frilandskød",
+    "description": "Frilandskød, pølser og pålæg. Gårdbutik og webshop.",
+    "city": "Dronninglund",
+    "website_url": "https://frilandskoed.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "samsoe-baer",
+    "name": "Samsø Bær",
+    "description": "Gårdbutik ved bærproduktionen med marmelade, saft, rapsolie og snaps.",
+    "city": "Samsø",
+    "website_url": "https://samsobaer.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "sdr-vissing-torvehal",
+    "name": "Sdr. Vissing Torvehal",
+    "description": "Gårdbutik med selvbetjening og et udvalg af fødevarer fra lokale producenter.",
+    "city": "Brædstrup",
+    "website_url": "https://torvehallen.com/",
+    "facebook_url": null
+  },
+  {
+    "id": "sidinge",
+    "name": "Sidinge",
+    "description": "Gårdbutik ved frugtplantagen med egne produkter og udvalgte fødevarer.",
+    "city": "Vig",
+    "website_url": "https://sidinge.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "skelbjerggaard",
+    "name": "Skelbjerggaard",
+    "description": "Gårdbutik med selvbetjening, kartofler, løg, hvidløg og sæsonens grøntsager. Selvpluk af jordbær i sæsonen.",
+    "city": "Højby",
+    "website_url": "https://www.skelbjerggaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "skodsboel-fjerkrae",
+    "name": "Skodsbøl Fjerkræ",
+    "description": "Gårdbutik med frilandsfjerkræ. Salget er sæsonbestemt; kontakt gården om bestilling og afhentning.",
+    "city": "Broager",
+    "website_url": "https://finnh.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "skotsgaard",
+    "name": "Skotsgaard Gårdbutik",
+    "description": "Kød, vildt, charcuteri, ost og delikatesser fra udvalgte producenter. Også drikkevarer og gavekurve.",
+    "city": "Bredsten",
+    "website_url": "https://skotsgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "soeagergaard",
+    "name": "Søagergård Regenerativt Jordbrug",
+    "description": "Æg, mejeriprodukter, græsfodret oksekød, skovgris og honning fra regenerativt jordbrug. Bestil online til afhentning på gården eller på afhentningssteder i København.",
+    "city": "Smørum",
+    "website_url": "https://soeagergaard.com/",
+    "facebook_url": null
+  },
+  {
+    "id": "solhoejgaard-oekologi",
+    "name": "Solhøjgård Økologi",
+    "description": "Økologisk svinekød fra gårdens egne frilandsgrise. Udskæringer i gårdbutikken og halve grise efter forudbestilling.",
+    "city": "Gadbjerg",
+    "website_url": "https://xn--solhjgrdkologi-qib51af.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "solkaergaard",
+    "name": "Solkærgaard Gårdbutik",
+    "description": "Gårdbutik ved Kværs med oksekød fra gårdens egne Angus-kvæg. Mulighed for bestilling og forudbestilling af kød.",
+    "city": "Gråsten",
+    "website_url": "https://solkaergaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "solskin",
+    "name": "Solskin",
+    "description": "Økologiske og biodynamiske grøntsager, bær og kød fra gården i Taps.",
+    "city": "Christiansfeld",
+    "website_url": "https://solskin.biz/",
+    "facebook_url": null
+  },
+  {
+    "id": "stengaarden",
+    "name": "Stengårdens Gårdbutik",
+    "description": "Økologiske grøntsager, frugt, bær, æg og oksekød.",
+    "city": "Birkerød",
+    "website_url": "https://stengaardenoko.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "stensboelgaard",
+    "name": "Stensbølgård",
+    "description": "Økologisk oksekød, æg og grøntsager fra gården i Kyndeløse.",
+    "city": "Kirke Hyllinge",
+    "website_url": "https://stensbolgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "stevninggaard-frugt-og-baer",
+    "name": "Stevninggård Frugt og Bær",
+    "description": "Frugtplantage med stalddørssalg af sæsonens frugt og grøntsager samt mulighed for selvpluk.",
+    "city": "Nordborg",
+    "website_url": "https://www.stevninggaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "thorshoejgaard",
+    "name": "Thorshøjgaard",
+    "description": "Biodynamisk gårdbutik med lamme-, svine-, kalve- og oksekød fra egne dyr. Udvalget afhænger af slagtning.",
+    "city": "Dronningmølle",
+    "website_url": "https://www.thorshoejgaard-biodynamisk.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "thy-lam",
+    "name": "Thy Lam",
+    "description": "Gårdbutik med lammekød, skind og uld fra egne får.",
+    "city": "Snedsted",
+    "website_url": "http://thy-lam.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "toftegaard-oekologi",
+    "name": "Toftegaard Økologi",
+    "description": "Økologiske æg, kød fra gårdens frilandsdyr og grøntsager efter sæson. Familiedrevet landbrug med gårdbutik.",
+    "city": "Nørre Nebel",
+    "website_url": "https://www.toftegaardokologi.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "torup-bakkegaard-orelund",
+    "name": "Torup Bakkegård og Orelund",
+    "description": "Sæsonens frugt og grøntsager fra egne marker, blandt andet asparges, kartofler og jordbær. Gårdbutik med kød, brød, mel og fynske delikatesser fra lokale producenter.",
+    "city": "Assens",
+    "website_url": "https://torupbakkegaard.dk/gaardbutikken/",
+    "facebook_url": null
+  },
+  {
+    "id": "tothaven",
+    "name": "Tothaven",
+    "description": "Gårdmejeri med gedeost, yoghurt og is samt café og besøgsdyr.",
+    "city": "Hundested",
+    "website_url": "https://tothaven.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "troldgaarden",
+    "name": "Troldgaarden",
+    "description": "Økologisk gårdbutik i Vedslet ved Horsens med kød fra sortbrogede grise, græsfodret oksekød, charcuteri og honning.",
+    "city": "Hovedgård",
+    "website_url": "https://troldgaarden.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "varde-aadal",
+    "name": "Varde Ådal Lam",
+    "description": "Økologisk lam, gris, fjerkræ, æg og ost.",
+    "city": "Varde",
+    "website_url": "https://www.vardeaadallam.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "vester-krogsgaard",
+    "name": "Vester Krogsgaard",
+    "description": "Økologiske kyllinger, oksekød, grisekød og ænder fra Thy.",
+    "city": "Snedsted",
+    "website_url": "https://www.vesterkrogsgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "vibaekgaard",
+    "name": "Vibækgård",
+    "description": "Gårdbutik på Møn med kartofler, ærter og jordbær fra egen dyrkning samt øvrige fødevarer.",
+    "city": "Stege",
+    "website_url": "https://vibaekgaard.com",
+    "facebook_url": null
+  },
+  {
+    "id": "vores-lille-gaard",
+    "name": "Vores Lille Gård",
+    "description": "Økologisk kød fra gårdens egne fritgående dyr samt økologiske græsæg. Gårdbutik, webshop og æggehytte på gårdspladsen. Besøg til køb af kød kan også aftales telefonisk.",
+    "city": "Sorø",
+    "website_url": "https://voreslillegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "gaardbutik-paa-ajstrupvej",
+    "name": "Gårdbutik på Ajstrupvej",
+    "description": "Sæsonåben gårdbutik med jordbær, kartofler, ærter, kål og øvrig frugt og grønt.",
+    "city": "Malling",
+    "website_url": "https://gaardbutik-paa-ajstrupvej.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "kildegaardbutik",
+    "name": "Kildegaardbutik",
+    "description": "Gårdbutik og vejbod med kartofler, jordbær, grøntsager og most. Udvalget følger sæsonen.",
+    "city": "Millinge",
+    "website_url": "https://www.kildegaardbutik.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "roenhoejgaard",
+    "name": "Rønhøjgaard",
+    "description": "Gårdbutik med økologiske frilandsænder og andre fjerkræprodukter.",
+    "city": "Farsø",
+    "website_url": "https://roenhoejgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "lindbjerggaard",
+    "name": "Lindbjerggård",
+    "description": "Gårdbutik med økologisk oksekød og fjerkræ.",
+    "city": "Randers NØ",
+    "website_url": "https://lindbjerggaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "hopballe-moelle",
+    "name": "Hopballe Mølle",
+    "description": "Gårdbutik ved Hopballe Mølle med gårdens kyllinger og andre fødevarer.",
+    "city": "Jelling",
+    "website_url": "https://www.hopballe.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "oekobo-bjoernoe",
+    "name": "Økobo – Bjørnø Gårdbutik",
+    "description": "Selvbetjent økologisk gårdbutik på Bjørnø med sæsonens grøntsager, æg, oksekød, delikatesser og Skarø is. Grøntkasser til afhentning i Faaborg kan bestilles hos producenten.",
+    "city": "Bjørnø",
+    "website_url": "https://www.okobo.dk/grdbutik",
+    "facebook_url": null
+  },
+  {
+    "id": "rosilde-hoejgaard",
+    "name": "Rosilde Højgård",
+    "description": "Økologisk landbrug med gårdbutik, kartofler og sæsonens grøntsager.",
+    "city": "Nyborg",
+    "website_url": "https://www.rosilde-hoejgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "vild-hvede",
+    "name": "Vild Hvede",
+    "description": "Økologisk, stenkværnet mel fra eget mikromølleri, hele kerner og friskbagt brød. Gårdbutik, bageri og webshop.",
+    "city": "Veflinge",
+    "website_url": "https://vildhvede.com/",
+    "facebook_url": null
+  },
+  {
+    "id": "avernakoe-gaardbutik",
+    "name": "Avernakø Gårdbutik",
+    "description": "Gårdbutik på Avernakø med okse- og lammekød, grøntsager og most fra egen frugtplantage.",
+    "city": "Avernakø",
+    "website_url": "https://avernakø-gårdbutik.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "det-lille-oekori",
+    "name": "Det lille Økori",
+    "description": "Økologisk mikrolandbrug med selvbetjent gårdbutik. Sæsonens grøntsager, østershatte, mikrogrønt og æg fra gårdens høns.",
+    "city": "Stenderup",
+    "website_url": "https://detlilleoekori.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "egebjerggaard-groent",
+    "name": "Egebjerggård Grønt",
+    "description": "Grøntsager fra egen gravefri køkkenhave, æg og honning. Gårdbutik med sæsonens udvalg samt køkkenhavekurser og workshops.",
+    "city": "Asperup",
+    "website_url": "https://egebjerggaardgroent.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "fuglsanggaard",
+    "name": "Fuglsanggaard",
+    "description": "Gårdbutik og selvplukhave i Roneklint med sæsonens bær, grøntsager og krydderurter samt syltetøj, saft og is med egne bær.",
+    "city": "Præstø",
+    "website_url": "https://www.fuglsanggaard.info/",
+    "facebook_url": null
+  },
+  {
+    "id": "klintholm-gods",
+    "name": "Klintholm Gods",
+    "description": "Gårdbutik ved Klintholm Gods med Hereford-kød fra godsets naturplejende kvæg. Sæsonåbent; tjek gårdens aktuelle åbningstider inden besøget.",
+    "city": "Borre",
+    "website_url": "https://www.klintholm.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "moellehoej",
+    "name": "Møllehøj – Fra bonden til kunden",
+    "description": "Sæsonens grøntsager, frugt og æg fra egne høns. Gårdbutik og café i Søsum.",
+    "city": "Veksø Sjælland",
+    "website_url": "https://www.xn--mllehj-byae.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "tinnetgaard",
+    "name": "Tinnetgaard",
+    "description": "Økologisk gårdbutik og besøgslandbrug med kød og produkter fra gården.",
+    "city": "Vonge",
+    "website_url": "https://www.tinnetgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "soenderho",
+    "name": "Sønderho",
+    "description": "Gårdbutik på Fanø med æg, kød og lokale specialiteter.",
+    "city": "Fanø",
+    "website_url": "https://sonderhogaardbutik.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "skovloekke",
+    "name": "Skovløkke",
+    "description": "Gårdbutik med kartofler, jordbær og grøntsager fra eget gartneri. Sæsonåbent.",
+    "city": "Marslev",
+    "website_url": "https://skovloekke.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "hebbelstrupgaard-is",
+    "name": "Hebbelstrupgaard Is",
+    "description": "Gårdbutik og café på Hebbelstrupgaard med hjemmelavet is. Tjek sæson og åbningstider.",
+    "city": "Hjørring",
+    "website_url": "https://www.hebbelstrupgaard.com/",
+    "facebook_url": null
+  },
+  {
+    "id": "uldum-moelle",
+    "name": "Uldum Mølle",
+    "description": "Økologisk mel, gryn og hele kerner fra den historiske mølle. Møllebutikken er en del af møllemuseet.",
+    "city": "Uldum",
+    "website_url": "https://uldummolle.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "lamdrup-naturkoed",
+    "name": "Lamdrup Naturkød",
+    "description": "Gårdbutik med oksekød fra græsfodret kvæg. Både udskæringer og større portioner efter bestilling.",
+    "city": "Gislev",
+    "website_url": "https://lamdrupnaturkød.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "yduns-have",
+    "name": "Yduns Have",
+    "description": "Økologisk gårdbutik på Samsø med selvbetjening og sæsonens grøntsager.",
+    "city": "Samsø",
+    "website_url": "https://ydunshavesamsø.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "den-glade-gris",
+    "name": "Den Glade Gris",
+    "description": "Gårdbutik med kød, pølser og pålæg. Tjek butikkens aktuelle åbningstider før besøget.",
+    "city": "Svendborg",
+    "website_url": "https://www.gårdbutikkendengladegris.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "mejnerts-gaardbutik",
+    "name": "Mejnerts Gårdbutik",
+    "description": "Selvbetjent gårdbutik med økologisk mel, frø, kerner, kartofler og honning.",
+    "city": "Svebølle",
+    "website_url": "https://mejnerts.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "nybro-frugtplantage",
+    "name": "Nybro Frugtplantage",
+    "description": "Gårdbutik ved frugtplantagen med æbler, pærer og æblemost.",
+    "city": "Mesinge",
+    "website_url": "https://nybrofrugt.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "oellingegaard",
+    "name": "Øllingegaard Mejeri og Gårdbutik",
+    "description": "Økologisk mælk og mejeriprodukter fra gårdmejeriet.",
+    "city": "Skævinge",
+    "website_url": "https://www.oellingegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "ravnsminde",
+    "name": "Ravnsminde",
+    "description": "Gårdbutik med kød fra gården samt marmelade, most og andre fødevarer fra udvalgte producenter.",
+    "city": "Børkop",
+    "website_url": "https://ravnsminde.com/gaardbutikken/",
+    "facebook_url": null
+  },
+  {
+    "id": "farmersmarket-i-helsinge",
+    "name": "Farmersmarket i Helsinge",
+    "description": "Gårdbutik med kød fra egne højlandskvæg, grise og lam samt æg, grøntsager og honning.",
+    "city": "Helsinge",
+    "website_url": "https://www.gaardbutikken.com/",
+    "facebook_url": null
+  },
+  {
+    "id": "jordbaergaarden",
+    "name": "Jordbærgården",
+    "description": "Gårdbutik og jordbær-selvpluk ved Smørum. Udvalget følger sæsonen.",
+    "city": "Smørum",
+    "website_url": "https://jordbaergaarden.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "koeng",
+    "name": "Køng",
+    "description": "Gårdbutik med tomater, chili og peberfrugter i sæsonen samt planter og blomster.",
+    "city": "Lundby",
+    "website_url": "https://koenggaardbutik.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "jensen-jordbaer",
+    "name": "Jensen Jordbær",
+    "description": "Gårdbutik med selvbetjening, jordbær fra egne marker og sæsonvarer. Selvpluk tilbydes i sæsonen.",
+    "city": "Sæby",
+    "website_url": "https://jensenjordbaer.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "holgers-jordbaer",
+    "name": "Holgers Jordbær",
+    "description": "Gårdbutik med jordbær og ærter fra egen dyrkning i sæsonen samt andre fødevarer.",
+    "city": "Hjortshøj",
+    "website_url": "https://holgers.net/",
+    "facebook_url": null
+  },
+  {
+    "id": "strandgaardens-frugtplantage",
+    "name": "Strandgårdens Frugtplantage",
+    "description": "Frugtplantage i Søvind med æbler, æg fra høns i plantagen og sæsonens grøntsager. Producenten oplyser, at egne kartofler dyrkes økologisk.",
+    "city": "Horsens",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/p/Strandg%C3%A5rdens-Frugtplantage-100075798380485/"
+  },
+  {
+    "id": "skovloekke-munkebo",
+    "name": "Skovløkke Gårdbutik – Munkebo",
+    "description": "Gårdbutik i Dræby med kartofler, jordbær, ærter og sæsonens grøntsager fra Skovløkkes egne marker. Afgrøderne dyrkes uden sprøjtemidler under væksten. Dette er salgsstedet i Munkebo; Skovløkke har også butik i Marslev.",
+    "city": "Munkebo",
+    "website_url": "https://skovloekke.dk/",
+    "facebook_url": "https://www.facebook.com/GaardbutikkenSkovloekke"
+  },
+  {
+    "id": "den-lille-mark",
+    "name": "Den Lille Mark",
+    "description": "Økologisk bylandbrug med grøntsager og pluk-selv-blomster. Marken ligger ved siden af Hvilehøjvej 29; der må ikke parkeres på den private ejendom. Brug kortets placering og producentens besøgsvejledning.",
+    "city": "Odense SØ",
+    "website_url": "https://www.denlillemark.dk/",
+    "facebook_url": "https://www.facebook.com/profile.php?id=61555054516876"
+  },
+  {
+    "id": "lysemosegaard",
+    "name": "Lysemosegaard Gårdbutik",
+    "description": "Gårdbutik med sæsonens grøntsager, kartofler, jordbær og æg. Følg butikkens opslag for dagens udvalg.",
+    "city": "Odense SV",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/people/Lysemosegaard-G%C3%A5rdbutik/100057260718188/"
+  },
+  {
+    "id": "oekomoelleriet-kragegaarden",
+    "name": "Økomølleriet / Kragegaarden",
+    "description": "Økologisk gårdbutik og mølleri ved Havndrup. Her sælges bl.a. eget stenmalet mel, gryn, hele kerner, kartofler og grøntsager.",
+    "city": "Ringe",
+    "website_url": "https://kragegaarden.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "stokmosegaard",
+    "name": "Stokmosegård",
+    "description": "Lille regenerativt og økologisk landbrug med æglæggende høns, hyldeblomster, grøntsager og geder. Se producentens opslag for aktuelt gårdsalg.",
+    "city": "Nyborg",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/stokmosegaard/"
+  },
+  {
+    "id": "svanholm",
+    "name": "Svanholm",
+    "description": "Økologisk landbrug med grøntsager, kød og mælk fra egen produktion samt lokale specialiteter. Café og grøntsagssalg er vinterlukket indtil foråret 2027; se hjemmesiden for øvrige besøg og salg.",
+    "city": "Skibby",
+    "website_url": "https://svanholm.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "knoldbjerggaard",
+    "name": "Knoldbjerggaard",
+    "description": "Regenerativt dyrkede grøntsager fra Tuse Næs. Der tilbydes grøntsagskasser med levering i sæsonen og afhentning efter bestilling. Dyrkning uden sprøjtemidler er ikke det samme som økologisk certificering.",
+    "city": "Holbæk",
+    "website_url": "https://www.knoldbjerggaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "kaeragergaard-grisen",
+    "name": "Kæragergård Grisen – gårdbutik",
+    "description": "Butik med svinekød, medister, pølser og andre kødvarer. Salgsstedet er i Søndergade i Børkop; gårdens adresse på Mørkholtvej er ikke butikkens besøgsadresse.",
+    "city": "Børkop",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/p/K%C3%A6ragerg%C3%A5rd-Grisen-100083066150967/"
+  },
+  {
+    "id": "copenhagen-goat-milk",
+    "name": "Copenhagen Goat Milk",
+    "description": "Gårdmejeri og gårdbutik med gedemælk, gedeoste, yoghurt og is fra egne geder.",
+    "city": "Jystrup",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/CopenhagenGoatMilk/"
+  },
+  {
+    "id": "dalsgaard",
+    "name": "Dalsgaard i Langballe",
+    "description": "Kød, æg, frugt, grøntsager og lokal honning.",
+    "city": "Mårslet",
+    "website_url": "https://dalsgaardilangballe.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "den-lille-bondegaard",
+    "name": "Den Lille Bondegård",
+    "description": "Kød fra fritgående dyr, æg, frugt, grønt og lokale specialiteter.",
+    "city": "Vejle",
+    "website_url": "https://lillebondegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "fjerland",
+    "name": "Fjerland Gårdbutik",
+    "description": "Frilandsfjerkræ, æg og lokale varer.",
+    "city": "Viborg",
+    "website_url": "https://fjerland.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "fru-moellers",
+    "name": "Fru Møllers Mølleri",
+    "description": "Gårdbutik med mel, bagværk, slagtervarer, ismejeri og restaurant.",
+    "city": "Odder",
+    "website_url": "https://frumollersmolleri.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "gartnergaarden",
+    "name": "Gartnergården Djurs",
+    "description": "Gårdbutik, café, drive-in og mosteri.",
+    "city": "Rønde",
+    "website_url": "https://www.ggaarhus.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "gothenborg",
+    "name": "Gothenborg",
+    "description": "Økologisk fjerkræ og et udvalg af økologiske fødevarer.",
+    "city": "Them",
+    "website_url": "https://gothenborg.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "maansson",
+    "name": "Gårdbutikken Månsson",
+    "description": "Økologiske grøntsager, frugt, æg og kolonialvarer.",
+    "city": "Brande",
+    "website_url": "https://www.maanssons.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "hedeagergaard",
+    "name": "Hedeagergaard",
+    "description": "Biodynamisk og økologisk kød. Bestilling via webshop; besøg på gården aftales direkte.",
+    "city": "Ølgod",
+    "website_url": "https://hedeager.info/",
+    "facebook_url": null
+  },
+  {
+    "id": "langebjerggaard-eskebjerg",
+    "name": "Langebjerggård",
+    "description": "Gårdbutik ved Eskebjerg med æg, kylling, kaninkød, lammekød og røgvarer samt uld, strikkevarer, honning, øl og marmelade. Spørg gården om sæsonens udvalg.",
+    "city": "Eskebjerg",
+    "website_url": "https://langebjerggard.dk/",
+    "facebook_url": "https://www.facebook.com/langebjerggard"
+  },
+  {
+    "id": "baastrup-skovgaard",
+    "name": "Båstrup Skovgård",
+    "description": "Græsfodret oksekød.",
+    "city": "Skanderborg",
+    "website_url": "https://baastrupskovgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "baksminde",
+    "name": "Økogården Baksminde",
+    "description": "Økologiske æbler, pærer, bær og grøntsager.",
+    "city": "Asaa",
+    "website_url": "https://baksminde.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "omfaun",
+    "name": "Omfaun Landbrug",
+    "description": "Regenerativt landbrug ved Dronninglund Slot med græsæg og sæsonens produkter.",
+    "city": "Dronninglund",
+    "website_url": "https://omfaun.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "raevhede",
+    "name": "Rævhede Gårdbutik",
+    "description": "Gårdbutik med kød, vildt, charcuteri og delikatesser.",
+    "city": "Aabybro",
+    "website_url": "https://raevhedecharcuteri.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "hoekildegaard",
+    "name": "Høkildegård Landhandel",
+    "description": "Oksekød, grisekød og lammekød.",
+    "city": "Vester Skerninge",
+    "website_url": "https://hoekildegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "steensgaard",
+    "name": "Steensgaard",
+    "description": "Herregård med kød, oste og delikatesser. Se hjemmesiden for aktuelle salgsmuligheder.",
+    "city": "Millinge",
+    "website_url": "https://steensgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "verningelund",
+    "name": "Verningelund",
+    "description": "Oksekød fra egne økologiske dyr, pølser, pålæg og mælk. Kontakt helst gården via SMS.",
+    "city": "Tommerup",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/111351809238161/"
+  },
+  {
+    "id": "gram-slot",
+    "name": "Gram Slot Gårdbutik",
+    "description": "Gårdbutik med mælk, mel, kød, kartofler, pølser og ost.",
+    "city": "Gram",
+    "website_url": "https://www.gramslot.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "koed-og-ko",
+    "name": "Kød & Ko",
+    "description": "Græsfodret oksekød, æg, gris og lam. Gården ligger i Øster Sottrup.",
+    "city": "Sønderborg",
+    "website_url": "https://www.koedogko.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "bondegaarden",
+    "name": "Bondegaarden",
+    "description": "Oksekød, kalvekød, spegepølser og grillpølser fra gården i Østrup.",
+    "city": "Veksø Sjælland",
+    "website_url": "https://bondegaarden.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "dyssegaarden",
+    "name": "Dyssegaardens Gårdbutik",
+    "description": "Frilandskød, fjerkræ og andre gårdbutiksvarer. Mulighed for onlinebestilling.",
+    "city": "Roskilde",
+    "website_url": "https://www.dyssegaarden.com/",
+    "facebook_url": null
+  },
+  {
+    "id": "ryttergaarden",
+    "name": "Ryttergaardens Gårdbutik",
+    "description": "Kartofler, æg, jordbær, grøntsager og honning.",
+    "city": "Roskilde",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/Ryttergaarden/"
+  },
+  {
+    "id": "toftegaarden",
+    "name": "Toftegården",
+    "description": "Besøgsgård med en lille gårdbutik, der sælger økologisk kød fra egne dyr.",
+    "city": "Albertslund",
+    "website_url": "https://toftegaarden.albertslund.dk/toftegaarden",
+    "facebook_url": null
+  },
+  {
+    "id": "fjand",
+    "name": "Fjand Gårdbutik",
+    "description": "Gårdbutik med delikatesser, café, galleri og brugskunst.",
+    "city": "Ulfborg",
+    "website_url": "https://fjand-gaardbutik.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "lophave",
+    "name": "Lophave Hereford",
+    "description": "Hereford-oksekød, pølser og tapas fra gården ved Lønstrup.",
+    "city": "Hjørring",
+    "website_url": "https://lophave.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "kraghoejgaard",
+    "name": "Kraghøjgård Gårdbutik",
+    "description": "Økologisk grisekød fra frilandsgrise.",
+    "city": "Thisted",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/KraghoejgaardOekologi/"
+  },
+  {
+    "id": "naturbruget-tranum",
+    "name": "Naturbruget Tranum",
+    "description": "Økologiske grøntsager, kartofler og bælgfrugter.",
+    "city": "Brovst",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/Naturbrugettranum/"
+  },
+  {
+    "id": "oesterlund",
+    "name": "Østerlund – Høne & Co",
+    "description": "Biodynamisk gårdbutik med kød, æg, mejeriprodukter og mel.",
+    "city": "Gudbjerg Sydfyn",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/profile.php?id=61575054072541"
+  },
+  {
+    "id": "babberup",
+    "name": "Babberup Gammelgaard",
+    "description": "Galloway-oksekød, lam, vildt, æg og specialiteter.",
+    "city": "Haslev",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/babberupkoed"
+  },
+  {
+    "id": "lammehave",
+    "name": "Lammehave Økologi",
+    "description": "Biodynamiske grøntsager, mel, æg og lammekød.",
+    "city": "Horbelev",
+    "website_url": "https://www.lammehaveoekologi.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "engmosegaard",
+    "name": "Engmosegaard",
+    "description": "Mælk, oksekød, grisekød og æg fra gården i Sverkilstrup.",
+    "city": "Hundested",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/profile.php?id=61583421743577"
+  },
+  {
+    "id": "lindhoej",
+    "name": "Lindhøjs Dexter",
+    "description": "Oksekød fra gårdens egen Dexter-besætning i Hjelm.",
+    "city": "Sakskøbing",
+    "website_url": "https://lindhoejs-dexter.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "saxenhoej",
+    "name": "Saxenhøj Økologi",
+    "description": "Økologisk besøgsgård med gårdbutik, kød og sæsonens grøntsager.",
+    "city": "Sakskøbing",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/Saxenhojokologi/"
+  },
+  {
+    "id": "horstmann",
+    "name": "Horstmann Natural Farming",
+    "description": "Græsfodret oksekød og æg. Landbrug med kvæg, får, høns og grise.",
+    "city": "Sorø",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/p/Horstmann-Natural-Farming-61575785631710/"
+  },
+  {
+    "id": "vestkystens",
+    "name": "Vestkystens Gårdbutik",
+    "description": "Økologisk oksekød, lokale oste, hjemmebag og is. Gårdbutik og café ved Søndervig.",
+    "city": "Ringkøbing",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/vestkystensgaardbutik1/"
+  },
+  {
+    "id": "dalhoejgaard",
+    "name": "Dalhøjgaard",
+    "description": "Gårdbutik og gartneri med sæsonvarer, blomster og planter.",
+    "city": "Sakskøbing",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "sommergroent",
+    "name": "Sommergrønt",
+    "description": "Økologisk gartneri med sæsonens grøntsager.",
+    "city": "Hadsten",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "alsoe",
+    "name": "Alsø Gårdbutik",
+    "description": "Krogmodnet oksekød fra Limousinekvæg, som græsser ved Maribosøerne.",
+    "city": "Øster Ulslev",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "diddesminde",
+    "name": "Diddesminde Gårdbutik",
+    "description": "Økologisk kylling og oksekød samt planter og årstidens blomster.",
+    "city": "Haderslev",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/61562716573919"
+  },
+  {
+    "id": "hvolbaekgaard",
+    "name": "Hvolbækgaard Økoæg",
+    "description": "Økologiske æg fra gården i Hvolbæk.",
+    "city": "Skanderborg",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "det-var-soerens",
+    "name": "Det var Sørens",
+    "description": "Lille økologisk landbrug med salg af økologisk kød.",
+    "city": "Thisted",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/detvarsorens"
+  },
+  {
+    "id": "bakkemosegaard",
+    "name": "Bakkemosegaard",
+    "description": "Græsfodret oksekød fra gården i Ravnsby.",
+    "city": "Torrig L",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/Bakkemosegaard"
+  },
+  {
+    "id": "moen-is",
+    "name": "Møn Is",
+    "description": "Ismejeri og gårdbutik på Møn med is fra gårdens egen mælk, frisk mælk og lokale specialiteter.",
+    "city": "Stege",
+    "website_url": "https://www.moen-is.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "toftegaards-oerbaek",
+    "name": "Toftegaards Gårdbutik",
+    "description": "Græsfodret oksekød fra naturplejekvæg på Fyn. Udskæringer, kødpakker og spegepølser; bestilling og levering efter aftale.",
+    "city": "Ørbæk",
+    "website_url": "https://toftegaards-gaardbutik.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "stald-kaersgaard",
+    "name": "Stald Kærsgård",
+    "description": "Gårdbutik på Tåsinge med okse- og kalvekød fra Herefordkvæg, lammekød, honning, most og garn.",
+    "city": "Svendborg",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/staldkaersgaard/"
+  },
+  {
+    "id": "fuglhoejgaard",
+    "name": "Fuglhøjgaard",
+    "description": "Kød fra gårdens frilandsgrise samt pølser og pålæg. Bestil i webshoppen og se mulighederne for afhentning og levering.",
+    "city": "Egtved",
+    "website_url": "https://www.fuglhojgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "soetofte-gaardmejeri",
+    "name": "Søtofte Gårdmejeri",
+    "description": "Gårdmejeri og gårdbutik med økologiske mejeriprodukter, blandt andet mælk, yoghurt og ost.",
+    "city": "Ringsted",
+    "website_url": "https://www.xn--stoftegrdmejeri-nlb03a.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "fyns-graesaeg",
+    "name": "Fyns GræsÆg",
+    "description": "Æg fra fritgående høns i mobile hønsehuse på græs. Æggehus med salg til private ved Espe på Fyn.",
+    "city": "Ringe",
+    "website_url": "https://fynsgraesaeg.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "roejlegaardens",
+    "name": "Røjlegårdens Gårdbutik",
+    "description": "Gårdbutik med landæg i Mørkøv. Kontakt gården for aktuelt udvalg og åbningstider.",
+    "city": "Mørkøv",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "dm-aeg",
+    "name": "DM Æg",
+    "description": "Ægproducent i Vejleby på Lolland. Kontakt producenten eller se Facebook-gruppen for aftale om køb og afhentning.",
+    "city": "Rødby",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/groups/804652010116138/"
+  },
+  {
+    "id": "lf-koed",
+    "name": "LF Kød",
+    "description": "Slagterbutik i Våbensted på Lolland med fersk kød og forskellige udskæringer.",
+    "city": "Sakskøbing",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/lfkoed"
+  },
+  {
+    "id": "vesterborg-fjerkrae",
+    "name": "Vesterborg Fjerkræ- og Vildtslagteri",
+    "description": "Fjerkræ og vildt fra slagteriet på Lolland. Ring for aktuelt udvalg, bestilling og aftale om afhentning.",
+    "city": "Vesterborg",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "noergaard-charolais",
+    "name": "Nørgaard Charolais",
+    "description": "Oksekød fra Charolaiskvæg ved Lønnerup Fjord. Kødkasser og udskæringer bestilles på forhånd; aftal afhentning eller levering.",
+    "city": "Thisted",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/679036625810147/"
+  },
+  {
+    "id": "sandgaarden-hoeve",
+    "name": "Sandgaarden",
+    "description": "Gårdbutik i Høve med æg, sæsonens grøntsager og bær samt kød fra gårdens kvæg, grise og fjerkræ.",
+    "city": "Asnæs",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "rydskovgaard",
+    "name": "Rydskovgaard",
+    "description": "Økologisk svinekød og oksekød fra egne dyr samt pølser og økologiske kolonialvarer i gårdbutikken.",
+    "city": "Viuf",
+    "website_url": "https://rydskovgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "wagyu-bornholm",
+    "name": "Wagyu Bornholm – Torvehal Bornholm",
+    "description": "Bornholmsk Wagyu-oksekød og udskæringer. Producentens salgssted er Torvehal Bornholm i Rønne.",
+    "city": "Rønne",
+    "website_url": "https://wagyubornholm.dk/salg-af-koed/",
+    "facebook_url": null
+  },
+  {
+    "id": "ulstrup-faar",
+    "name": "Ulstrup Får",
+    "description": "Gårdbutik ved fåreavlen i Ulstrup. Ring for at høre om lammekød, det aktuelle udvalg og mulighederne for afhentning.",
+    "city": "Tureby",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "den-bornholmske-kalv",
+    "name": "Den Bornholmske Kalv – Nygård-Pilegård",
+    "description": "Gårdbutik på Bornholm med kalvekød, steaks, spegepølser og leverpostej. Nygård-Pilegård har også pluk-selv-blomster i sæsonen.",
+    "city": "Hasle",
+    "website_url": "https://nygaard-pilegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "buresoedal",
+    "name": "Buresødal",
+    "description": "Økologisk stalddørssalg med egne grøntsager, æg og kød fra gårdens dyr.\r\n\r\nBuresødal er et alsidigt økologisk landbrug ved Slangerup, drevet af Steen Bo Jensen og Mie Havemann. Gården har været økologisk siden 1998 og ligger i et bakket istidslandskab tæt på Buresø, hvor marker, naturarealer og dyrehold hænger sammen.\r\n\r\nI det lille stalddørssalg finder du sæsonens hjemmedyrkede grøntsager, blandt andet kartofler, kål, rodfrugter, ærter, jordbær og græskar. Udvalget følger årets høst, og der sælges også æg fra gårdens høns samt frosset kød i mindre portioner og forskellige udskæringer.\r\n\r\nOksekødet kommer fra gårdens egne dyr. Kvæget lever af græs og hø og er med til at pleje skovenge og naturarealer i lokalområdet. Ud over kødet i stalddørssalget kan man bestille fersk, nyparteret kød i større portioner efter slagtning.",
+    "city": "Slangerup",
+    "website_url": "https://xn--buresdal-94a.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "henrik-obling",
+    "name": "Henrik Obling Gårdbutik",
+    "description": "Sæsonens grøntsager og kød fra gårdens egen besætning.",
+    "city": "Ikast",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "hoejlund-gaardbutik",
+    "name": "Højlund Gårdbutik",
+    "description": "Gårdbutik ved Nørre Snede. Ring for oplysninger om det aktuelle sortiment og åbningstider.",
+    "city": "Nørre Snede",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "noergaards-geder",
+    "name": "Nørgaards Geder",
+    "description": "Økologiske gedeoste, yoghurt, pasteuriseret gedemælk og kød fra gårdens dyr. Selvbetjent gårdbutik ved familiens eget gedemejeri.",
+    "city": "Videbæk",
+    "website_url": "https://noergaards-geder.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "fam-christoffersens",
+    "name": "Fam. Christoffersens Gårdbutik",
+    "description": "Sæsonens frugt og grøntsager, kartofler og æg fra egne frilandshøns. Udvalget omfatter også lokal honning og æblemost.",
+    "city": "Karrebæksminde",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "norlin-wagyu",
+    "name": "Norlin Wagyu",
+    "description": "Oksekød fra fuldblods Wagyu og græsfodret kvæg. Salg annonceres via producentens nyhedsbrev; bestilling og afhentning aftales med gården.",
+    "city": "Kirke Hyllinge",
+    "website_url": "https://www.norlinwagyu.com/",
+    "facebook_url": null
+  },
+  {
+    "id": "grolykke",
+    "name": "Grolykke",
+    "description": "Lokale specialiteter som marmelade, syltetøj, pesto og sennep. Kontakt producenten for aktuelt udvalg og aftale om køb på gården.",
+    "city": "Bjerringbro",
+    "website_url": null,
+    "facebook_url": null
+  },
+  {
+    "id": "jordkaergaard",
+    "name": "JordKærGård",
+    "description": "Økologiske grøntsager, urter, frugt og bær fra regenerativt minilandbrug. Vejbod med sæsonens friske råvarer og bestilling af grønt hos producenten.",
+    "city": "Silkeborg",
+    "website_url": "https://jordkaergaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "muuhhies",
+    "name": "Muuhhies Gårdsbutik",
+    "description": "Selvbetjent gårdbutik i Bøgesø med mælk fra gårdens egne køer og lokale specialiteter. Tjek butikkens aktuelle oplysninger før besøget.",
+    "city": "Næstved",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/profile.php?id=61589390111196"
+  },
+  {
+    "id": "the-branding-garage",
+    "name": "The Branding Garage",
+    "description": "Gårdbutik ved et økologisk hobbylandbrug med kvæg, grise, grøntsager og æbleplantage. Se Facebook for aktuelt udvalg og aftale om besøg.",
+    "city": "Ruds Vedby",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/thebrandinggarage"
+  },
+  {
+    "id": "hjoernegaarden-dollerup",
+    "name": "Hjørnegården – en himmel til forskel",
+    "description": "Gårdbutik ved Hjørnegården i Dollerup, hvor der holdes grise. Kontakt gården via Facebook for aktuelt udvalg og muligheder for køb.",
+    "city": "Viborg",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/profile.php?id=61593860555615"
+  },
+  {
+    "id": "knudsens-oeko-graesaeg",
+    "name": "Knudsens Øko Græsæg",
+    "description": "Økologiske græsæg i en lille selvbetjent bod. Friske æg kan hentes alle ugens dage; se Facebook for aktuelle oplysninger.",
+    "city": "Vejen",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/profile.php?id=100089791791313"
+  },
+  {
+    "id": "den-groenne-vogn",
+    "name": "Den Grønne Vogn",
+    "description": "Sæsonens friske grøntsager fra egen dyrkning ved Lønstrup, blandt andet tomater, gulerødder og kartofler. Se producentoversigten for aktuelle oplysninger før besøget.",
+    "city": "Hjørring",
+    "website_url": "https://vendsysselfoedevarer.dk/frugt_og_groent/",
+    "facebook_url": null
+  },
+  {
+    "id": "grantoftegaard",
+    "name": "Grantoftegaard",
+    "description": "Økologiske grøntsager fra gårdens egne marker sælges fra en selvbetjent stadevogn i Pederstrup. Udvalget følger sæsonen. Åben besøgsgård og socialøkonomisk virksomhed.",
+    "city": "Ballerup",
+    "website_url": "https://grantoftegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "enemaerkegaards-hereford",
+    "name": "Enemærkegaards Hereford",
+    "description": "Oksekød fra gårdens egne Herefordkvæg samt leverpostej, grillpølser og spegepølser. Kødet sælges vakuumpakket og frosset.",
+    "city": "Sorø",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/SusanneogBenny"
+  },
+  {
+    "id": "maarager-gaardbutik",
+    "name": "Maarager Gårdbutik",
+    "description": "Kalvekød fra eget kvæg, æg, sæsonens grøntsager samt hjemmelavet marmelade, saft og syltede produkter med og uden sukker. Grønkålsboller til jul.",
+    "city": "Løkken",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/profile.php?id=100039385224041"
+  },
+  {
+    "id": "tranum-oekobrug",
+    "name": "Tranum Økobrug",
+    "description": "Økologisk landbrug med gårdbutik, der sælger oksekød fra egne dyr og græsæg fra høns i et mobilt hønsehus. Samarbejder med nabogården Naturbruget Tranum om sædskifte. Åbent efter aftale.",
+    "city": "Brovst",
+    "website_url": "https://www.instagram.com/tranum_okobrug/",
+    "facebook_url": null
+  },
+  {
+    "id": "treshoeje-gaardbutik",
+    "name": "Treshøje Gårdbutik",
+    "description": "Gårdbutik ved Holmsø Hede med Galloway-oksekød, økologisk Limousine-oksekød, frilandsfjerkræ samt surdejsbrød og kager fra eget mikrobageri.",
+    "city": "Fjerritslev",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/treshoejegaardbutik"
+  },
+  {
+    "id": "fuglebjerggaard",
+    "name": "Fuglebjerggaard",
+    "description": "Økologisk gårdbutik med grøntsager, frugt, kød, syltevarer og krydderier samt planter og frø. Udvalget følger sæsonen.",
+    "city": "Helsinge",
+    "website_url": "https://www.fuglebjerggaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "hasagergaard",
+    "name": "Hasagergaard",
+    "description": "Gårdbutik med kartofler, jordbær og varer fra landbruget. Udvalget følger sæsonen.",
+    "city": "Hammel",
+    "website_url": "https://hasagergaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "rishoejgaard",
+    "name": "Rishøjgård",
+    "description": "Familiedrevet gårdbutik med frugt, grøntsager, æg og kolonialvarer samt planter og lokale håndværksprodukter.",
+    "city": "Egå",
+    "website_url": "https://rishoejgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "thy-gaardbutik",
+    "name": "Thy Gårdbutik",
+    "description": "Gårdbutik med hjemmelavet marmelade og syltede produkter. Udvalget varierer med årstiden.",
+    "city": "Snedsted",
+    "website_url": "https://thygaardbutik.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "birkemosehus",
+    "name": "Birkemosehus",
+    "description": "Gårdbutik med lammekød og produkter af uld og skind fra gårdens fårehold.",
+    "city": "Sorø",
+    "website_url": "https://birkemosehus.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "esromgaard",
+    "name": "Esromgård",
+    "description": "Gårdsalg med jordbær, kartofler og asparges fra gårdens marker. Sæsonåbent.",
+    "city": "Græsted",
+    "website_url": "https://esromgaard.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "melbjerggaard-groent",
+    "name": "Melbjerggaard Grønt",
+    "description": "Selvbetjent gårdbutik med egne kartofler, sæsonens grøntsager og æg samt most og honning.",
+    "city": "Højslev",
+    "website_url": null,
+    "facebook_url": "https://www.facebook.com/Melbjerggaard/"
+  },
+  {
+    "id": "gaardens-groent",
+    "name": "Gaardens Grønt",
+    "description": "Gårdbutik og selvpluk med jordbær, kartofler og sæsonens øvrige afgrøder.",
+    "city": "Brædstrup",
+    "website_url": "https://gaardensgroent.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "graverens-groentsager",
+    "name": "Graverens Grøntsager",
+    "description": "Gårdbutik med hjemmeavlede grøntsager, kartofler og jordbær i sæsonen.",
+    "city": "Bindslev",
+    "website_url": "https://www.graverensgroentsager.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "froelund-oekologi",
+    "name": "Frølund Økologi",
+    "description": "Økologisk gårdbutik med frugt, grøntsager og bær fra egen dyrkning suppleret med varer fra andre økologiske producenter.",
+    "city": "Herning",
+    "website_url": "https://xn--frlundkologi-wjbe.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "laboellegaard",
+    "name": "Labøllegaard",
+    "description": "Gårdbutik med oksekød og æg. Se gårdens hjemmeside for bestilling og aktuelt udvalg.",
+    "city": "Søndersø",
+    "website_url": "https://laboellegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "moellebakkegaard-gaardbutik",
+    "name": "Møllebakkegård Gårdbutik",
+    "description": "Økologisk gårdbutik med kød og æg fra egne dyr.",
+    "city": "Mern",
+    "website_url": "https://moellebakkegaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "graasten-fjerkrae-gaardbutik",
+    "name": "Gråsten Fjerkræ Gårdbutik",
+    "description": "Gårdbutik ved Gråsten Fjerkræ med et udvalg af fjerkræprodukter. Tjek aktuelle åbningstider.",
+    "city": "Gråsten",
+    "website_url": "https://unghanen.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "velfaerdskoed-v-karen-torben",
+    "name": "Velfærdskød v/Karen & Torben",
+    "description": "Gårdbutik på Møn med kød fra gårdens Jersey-kvæg og æg.",
+    "city": "Askeby",
+    "website_url": "https://velfærdskød.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "hovedvejens-gaardbutik-nr-aaby",
+    "name": "Hovedvejens Gårdbutik Nr Åby",
+    "description": "Gårdbutik med årstidens frugt og grønt fra egen avl og lokale avlere.",
+    "city": "Nørre Aaby",
+    "website_url": "http://www.hovedvejensgaardbutik.dk/index.html",
+    "facebook_url": null
+  },
+  {
+    "id": "thy-oekobaer",
+    "name": "Thy Økobær",
+    "description": "Økologisk bærplantage med ubemandet gårdbutik, saft og sirup fra egne bær.",
+    "city": "Snedsted",
+    "website_url": "https://thyokobaer.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "nystedgaard",
+    "name": "Nystedgård",
+    "description": "Gårdbutik med frisklagte økologiske æg fra gårdens egne høns.",
+    "city": "Stenløse",
+    "website_url": "https://nystedgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "asgaard-alleroed",
+    "name": "Asgård Allerød",
+    "description": "Gårdsalg med grøntsager, æg og honning. Sortimentet følger sæsonen.",
+    "city": "Allerød",
+    "website_url": "https://asgaard-alleroed.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "astrup-gods",
+    "name": "Astrup Gods",
+    "description": "Gårdbutik ved Astrup Gods med kød fra vildt nedlagt på godsets jorder.",
+    "city": "Jyderup",
+    "website_url": "https://astrupgods.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "gaardbutikken-planter-og-pesto",
+    "name": "Gårdbutikken Planter og Pesto",
+    "description": "Gårdbutik med pesto, marmelade, sirup og chutney lavet af frugt og grøntsager fra egen have.",
+    "city": "Spjald",
+    "website_url": "https://planterogpesto.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "tvis-gaardbutik",
+    "name": "Tvis Gårdbutik",
+    "description": "Gårdbutik med fjerkræ, herunder kyllinger og sæsonens julefjerkræ.",
+    "city": "Holstebro",
+    "website_url": "https://tvisgaardbutik.dk",
+    "facebook_url": null
+  },
+  {
+    "id": "thorslundgaard-gaardbutik",
+    "name": "Thorslundgård Gårdbutik",
+    "description": "Gårdbutik med sæsonens varer fra gården. Se hjemmesiden for aktuelt udvalg.",
+    "city": "Skamby",
+    "website_url": "https://thorslundgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "gyldenlund",
+    "name": "Gyldenlund",
+    "description": "Gårdbutik og mølleri med mel af korn fra egen jord samt udvalgte fødevarer.",
+    "city": "Juelsminde",
+    "website_url": "https://www.gyldenlund.info/",
+    "facebook_url": null
+  },
+  {
+    "id": "bradstrupgaard-gaardsalg",
+    "name": "Bradstrupgård Gårdsalg",
+    "description": "Gårdbutik med okse- og kalvekød fra gårdens egne dyr samt æg.",
+    "city": "Hobro",
+    "website_url": "https://www.bradstrupgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "farm-living-ged-og-groent",
+    "name": "Farm Living Ged og Grønt",
+    "description": "Økologisk landbrug med gårdbutik i Sondrup. Kontakt gården for det aktuelle udvalg.",
+    "city": "Hundslund",
+    "website_url": "https://farmliving-gedoggroent.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "langemarksgaard",
+    "name": "Langemarksgaard",
+    "description": "Familiedrevet gårdbutik med egne kartofler, frugt, grøntsager og krydderurter samt varer fra andre Samsø-producenter.",
+    "city": "Samsø",
+    "website_url": "https://www.langemarksgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "thorlin-spisested-og-gaardbutik",
+    "name": "Thorlin Spisested og Gårdbutik",
+    "description": "Gårdbutik og spisested med kød fra gårdens grise og lam.",
+    "city": "Stokkemarke",
+    "website_url": "https://www.thorlin.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "groentsagshytten",
+    "name": "Grøntsagshytten",
+    "description": "Selvbetjent gårdbutik på Samsø med årstidens lokale grøntsager og kartofler.",
+    "city": "Samsø",
+    "website_url": "https://goforlocal.dk/find-lokale-foedevarer/groentsagshytten-i-onsbjerg",
+    "facebook_url": null
+  },
+  {
+    "id": "hammersly",
+    "name": "Hammersly",
+    "description": "Grøntsagslandbrug med gårdbutik og sæsonens friskhøstede grøntsager.",
+    "city": "Hasle",
+    "website_url": "https://www.hammersly.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "havredal-gaardbutik",
+    "name": "Havredal Gårdbutik",
+    "description": "Socialøkonomisk gårdbutik med grøntsager og kød fra Havredals landbrug.",
+    "city": "Karup J",
+    "website_url": "https://havredal.dk/havredal-gaardbutik/",
+    "facebook_url": null
+  },
+  {
+    "id": "mindelundgaard",
+    "name": "Mindelundgaard",
+    "description": "Familiedrevet gårdbutik med egne grøntsager, honning og sæsonens blomster og planter.",
+    "city": "Herning",
+    "website_url": "https://mindelundgaard.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "storhaven",
+    "name": "Storhaven",
+    "description": "Gårdbutik, café og besøgsgård på Læsø med egen is og lokale delikatesser.",
+    "city": "Læsø",
+    "website_url": "https://storhaven.dk/",
+    "facebook_url": null
+  },
+  {
+    "id": "lille-jord",
+    "name": "Lille Jord",
+    "description": "Online webshop med økologisk oksekød, grisekød, lammekød, pølser og honning. Bestil direkte på hjemmesiden; se webshoppen for leveringsområde, leveringsdage og fragtvilkår.",
+    "city": null,
+    "website_url": "https://lillejord.dk/",
+    "facebook_url": null
+  }
+]

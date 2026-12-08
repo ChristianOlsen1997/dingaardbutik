@@ -1,9 +1,11 @@
+import { loadFarmContent } from "../../../shared/load-farm-content";
+import type { FarmContent } from "../../../shared/content-types";
 import { withEditorialImages, withEditorialFarms } from './editorial-images';
 import descriptions from "../../../shared/production/reviewed-descriptions.json";
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import type { Farm, FarmImage, FarmOpeningDay } from "../../../shared/types/farm";
 export type AppFarmImage = FarmImage & { local_source?: number; thumbnail_source?: number };
-export type AppFarm = Farm & { farm_images?: AppFarmImage[]; farm_opening_hours?: FarmOpeningDay[] };
+export type AppFarm = Farm & { editorial?: FarmContent; farm_images?: AppFarmImage[]; farm_opening_hours?: FarmOpeningDay[] };
 const url = process.env.EXPO_PUBLIC_SUPABASE_URL;
 const key = process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 export const localData = !url && !key;
@@ -20,7 +22,14 @@ async function loadFarms(): Promise<AppFarm[]> {
       all.push(...page);
       if (page.length < 500) break;
     }
-    return withEditorialFarms(all).map(withEditorialImages);
+    // Profile text is shared with the website. A content outage must not hide the map.
+    const content = await loadFarmContent(url, key).catch(error => {
+      console.warn('Fælles profiltekster kunne ikke hentes; bruger de medfølgende tekster.', error);
+      return {} as Record<string, FarmContent>;
+    });
+    return withEditorialFarms(all).map(withEditorialImages).map(farm => content[farm.id]
+      ? { ...farm, editorial: content[farm.id], description: content[farm.id].intro }
+      : farm);
   }
   if (__DEV__) {
     // Metro cannot lazy-load files outside its app root; keep this require development-only.
@@ -28,7 +37,7 @@ async function loadFarms(): Promise<AppFarm[]> {
     const { locations } = require("../../../src/data/locations") as typeof import("../../../src/data/locations");
     // eslint-disable-next-line @typescript-eslint/no-require-imports
     const { onlineShops } = require("../../../src/data/online-shops") as typeof import("../../../src/data/online-shops");
-    return [...locations, ...onlineShops].map(entry => {
+    return [...locations, ...onlineShops].map((entry): AppFarm => {
       const physical = entry.kind !== "webshop" ? entry : null;
       const host = entry.website ? new URL(entry.website).hostname : "";
       const facebook = /(^|\.)(facebook\.com|fb\.com|fb\.me)$/.test(host);
@@ -59,7 +68,7 @@ export function FarmProvider({ children }: { children: ReactNode }) {
 
     loadFarms().then(loaded => {
       const overrides: Record<string, string> = descriptions;
-      const data = loaded.map(farm => overrides[farm.id] ? { ...farm, description: overrides[farm.id] } : farm);
+      const data = loaded.map(farm => !farm.editorial && overrides[farm.id] ? { ...farm, description: overrides[farm.id] } : farm);
       if (active) { setFarms(data); setError(null); } })
       .catch(e => { if (active) setError(e instanceof Error ? e.message : "Der opstod en fejl."); })
       .finally(() => { if (active) setLoading(false); });
