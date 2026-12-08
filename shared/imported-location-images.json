@@ -74,5 +74,37 @@
       "width": 1200,
       "height": 675
     }
+  ],
+  "raevhede": [
+    {
+      "src": "/images/raevhede/gallery-1.webp",
+      "alt": "Inde i Rævhede Gårdbutik med kølediske og butiksudvalg",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/raevhede/gallery-2.webp",
+      "alt": "Køledisken og hylderne i Rævhede Gårdbutik",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/raevhede/gallery-3.webp",
+      "alt": "Tapasfad med charcuteri, ost og tilbehør hos Rævhede",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/raevhede/gallery-4.webp",
+      "alt": "Marmoreret oksekød hos Rævhede Gårdbutik",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "/images/raevhede/gallery-5.webp",
+      "alt": "Dronefoto af Rævhede Gårdbutik og markerne",
+      "width": 1200,
+      "height": 675
+    }
   ]
 }

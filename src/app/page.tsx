@@ -1,6 +1,6 @@
 "use client";
 
-import { ProductionFilterProvider } from "@/components/ProductionFilters";
+import { ProductionFilterProvider, useProductionFilters } from "@/components/ProductionFilters";
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -16,37 +16,51 @@ import type { RegionId } from "@/types/regions";
 
 export default function Home() { return <ProductionFilterProvider><HomeContent /></ProductionFilterProvider>; }
 function HomeContent() {
+  const filters = useProductionFilters();
   const [selectedRegion, setSelectedRegion] = useState<RegionId | null>(null);
   const [selectedLocation, setSelectedLocation] = useState<DirectoryEntry | null>(null);
+  const [pinnedLocationId, setPinnedLocationId] = useState<string | null>(null);
   const [query, setQuery] = useState("");
   const markerPosition = selectedLocation && selectedLocation.kind !== "webshop" ? selectedLocation.mapPosition : null;
   const searching = query.trim().length > 0;
+
+  function selectFromList(location: DirectoryEntry | null) {
+    setSelectedLocation(location);
+    if (!location) setPinnedLocationId(null);
+  }
+
+  function selectRegion(region: RegionId) {
+    setPinnedLocationId(null);
+    setSelectedRegion(region);
+    setQuery("");
+    setSelectedLocation(null);
+  }
 
   return (
     <>
       <div id="top" className="page-frame">
         <Header />
-        <main id="find-gaardbutik" className="finder" data-selected={selectedRegion !== null} data-searching={searching}>
+        <main id="find-gaardbutik" className="finder" data-selected={selectedRegion !== null} data-searching={searching} data-filtering={filters.active}>
           <div className="content-column">
             {selectedRegion ? <RegionDirectory
                 key={selectedRegion}
                 regionId={selectedRegion}
+                onRegionSelect={selectRegion}
                 onReset={() => {
+                  setPinnedLocationId(null);
                   setSelectedRegion(null);
                   setSelectedLocation(null);
                   setQuery("");
                 }}
-                onLocationSelect={setSelectedLocation}
+                onLocationSelect={selectFromList} pinnedId={pinnedLocationId}
                 query={query}
                 onQueryChange={setQuery}
                 selectedId={selectedLocation?.id ?? null}
               /> : (
               <section className="introduction" aria-labelledby="intro-heading">
-                <p className="eyebrow">Direkte fra gården</p>
                 <h1 id="intro-heading"><span>Find din</span><span>gårdbutik</span><span>i Danmark.</span></h1>
                 <p>Find gårdbutikker, der sælger lokale varer direkte fra gården.</p>
-                <LocationSearch onLocationSelect={setSelectedLocation} query={query} onQueryChange={setQuery} selectedId={selectedLocation?.id ?? null} />
-                <a className="intro-link" href="#kort">Vælg en region <span aria-hidden="true">↓</span></a>
+                <LocationSearch onRegionSelect={selectRegion} onLocationSelect={selectFromList} pinnedId={pinnedLocationId} query={query} onQueryChange={setQuery} selectedId={selectedLocation?.id ?? null} />
               </section>
             )}
           </div>
@@ -56,7 +70,13 @@ function HomeContent() {
               markerPosition={markerPosition}
               selectedLocationId={selectedLocation?.id ?? null}
               onLocationSelect={(id) => {
+                if (selectedLocation?.id === id) {
+                  setSelectedLocation(null);
+                  setPinnedLocationId(null);
+                  return;
+                }
                 setQuery("");
+                setPinnedLocationId(id);
                 setSelectedLocation(locations.find((location) => location.id === id) ?? null);
                 requestAnimationFrame(() => {
                   const button = document.getElementById(`select-${id}`);
@@ -64,19 +84,11 @@ function HomeContent() {
                   button?.focus({ preventScroll: true });
                 });
               }}
-              onSelect={(region) => {
-                setSelectedRegion(region);
-                setQuery("");
-                setSelectedLocation(null);
-              }}
+              onSelect={selectRegion}
             />
           </div>
         </main>
-        <section id="om" className="about-strip">
-          <p className="eyebrow">Om oversigten</p>
-          <p>En enkel vejviser til danske gårdbutikker og lokale varer direkte fra gården.</p>
-        </section>
-        <section className="founder-story" aria-labelledby="founder-heading">
+        <section id="om" className="founder-story" aria-labelledby="founder-heading">
           <div className="founder-profile">
             <h2 id="founder-heading">Mere end bare<br />en gårdbutiksliste.</h2>
             <p className="founder-name">Sebastian Behnke</p>

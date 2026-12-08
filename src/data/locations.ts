@@ -5247,5 +5247,43 @@ export const locations: Location[] = [
     "phone": "60640626",
     "website": "https://skovlandbruget.dk/",
     "openingHoursNote": "Træer og planter afhentes efter aftale. Udvalget i vejboden varierer med sæsonen."
-  }
+  },
+  {
+    "id": "lykkegaardens-geder",
+    "name": "Lykkegaardens Geder",
+    "region": "nordjylland",
+    "address": "Krøldrupvej 9",
+    "postalCode": "9670",
+    "city": "Løgstør",
+    "mapPosition": {
+      "x": 194.7,
+      "y": 211.9
+    },
+    "description": "Gård ved Aggersund med salg af rå gedemælk. Mælken kan købes på flaske eller i egen emballage.",
+    "coordinates": {
+      "latitude": 57.01822928,
+      "longitude": 9.2529434
+    },
+    "openingHoursNote": "Aftal afhentning og bekræft dagens udvalg inden besøget."
+  },
+  {
+    "id": "projekt-livsalling",
+    "name": "Projekt Livsalling",
+    "region": "midtjylland",
+    "address": "Hvalpsundvej 11",
+    "postalCode": "7870",
+    "city": "Roslev",
+    "phone": "21479023",
+    "mapPosition": {
+      "x": 183.0,
+      "y": 283.4
+    },
+    "website": "https://delemaelk.dk",
+    "description": "Mindre malkegård i Salling med rå komælk til afhentning efter aftale. Ring i forvejen, og medbring en beholder.",
+    "coordinates": {
+      "latitude": 56.71490052,
+      "longitude": 9.16161948
+    },
+    "openingHoursNote": "Aftal afhentning og bekræft dagens udvalg inden besøget."
+  },
 ];

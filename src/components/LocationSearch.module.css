@@ -38,3 +38,48 @@
   outline: 2px solid var(--forest);
   outline-offset: 4px;
 }
+
+.searchRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 140px;
+  gap: 12px;
+  align-items: end;
+}
+
+.searchColumn {
+  min-width: 0;
+}
+
+.regionPicker { position: relative; min-width: 0; }
+.regionSelect {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  width: 100%; height: 50px; padding: 0 12px;
+  border: 1px solid var(--line); border-radius: 6px;
+  background: var(--cream); color: var(--forest);
+  font: inherit; font-size: .8rem; cursor: pointer;
+  transition: background 150ms ease, transform 150ms cubic-bezier(.23,1,.32,1);
+}
+.regionSelect span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.regionSelect svg { flex-shrink: 0; transition: transform 180ms cubic-bezier(.23,1,.32,1); }
+.regionSelect[aria-expanded="true"] svg { transform: rotate(180deg); }
+.regionSelect:active { transform: scale(.98); }
+.regionSelect:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+.regionMenu {
+  position: absolute; z-index: 20; top: calc(100% + 6px); right: 0;
+  width: max(100%, 172px); padding: 5px;
+  border: 1px solid var(--line); border-radius: 10px;
+  background: var(--cream); box-shadow: 0 4px 8px #173c2908, 0 12px 30px #173c2914;
+  opacity: 0; visibility: hidden; transform: translateY(-4px) scale(.97); transform-origin: top right;
+  transition: opacity 120ms ease, transform 120ms cubic-bezier(.23,1,.32,1), visibility 120ms;
+}
+.regionMenu[data-open="true"] { opacity: 1; visibility: visible; transform: none; transition-duration: 180ms; }
+.regionMenu:focus { outline: none; }
+.regionMenu [role="option"] {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 40px; padding: 0 10px; border-radius: 6px; font-size: .85rem; cursor: pointer;
+}
+.regionMenu [data-active="true"] { background: #e4e9dc; }
+.regionMenu[data-keyboard="true"] { transition: none; }
+@media (hover: hover) and (pointer: fine) { .regionSelect:hover { background: #eeece2; } }
+@media (max-width: 420px) { .searchRow { grid-template-columns: minmax(0, 1fr) 128px; gap: 8px; } }
+@media (prefers-reduced-motion: reduce) { .regionSelect, .regionSelect svg, .regionMenu { transition: none; } }

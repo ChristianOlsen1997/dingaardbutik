@@ -1,3 +1,4 @@
+import { hasRawMilk } from "../../shared/raw-milk";
 import postalCodes from "@/data/postal-codes.json";
 import type { DirectoryEntry } from "@/types/locations";
 import type { RegionId } from "@/types/regions";
@@ -22,8 +23,8 @@ export function searchLocations(entries: DirectoryEntry[], query: string, region
   const matches = entries.flatMap<{ location: DirectoryEntry; distance: number | undefined }>((location) => {
     if (regionId && (location.kind === "webshop" || location.region !== regionId)) return [];
     const addressTerms = location.kind === "webshop" ? "online webshop" : [location.address, location.postalCode, location.city].join(" ");
-    const text = normalize([location.name, addressTerms, location.description].join(" "));
-    if (!textTerms.every((term) => text.includes(term))) return [];
+    const text = normalize([location.name, addressTerms, location.description, hasRawMilk(location) ? "rå mælk råmælk" : ""].join(" "));
+    if (!textTerms.every((term) => text.includes(term) || (term === "cph" && text.includes("copenhagen")))) return [];
     if (center) {
       if (location.kind === "webshop") return [];
       const distance = distanceKm(center, location.coordinates);

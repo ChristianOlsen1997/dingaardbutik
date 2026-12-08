@@ -1,0 +1,46 @@
+{
+  "copenhagen-goat-milk": {
+    "note": "Rå gedemælk sælges i glasflasker. Senest oplyste pris til Din Gårdbutik er 50 kr. pr. liter.",
+    "price": "50 kr. pr. liter",
+    "source_url": null,
+    "source_name": "Pris oplyst til Din Gårdbutik",
+    "checked_at": "2026-11-30"
+  },
+  "poetgaard-faareost-gaardmejeri": {
+    "note": "Rå ko- og fåremælk. Oplyst pris: 30 kr. for komælk og 55 kr. for fåremælk; enheden er ikke angivet. Glasflasken koster 10 kr. første gang og kan derefter returneres eller byttes.",
+    "price": "Komælk 30 kr.; fåremælk 55 kr. Enhed ikke oplyst.",
+    "source_url": null,
+    "checked_at": "2026-12-08"
+  },
+  "kaloe-oekologisk-gaardbutik": {
+    "note": "Gårdbutikken er registreret med salg af rå mælk. Kontakt butikken om dagens udvalg og afhentning.",
+    "price": null,
+    "source_url": null,
+    "checked_at": "2026-12-08"
+  },
+  "oesterlund": {
+    "note": "Biodynamisk rå mælk til en oplyst pris på 15 kr. pr. liter. Aftal tidspunkt og tilgængelighed via gårdens Facebook-side før afhentning.",
+    "price": "15 kr. pr. liter",
+    "source_url": null,
+    "checked_at": "2026-12-08"
+  },
+  "verningelund": {
+    "note": "Upasteuriseret jerseymælk direkte fra tanken til 20 kr. pr. liter. Gårdens forside angiver mindst 5 liter og mælkesalg onsdag kl. 15.30–17.00. En 5-liters spand kan købes for 20 kr. Send SMS ved spørgsmål.",
+    "price": "20 kr. pr. liter, mindst 5 liter. Spand: 20 kr.",
+    "source_url": "http://verningelund.dk/",
+    "source_name": "Verningelund",
+    "checked_at": "2026-12-08"
+  },
+  "lykkegaardens-geder": {
+    "note": "Rå gedemælk til 20 kr. pr. liter på flaske eller 15 kr. pr. liter med egen emballage.",
+    "price": "20 kr. pr. liter på flaske; 15 kr. pr. liter med egen emballage.",
+    "source_url": null,
+    "checked_at": "2026-12-08"
+  },
+  "projekt-livsalling": {
+    "note": "Rå komælk til en oplyst pris på 25 kr. pr. liter. Ring på 21 47 90 23 før afhentning, og medbring egen beholder.",
+    "price": "25 kr. pr. liter",
+    "source_url": null,
+    "checked_at": "2026-12-08"
+  }
+}

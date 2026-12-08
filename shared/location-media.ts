@@ -3,6 +3,7 @@ export type LocationImage = { src: string; alt: string; width: number; height: n
 export type LocationMedia = { logo?: LocationImage; images?: LocationImage[]; videoUrl?: string; videoThumbnail?: LocationImage; facebook?: string; instagram?: string };
 const base = '/images/vestermark-skovlandbrug';
 export const locationMedia: Record<string, LocationMedia> = {
+  'raevhede': { images: importedImages.raevhede },
   'rixgaarden': { instagram: 'https://www.instagram.com/rixgaarden/' },
   'buresoedal': {
     images: [

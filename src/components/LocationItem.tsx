@@ -1,5 +1,7 @@
 "use client";
 
+import { ShopLogo } from "./ShopLogo";
+import shopLogos from "@/data/shop-logos.json";
 import { ProductionBadges } from "./ProductionFilters";
 import { profileContent } from "../../shared/profile-content";
 import { useDirectoryContent } from './DirectoryContent';
@@ -14,6 +16,7 @@ function formatPhone(phone: string) {
 export function LocationItem({ location: initialLocation, expanded, onExpandedChange, distance }: { location: DirectoryEntry; expanded: boolean; onExpandedChange: (location: DirectoryEntry, expanded: boolean) => void; distance?: number }) {
   const {enrich} = useDirectoryContent();
   const location = enrich(initialLocation);
+  const logo = (shopLogos as Record<string, { src: string; dark: boolean }>)[location.id];
   const panelId = `location-${location.id}`;
   const isOnline = location.kind === "webshop";
   const intro = profileContent(location).intro.split(/(?<=[.!?])\s+/).slice(0, 2).join(" ");
@@ -27,12 +30,13 @@ export function LocationItem({ location: initialLocation, expanded, onExpandedCh
       }}>
         <span className="location-main">
           <span className="location-title-line">
-            <span className="location-name">{location.name}</span><ProductionBadges farm={location} />
+            <span className="location-title-text"><span className="location-name">{location.name}</span><ProductionBadges farm={location} /></span>
           </span>
           {(!isOnline || location.phone) && <span className="location-address">{!isOnline && <>{location.address}<br />{location.postalCode} {location.city}</>}{location.phone && <>{!isOnline && " · "}{formatPhone(location.phone)}</>}</span>}
           {distance !== undefined && <span className="location-distance">Ca. {Math.round(distance)} km i luftlinje</span>}
         </span>
-        <span className="expand-icon" aria-hidden="true">{expanded ? "−" : "+"}</span>
+        {logo && <ShopLogo src={logo.src} dark={logo.dark} />}
+        <span className="expand-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><path d="M3 8h10" /><path className="vertical" d="M8 3v10" /></svg></span>
       </button>
       <div id={panelId} className="location-details" data-open={expanded} inert={!expanded}>
         <div className="location-details-inner">

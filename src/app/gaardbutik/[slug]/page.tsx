@@ -1,3 +1,4 @@
+import { rawMilkInfo } from '../../../../shared/raw-milk';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -35,6 +36,7 @@ export default async function FarmPage({ params }: Props) {
   const farm = await findWithContent((await params).slug);
   const content = profileContent(farm);
   const methods = productionDetails(farm);
+  const milk = rawMilkInfo(farm);
   const media = locationMedia[farm.id];
   const region = regions.find(r => r.id === farm.region)!;
   const canonical = `${siteUrl}/gaardbutik/${farm.id}`;
@@ -64,6 +66,13 @@ export default async function FarmPage({ params }: Props) {
               <div className="profile-method-list">{methods.map(note => <article className="profile-method" key={note.id}>
                 <h4>{note.label}</h4><p>{note.note}</p>
               </article>)}</div>
+            </section>}
+            {milk && <section className="profile-methods" aria-label="Rå Mælk">
+              <article className="profile-method raw-milk-info">
+                <h4>Rå Mælk</h4>
+                <p>{milk.note}</p>
+                <p className="raw-milk-source">{milk.source_url ? <><a href={milk.source_url} target="_blank" rel="noreferrer">Kilde: {milk.source_name ?? "Producenten"}</a> · </> : milk.source_name ? <>{milk.source_name} · </> : null}Oplysninger fra <time dateTime={milk.checked_at}>{milk.checked_at.split('-').reverse().join('.')}</time>. Bekræft pris og tilgængelighed med gården før besøget.</p>
+              </article>
             </section>}
           </section>
           {media?.images && <section className="profile-photos" aria-label={`Billeder fra ${farm.name}`}><LocationGallery id={farm.id} /><p className="profile-photo-note">Billeder fra {farm.name}. Udvalget varierer med sæsonen.</p></section>}

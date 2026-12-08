@@ -1,0 +1,550 @@
+{
+  "adamsgaarden": {
+    "src": "/images/shop-logos/adamsgaarden.png",
+    "dark": true
+  },
+  "asgaard-alleroed": {
+    "src": "/images/shop-logos/asgaard-alleroed.png",
+    "dark": false
+  },
+  "astrup-gods": {
+    "src": "/images/shop-logos/astrup-gods.png",
+    "dark": false
+  },
+  "ausumgaard": {
+    "src": "/images/shop-logos/ausumgaard.png",
+    "dark": false
+  },
+  "baksminde": {
+    "src": "/images/shop-logos/baksminde.png",
+    "dark": false
+  },
+  "birkemosegaard": {
+    "src": "/images/shop-logos/birkemosegaard.png",
+    "dark": false
+  },
+  "birthesminde": {
+    "src": "/images/shop-logos/birthesminde.png",
+    "dark": false
+  },
+  "bondegaarden": {
+    "src": "/images/shop-logos/bondegaarden.png",
+    "dark": false
+  },
+  "bradstrupgaard-gaardsalg": {
+    "src": "/images/shop-logos/bradstrupgaard-gaardsalg.png",
+    "dark": false
+  },
+  "brodamgaard": {
+    "src": "/images/shop-logos/brodamgaard.png",
+    "dark": true
+  },
+  "buresoedal": {
+    "src": "/images/shop-logos/buresoedal.png",
+    "dark": false
+  },
+  "by-nygaard": {
+    "src": "/images/shop-logos/by-nygaard.png",
+    "dark": false
+  },
+  "byaasgaard-gaardbutik": {
+    "src": "/images/shop-logos/byaasgaard-gaardbutik.png",
+    "dark": false
+  },
+  "baaring-vig-frugtplantage": {
+    "src": "/images/shop-logos/baaring-vig-frugtplantage.png",
+    "dark": false
+  },
+  "dalsgaard": {
+    "src": "/images/shop-logos/dalsgaard.png",
+    "dark": true
+  },
+  "den-glade-gris": {
+    "src": "/images/shop-logos/den-glade-gris.png",
+    "dark": false
+  },
+  "den-lille-bondegaard": {
+    "src": "/images/shop-logos/den-lille-bondegaard.png",
+    "dark": false
+  },
+  "den-lille-mark": {
+    "src": "/images/shop-logos/den-lille-mark.png",
+    "dark": true
+  },
+  "det-lille-oekori": {
+    "src": "/images/shop-logos/det-lille-oekori.png",
+    "dark": false
+  },
+  "ditlevsdal-bison-farm": {
+    "src": "/images/shop-logos/ditlevsdal-bison-farm.png",
+    "dark": false
+  },
+  "dreyers": {
+    "src": "/images/shop-logos/dreyers.png",
+    "dark": false
+  },
+  "drivhuset": {
+    "src": "/images/shop-logos/drivhuset.png",
+    "dark": false
+  },
+  "dyssegaarden": {
+    "src": "/images/shop-logos/dyssegaarden.png",
+    "dark": false
+  },
+  "egebjerggaard-groent": {
+    "src": "/images/shop-logos/egebjerggaard-groent.png",
+    "dark": false
+  },
+  "elkaerholm-aroniabaer": {
+    "src": "/images/shop-logos/elkaerholm-aroniabaer.png",
+    "dark": false
+  },
+  "elmegaarden": {
+    "src": "/images/shop-logos/elmegaarden.png",
+    "dark": true
+  },
+  "esromgaard": {
+    "src": "/images/shop-logos/esromgaard.png",
+    "dark": false
+  },
+  "fjerland": {
+    "src": "/images/shop-logos/fjerland.png",
+    "dark": false
+  },
+  "fjordvang-frugtplantage": {
+    "src": "/images/shop-logos/fjordvang-frugtplantage.png",
+    "dark": false
+  },
+  "fridalund": {
+    "src": "/images/shop-logos/fridalund.png",
+    "dark": false
+  },
+  "fru-hansens": {
+    "src": "/images/shop-logos/fru-hansens.png",
+    "dark": true
+  },
+  "fru-moellers": {
+    "src": "/images/shop-logos/fru-moellers.png",
+    "dark": false
+  },
+  "frugthaven": {
+    "src": "/images/shop-logos/frugthaven.png",
+    "dark": false
+  },
+  "frydendal-ismejeri": {
+    "src": "/images/shop-logos/frydendal-ismejeri.png",
+    "dark": false
+  },
+  "fuglsanggaard": {
+    "src": "/images/shop-logos/fuglsanggaard.png",
+    "dark": false
+  },
+  "fyns-graesaeg": {
+    "src": "/images/shop-logos/fyns-graesaeg.png",
+    "dark": false
+  },
+  "fynshoved-cafe": {
+    "src": "/images/shop-logos/fynshoved-cafe.png",
+    "dark": false
+  },
+  "gartnergaarden": {
+    "src": "/images/shop-logos/gartnergaarden.png",
+    "dark": false
+  },
+  "gartneriet-lumbygaard": {
+    "src": "/images/shop-logos/gartneriet-lumbygaard.png",
+    "dark": false
+  },
+  "gartneriet-roedmose": {
+    "src": "/images/shop-logos/gartneriet-roedmose.png",
+    "dark": false
+  },
+  "gloevermosegaard": {
+    "src": "/images/shop-logos/gloevermosegaard.png",
+    "dark": false
+  },
+  "gothenborg": {
+    "src": "/images/shop-logos/gothenborg.png",
+    "dark": false
+  },
+  "gram-slot": {
+    "src": "/images/shop-logos/gram-slot.png",
+    "dark": true
+  },
+  "groentsagshytten": {
+    "src": "/images/shop-logos/groentsagshytten.png",
+    "dark": false
+  },
+  "graasten-fjerkrae-gaardbutik": {
+    "src": "/images/shop-logos/graasten-fjerkrae-gaardbutik.png",
+    "dark": false
+  },
+  "guldager-highland-cattle": {
+    "src": "/images/shop-logos/guldager-highland-cattle.png",
+    "dark": false
+  },
+  "gyldenlund": {
+    "src": "/images/shop-logos/gyldenlund.png",
+    "dark": true
+  },
+  "gaardagergaard": {
+    "src": "/images/shop-logos/gaardagergaard.png",
+    "dark": false
+  },
+  "gaardbutik-paa-ajstrupvej": {
+    "src": "/images/shop-logos/gaardbutik-paa-ajstrupvej.png",
+    "dark": false
+  },
+  "gaardens-groent": {
+    "src": "/images/shop-logos/gaardens-groent.png",
+    "dark": false
+  },
+  "hammersly": {
+    "src": "/images/shop-logos/hammersly.png",
+    "dark": false
+  },
+  "hasagergaard": {
+    "src": "/images/shop-logos/hasagergaard.png",
+    "dark": false
+  },
+  "havredal-gaardbutik": {
+    "src": "/images/shop-logos/havredal-gaardbutik.png",
+    "dark": false
+  },
+  "hedeagergaard": {
+    "src": "/images/shop-logos/hedeagergaard.png",
+    "dark": false
+  },
+  "hegnsholt": {
+    "src": "/images/shop-logos/hegnsholt.png",
+    "dark": false
+  },
+  "hestehavegaard-frugtplantage": {
+    "src": "/images/shop-logos/hestehavegaard-frugtplantage.png",
+    "dark": false
+  },
+  "hoejgaard": {
+    "src": "/images/shop-logos/hoejgaard.png",
+    "dark": false
+  },
+  "holmelund": {
+    "src": "/images/shop-logos/holmelund.png",
+    "dark": false
+  },
+  "hopballe-moelle": {
+    "src": "/images/shop-logos/hopballe-moelle.png",
+    "dark": false
+  },
+  "jensen-jordbaer": {
+    "src": "/images/shop-logos/jensen-jordbaer.png",
+    "dark": false
+  },
+  "jordbaergaarden": {
+    "src": "/images/shop-logos/jordbaergaarden.png",
+    "dark": false
+  },
+  "jordkaergaard": {
+    "src": "/images/shop-logos/jordkaergaard.png",
+    "dark": false
+  },
+  "jysk-naturkoed": {
+    "src": "/images/shop-logos/jysk-naturkoed.png",
+    "dark": false
+  },
+  "karensminde-frugtplantage": {
+    "src": "/images/shop-logos/karensminde-frugtplantage.png",
+    "dark": false
+  },
+  "kildegaardbutik": {
+    "src": "/images/shop-logos/kildegaardbutik.png",
+    "dark": false
+  },
+  "kildegaarden-highland-cattle": {
+    "src": "/images/shop-logos/kildegaarden-highland-cattle.png",
+    "dark": false
+  },
+  "kirstineborg": {
+    "src": "/images/shop-logos/kirstineborg.png",
+    "dark": false
+  },
+  "knabegaarden": {
+    "src": "/images/shop-logos/knabegaarden.png",
+    "dark": false
+  },
+  "kokaergaard": {
+    "src": "/images/shop-logos/kokaergaard.png",
+    "dark": false
+  },
+  "kraemmergaard": {
+    "src": "/images/shop-logos/kraemmergaard.png",
+    "dark": false
+  },
+  "krastrupsoegaard": {
+    "src": "/images/shop-logos/krastrupsoegaard.png",
+    "dark": false
+  },
+  "kroghs-groent": {
+    "src": "/images/shop-logos/kroghs-groent.png",
+    "dark": false
+  },
+  "laboellegaard": {
+    "src": "/images/shop-logos/laboellegaard.png",
+    "dark": true
+  },
+  "lamdrup-naturkoed": {
+    "src": "/images/shop-logos/lamdrup-naturkoed.png",
+    "dark": false
+  },
+  "lammefjordens-spisekammer": {
+    "src": "/images/shop-logos/lammefjordens-spisekammer.png",
+    "dark": true
+  },
+  "lille-jord": {
+    "src": "/images/shop-logos/lille-jord.png",
+    "dark": false
+  },
+  "lindbjerggaard": {
+    "src": "/images/shop-logos/lindbjerggaard.png",
+    "dark": false
+  },
+  "lindhoej": {
+    "src": "/images/shop-logos/lindhoej.png",
+    "dark": false
+  },
+  "lolle-frugt": {
+    "src": "/images/shop-logos/lolle-frugt.png",
+    "dark": false
+  },
+  "lophave": {
+    "src": "/images/shop-logos/lophave.png",
+    "dark": false
+  },
+  "madsens": {
+    "src": "/images/shop-logos/madsens.png",
+    "dark": false
+  },
+  "mindelundgaard": {
+    "src": "/images/shop-logos/mindelundgaard.png",
+    "dark": false
+  },
+  "moellebakkegaard-gaardbutik": {
+    "src": "/images/shop-logos/moellebakkegaard-gaardbutik.png",
+    "dark": false
+  },
+  "moellehoej": {
+    "src": "/images/shop-logos/moellehoej.png",
+    "dark": false
+  },
+  "moeltrup": {
+    "src": "/images/shop-logos/moeltrup.png",
+    "dark": false
+  },
+  "moen-is": {
+    "src": "/images/shop-logos/moen-is.png",
+    "dark": false
+  },
+  "maansson": {
+    "src": "/images/shop-logos/maansson.png",
+    "dark": false
+  },
+  "naturmaelk-butikken": {
+    "src": "/images/shop-logos/naturmaelk-butikken.png",
+    "dark": false
+  },
+  "noerbys-groentsager": {
+    "src": "/images/shop-logos/noerbys-groentsager.png",
+    "dark": false
+  },
+  "noerregaarden": {
+    "src": "/images/shop-logos/noerregaarden.png",
+    "dark": false
+  },
+  "nybro-frugtplantage": {
+    "src": "/images/shop-logos/nybro-frugtplantage.png",
+    "dark": false
+  },
+  "nystedgaard": {
+    "src": "/images/shop-logos/nystedgaard.png",
+    "dark": false
+  },
+  "oekobo-bjoernoe": {
+    "src": "/images/shop-logos/oekobo-bjoernoe.png",
+    "dark": false
+  },
+  "oekogaardene": {
+    "src": "/images/shop-logos/oekogaardene.png",
+    "dark": true
+  },
+  "oellingegaard": {
+    "src": "/images/shop-logos/oellingegaard.png",
+    "dark": false
+  },
+  "oestergaard-frugt-most": {
+    "src": "/images/shop-logos/oestergaard-frugt-most.png",
+    "dark": false
+  },
+  "omfaun": {
+    "src": "/images/shop-logos/omfaun.png",
+    "dark": false
+  },
+  "over-ugilt": {
+    "src": "/images/shop-logos/over-ugilt.png",
+    "dark": false
+  },
+  "palleshavegaard": {
+    "src": "/images/shop-logos/palleshavegaard.png",
+    "dark": true
+  },
+  "pluk-selv-aarhus": {
+    "src": "/images/shop-logos/pluk-selv-aarhus.png",
+    "dark": true
+  },
+  "raunsmed-fjerkraefarm": {
+    "src": "/images/shop-logos/raunsmed-fjerkraefarm.png",
+    "dark": false
+  },
+  "ravnsminde": {
+    "src": "/images/shop-logos/ravnsminde.png",
+    "dark": false
+  },
+  "roenhave-slagteren": {
+    "src": "/images/shop-logos/roenhave-slagteren.png",
+    "dark": false
+  },
+  "roenhoejgaard": {
+    "src": "/images/shop-logos/roenhoejgaard.png",
+    "dark": false
+  },
+  "rokkedysse": {
+    "src": "/images/shop-logos/rokkedysse.png",
+    "dark": false
+  },
+  "rosenbeck": {
+    "src": "/images/shop-logos/rosenbeck.png",
+    "dark": false
+  },
+  "rosilde-hoejgaard": {
+    "src": "/images/shop-logos/rosilde-hoejgaard.png",
+    "dark": false
+  },
+  "samsoe-baer": {
+    "src": "/images/shop-logos/samsoe-baer.png",
+    "dark": false
+  },
+  "sdr-vissing-torvehal": {
+    "src": "/images/shop-logos/sdr-vissing-torvehal.png",
+    "dark": false
+  },
+  "sidinge": {
+    "src": "/images/shop-logos/sidinge.png",
+    "dark": false
+  },
+  "skodsboel-fjerkrae": {
+    "src": "/images/shop-logos/skodsboel-fjerkrae.png",
+    "dark": false
+  },
+  "skovloekke": {
+    "src": "/images/shop-logos/skovloekke.png",
+    "dark": false
+  },
+  "skovloekke-munkebo": {
+    "src": "/images/shop-logos/skovloekke-munkebo.png",
+    "dark": false
+  },
+  "soeagergaard": {
+    "src": "/images/shop-logos/soeagergaard.png",
+    "dark": false
+  },
+  "soenderho": {
+    "src": "/images/shop-logos/soenderho.png",
+    "dark": false
+  },
+  "soetofte-gaardmejeri": {
+    "src": "/images/shop-logos/soetofte-gaardmejeri.png",
+    "dark": false
+  },
+  "solskin": {
+    "src": "/images/shop-logos/solskin.png",
+    "dark": false
+  },
+  "steensgaard": {
+    "src": "/images/shop-logos/steensgaard.png",
+    "dark": false
+  },
+  "stengaarden": {
+    "src": "/images/shop-logos/stengaarden.png",
+    "dark": false
+  },
+  "stensboelgaard": {
+    "src": "/images/shop-logos/stensboelgaard.png",
+    "dark": false
+  },
+  "stevninggaard-frugt-og-baer": {
+    "src": "/images/shop-logos/stevninggaard-frugt-og-baer.png",
+    "dark": false
+  },
+  "storhaven": {
+    "src": "/images/shop-logos/storhaven.png",
+    "dark": false
+  },
+  "thorlin-spisested-og-gaardbutik": {
+    "src": "/images/shop-logos/thorlin-spisested-og-gaardbutik.png",
+    "dark": false
+  },
+  "thorslundgaard-gaardbutik": {
+    "src": "/images/shop-logos/thorslundgaard-gaardbutik.png",
+    "dark": false
+  },
+  "thy-gaardbutik": {
+    "src": "/images/shop-logos/thy-gaardbutik.png",
+    "dark": false
+  },
+  "tinnetgaard": {
+    "src": "/images/shop-logos/tinnetgaard.png",
+    "dark": false
+  },
+  "toftegaard-oekologi": {
+    "src": "/images/shop-logos/toftegaard-oekologi.png",
+    "dark": true
+  },
+  "torup-bakkegaard-orelund": {
+    "src": "/images/shop-logos/torup-bakkegaard-orelund.png",
+    "dark": false
+  },
+  "tothaven": {
+    "src": "/images/shop-logos/tothaven.png",
+    "dark": false
+  },
+  "troldgaarden": {
+    "src": "/images/shop-logos/troldgaarden.png",
+    "dark": false
+  },
+  "uldum-moelle": {
+    "src": "/images/shop-logos/uldum-moelle.png",
+    "dark": false
+  },
+  "varde-aadal": {
+    "src": "/images/shop-logos/varde-aadal.png",
+    "dark": false
+  },
+  "velfaerdskoed-v-karen-torben": {
+    "src": "/images/shop-logos/velfaerdskoed-v-karen-torben.png",
+    "dark": false
+  },
+  "vester-krogsgaard": {
+    "src": "/images/shop-logos/vester-krogsgaard.png",
+    "dark": false
+  },
+  "vestermark-skovlandbrug": {
+    "src": "/images/shop-logos/vestermark-skovlandbrug.png",
+    "dark": false
+  },
+  "vores-lille-gaard": {
+    "src": "/images/shop-logos/vores-lille-gaard.png",
+    "dark": false
+  },
+  "wagyu-bornholm": {
+    "src": "/images/shop-logos/wagyu-bornholm.png",
+    "dark": false
+  }
+}
