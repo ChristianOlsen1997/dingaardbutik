@@ -54,8 +54,8 @@ function HomeContent() {
                 selectedId={selectedLocation?.id ?? null}
               /> : (
               <section className="introduction" aria-labelledby="intro-heading">
-                <h1 id="intro-heading"><span>Find din</span><span>gårdbutik</span><span>i Danmark.</span></h1>
-                <p>Find gårdbutikker, der sælger lokale varer direkte fra gården.</p>
+                <h1 id="intro-heading"><span>Find din</span><span>gårdbutik</span></h1>
+                <p>Find gårdbutikker i Danmark, der sælger lokale varer direkte fra gården.</p>
                 <LocationSearch onRegionSelect={selectRegion} onLocationSelect={selectFromList} pinnedId={pinnedLocationId} query={query} onQueryChange={setQuery} selectedId={selectedLocation?.id ?? null} />
               </section>
             )}
