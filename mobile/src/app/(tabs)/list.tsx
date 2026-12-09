@@ -13,7 +13,7 @@ import { theme as t } from "../../lib/theme";
 import { SEARCH_RADIUS_KM } from "../../../../shared/discovery";
 
 export default function FarmList() {
-  const { loading, error, organicOnly, setOrganicOnly } = useFarms();
+  const { loading, error, filtersActive, clearFilters } = useFarms();
   const [query, setQuery] = useState("");
   const { width } = useWindowDimensions();
   const gps = usePosition();
@@ -47,8 +47,8 @@ export default function FarmList() {
       renderItem={({ item }) => <FarmCard farm={item.farm} distance={item.distance} />}
       ListEmptyComponent={!loading && !error && !pending ? <View style={{ padding: 22, gap: 14 }}>
         <Heading style={{ fontSize: 28, lineHeight: 34 }}>Ingen steder fundet</Heading>
-        <Copy>{organicOnly ? "Ingen steder matcher både din søgning og dine filtre. Prøv at fjerne filteret eller søge et andet sted." : "Prøv en anden by, et postnummer eller et bredere søgeord."}</Copy>
-        {(organicOnly) && <Button label="Fjern filtre" quiet onPress={() => { setOrganicOnly(false); }} />}
+        <Copy>{filtersActive ? "Ingen steder matcher både din søgning og dine filtre. Prøv at fjerne filteret eller søge et andet sted." : "Prøv en anden by, et postnummer eller et bredere søgeord."}</Copy>
+        {filtersActive && <Button label="Fjern filtre" quiet onPress={clearFilters} />}
         <Button label="Nulstil søgning" quiet onPress={() => { setQuery(""); gps.clear(); }} />
       </View> : undefined}
     />

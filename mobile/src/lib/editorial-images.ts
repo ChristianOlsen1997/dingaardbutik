@@ -1,3 +1,4 @@
+import rawMilkFarms from "./raw-milk-farms.json";
 import { locationMedia } from '../../../shared/location-media';
 import type { Farm, FarmImage } from '../../../shared/types/farm';
 
@@ -27,9 +28,11 @@ export function withEditorialImages<T extends { id: string; farm_images?: FarmIm
 
 /** Keep this verified listing available until the remote catalogue is updated. */
 export function withEditorialFarms<T extends Farm>(farms: T[]): (T | Farm)[] {
+  const missingMilkFarms = (rawMilkFarms as Farm[]).filter(entry => !farms.some(farm => farm.id === entry.id));
+  const catalogue: (T | Farm)[] = [...farms, ...missingMilkFarms];
   const id = 'langebjerggaard-eskebjerg';
-  if (farms.some(farm => farm.id === id)) return farms;
-  return [...farms, {
+  if (catalogue.some(farm => farm.id === id)) return catalogue;
+  return [...catalogue, {
     id, kind: 'farm', name: 'Langebjerggård',
     description: 'Gårdbutik ved Eskebjerg med æg, kylling, kaninkød, lammekød og røgvarer samt uld, strikkevarer, honning, øl og marmelade. Spørg gården om sæsonens udvalg.',
     region_id: 'sjaelland', address: 'Alleshavevej 66', postal_code: '4593', city: 'Eskebjerg',

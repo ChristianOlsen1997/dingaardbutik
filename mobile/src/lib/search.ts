@@ -1,15 +1,15 @@
 import { useMemo, useState } from "react";
 import postalCodes from "../../../src/data/postal-codes.json";
 import { findFarms, resolveArea, normalize, SEARCH_RADIUS_KM, type Point } from "../../../shared/discovery";
-import { hasOrganicProducts } from "./organic";
+import { matchesProductionFilters } from "../../../shared/production";
 import { useFarms } from "./data";
 
 const areas = Object.entries(postalCodes).map(([code, area]) => ({
   code, name: area.name, normalized: normalize(area.name),
 }));
 export function useFarmSearch(query: string, position?: Point, mode: "nearby" | "map" = "nearby") {
-  const { farms: allFarms, organicOnly } = useFarms();
-  const farms = useMemo(() => allFarms.filter(farm => (!organicOnly || hasOrganicProducts(farm))), [allFarms, organicOnly]);
+  const { farms: allFarms, organicOnly, sprayFreeOnly, grassFedOnly, rawMilkOnly } = useFarms();
+  const farms = useMemo(() => allFarms.filter(farm => matchesProductionFilters(farm, { organic: organicOnly, sprayFree: sprayFreeOnly, grassFed: grassFedOnly, rawMilk: rawMilkOnly })), [allFarms, organicOnly, sprayFreeOnly, grassFedOnly, rawMilkOnly]);
   const [committed, setCommitted] = useState("");
   const input = query.trim();
   const area = resolveArea(query, postalCodes);

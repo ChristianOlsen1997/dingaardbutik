@@ -1,0 +1,48 @@
+[
+  {
+    "id": "lykkegaardens-geder",
+    "kind": "farm",
+    "name": "Lykkegaardens Geder",
+    "description": "Gård ved Aggersund med salg af rå gedemælk. Mælken kan købes på flaske eller i egen emballage.",
+    "region_id": "nordjylland",
+    "address": "Krøldrupvej 9",
+    "postal_code": "9670",
+    "city": "Løgstør",
+    "latitude": 57.01822928,
+    "longitude": 9.2529434,
+    "phone": null,
+    "website_url": null,
+    "facebook_url": null,
+    "source_url": null,
+    "legacy_map_position": {
+      "x": 194.7,
+      "y": 211.9
+    },
+    "opening_hours_note": "Aftal afhentning og bekræft dagens udvalg inden besøget.",
+    "timezone": "Europe/Copenhagen",
+    "published": true
+  },
+  {
+    "id": "projekt-livsalling",
+    "kind": "farm",
+    "name": "Projekt Livsalling",
+    "description": "Mindre malkegård i Salling med rå komælk til afhentning efter aftale. Ring i forvejen, og medbring en beholder.",
+    "region_id": "midtjylland",
+    "address": "Hvalpsundvej 11",
+    "postal_code": "7870",
+    "city": "Roslev",
+    "latitude": 56.71490052,
+    "longitude": 9.16161948,
+    "phone": "21479023",
+    "website_url": "https://delemaelk.dk",
+    "facebook_url": null,
+    "source_url": null,
+    "legacy_map_position": {
+      "x": 183,
+      "y": 283.4
+    },
+    "opening_hours_note": "Aftal afhentning og bekræft dagens udvalg inden besøget.",
+    "timezone": "Europe/Copenhagen",
+    "published": true
+  }
+]

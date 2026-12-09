@@ -55,10 +55,15 @@ async function loadFarms(): Promise<AppFarm[]> {
   }
   throw new Error("Appen mangler forbindelse til butiksdatabasen.");
 }
-type Data = { organicOnly: boolean; setOrganicOnly: (value: boolean) => void; farms: AppFarm[]; loading: boolean; error: string | null; reload: () => void };
-const Context = createContext<Data>({ organicOnly: false, setOrganicOnly: () => {}, farms: [], loading: true, error: null, reload: () => {} });
+type Data = { sprayFreeOnly: boolean; setSprayFreeOnly: (value: boolean) => void; grassFedOnly: boolean; setGrassFedOnly: (value: boolean) => void; rawMilkOnly: boolean; setRawMilkOnly: (value: boolean) => void; filtersActive: boolean; clearFilters: () => void; organicOnly: boolean; setOrganicOnly: (value: boolean) => void; farms: AppFarm[]; loading: boolean; error: string | null; reload: () => void };
+const Context = createContext<Data>({ sprayFreeOnly: false, setSprayFreeOnly: () => {}, grassFedOnly: false, setGrassFedOnly: () => {}, rawMilkOnly: false, setRawMilkOnly: () => {}, filtersActive: false, clearFilters: () => {}, organicOnly: false, setOrganicOnly: () => {}, farms: [], loading: true, error: null, reload: () => {} });
 export function FarmProvider({ children }: { children: ReactNode }) {
   const [organicOnly, setOrganicOnly] = useState(false);
+  const [sprayFreeOnly, setSprayFreeOnly] = useState(false);
+  const [grassFedOnly, setGrassFedOnly] = useState(false);
+  const [rawMilkOnly, setRawMilkOnly] = useState(false);
+  const filtersActive = organicOnly || sprayFreeOnly || grassFedOnly || rawMilkOnly;
+  function clearFilters() { setOrganicOnly(false); setSprayFreeOnly(false); setGrassFedOnly(false); setRawMilkOnly(false); }
   const [farms, setFarms] = useState<AppFarm[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -74,6 +79,6 @@ export function FarmProvider({ children }: { children: ReactNode }) {
       .finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
   }, [attempt]);
-  return <Context.Provider value={{ organicOnly, setOrganicOnly, farms, loading, error, reload: () => { setLoading(true); setError(null); setAttempt(n => n + 1); } }}>{children}</Context.Provider>;
+  return <Context.Provider value={{ sprayFreeOnly, setSprayFreeOnly, grassFedOnly, setGrassFedOnly, rawMilkOnly, setRawMilkOnly, filtersActive, clearFilters, organicOnly, setOrganicOnly, farms, loading, error, reload: () => { setLoading(true); setError(null); setAttempt(n => n + 1); } }}>{children}</Context.Provider>;
 }
 export const useFarms = () => useContext(Context);
