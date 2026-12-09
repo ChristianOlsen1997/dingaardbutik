@@ -348,3 +348,18 @@ button, a { -webkit-tap-highlight-color:transparent; }
 .load-more-shops { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:8px 16px; width:100%; min-height:48px; margin-top:4px; padding:12px 18px; border:1px solid var(--line); border-radius:12px; background:var(--cream); color:var(--forest); font:inherit; font-weight:600; cursor:pointer; }
 .load-more-shops span { font-size:.8rem; font-weight:400; }
 .load-more-shops:hover { background:#e9ede3; }
+
+/* Profile updates from local producers. */
+.producer-invitation { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:clamp(32px,6vw,96px); padding:clamp(48px,7vw,100px) 0; border-bottom:1px solid var(--line); }
+.producer-illustration { display:block; width:100%; max-width:520px; height:auto; justify-self:center; border-radius:24px; box-shadow:0 1px 3px rgb(23 60 41 / .06),0 12px 32px -12px rgb(23 60 41 / .16); }
+.producer-copy { max-width:510px; }
+.producer-copy .eyebrow { margin-bottom:18px; font-size:.65rem; line-height:1.6; }
+.producer-copy h2 { margin:0 0 24px; font-family:var(--font-display),serif; font-size:clamp(2rem,3.4vw,3.4rem); font-weight:500; line-height:1.08; letter-spacing:-.035em; text-wrap:balance; }
+.producer-copy > p:not(.eyebrow) { margin:0 0 18px; font-size:1rem; line-height:1.75; }
+.producer-copy > p.producer-hint { font-size:.86rem; opacity:.78; }
+.producer-email { display:inline-flex; align-items:center; justify-content:space-between; gap:24px; max-width:100%; margin-top:12px; padding:15px 20px; border-radius:12px; background:var(--forest); color:var(--cream); text-decoration:none; font-size:.92rem; font-weight:600; box-shadow:0 1px 2px rgb(23 60 41 / .12); transition:background-color 160ms ease,transform 160ms ease; }
+.producer-email span { font-size:1.15rem; line-height:1; }
+.producer-email:active { transform:scale(.97); }
+@media (hover:hover) and (pointer:fine) { .producer-email:hover { background:#235238; } }
+@media (max-width:760px) { .producer-invitation { grid-template-columns:1fr; gap:32px; } .producer-illustration { border-radius:20px; } .producer-copy { max-width:520px; justify-self:center; } }
+@media (prefers-reduced-motion:reduce) { .producer-email { transition:none; } }

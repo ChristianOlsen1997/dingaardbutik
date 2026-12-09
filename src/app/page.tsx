@@ -85,6 +85,25 @@ function HomeContent() {
             />
           </div>
         </main>
+        <section className="producer-invitation" aria-labelledby="producer-heading">
+          <Image
+            className="producer-illustration"
+            src="/producer-illustration.png"
+            alt="Illustration af lokale råvarer, en gård og mennesker, der finder vej til gårdbutikker"
+            width={1174}
+            height={1080}
+            sizes="(max-width: 760px) 92vw, (max-width: 1200px) 42vw, 520px"
+          />
+          <div className="producer-copy">
+            <p className="eyebrow">Til gårdbutikker og producenter</p>
+            <h2 id="producer-heading">Fortæl os, hvad der sker på din gård.</h2>
+            <p>Giv besøgende et godt indblik i jeres sted. Send os billeder, åbningstider og information om jeres varer, så vi kan opdatere profilen på hjemmesiden og i appen.</p>
+            <p className="producer-hint">Skriv gerne gårdbutikkens navn og adresse, og fortæl os, hvad der skal ændres.</p>
+            <a className="producer-email" href="mailto:info@dingaardbutik.dk?subject=Opdatering%20af%20vores%20profil">
+              info@dingaardbutik.dk <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </section>
         <section id="om" className="founder-story" aria-labelledby="founder-heading">
           <div className="founder-profile">
             <h2 id="founder-heading">Mere end bare<br />en gårdbutiksliste.</h2>
