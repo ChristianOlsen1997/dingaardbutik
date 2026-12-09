@@ -13,6 +13,7 @@ import type { RegionId } from "@/types/regions";
 
 type DenmarkMapProps = {
   selectedRegion: RegionId | null;
+  allRegionsSelected?: boolean;
   markerPosition: MapPosition | null;
   onSelect: (region: RegionId) => void;
   selectedLocationId: string | null;
@@ -50,26 +51,26 @@ function findRegion(target: EventTarget | null, boundary: EventTarget): RegionId
   return isRegionId(value) ? value : null;
 }
 
-export function DenmarkMap({ selectedRegion, markerPosition, onSelect, selectedLocationId, onLocationSelect }: DenmarkMapProps) {
+export function DenmarkMap({ allRegionsSelected = false, selectedRegion, markerPosition, onSelect, selectedLocationId, onLocationSelect }: DenmarkMapProps) {
   const { organic, sprayFree, grassFed, rawMilk, accepts } = useProductionFilters();
   const {records} = useDirectoryContent();
   const markersByRegion = useMemo(() => Object.fromEntries(regionIds.map(region => [region, groupMarkers(locations.filter(location => location.region === region && matchesProductionFilters({...location,editorial:records[location.id]}, { organic, sprayFree, grassFed, rawMilk })))])) as Record<RegionId, ReturnType<typeof groupMarkers>>, [organic, sprayFree, grassFed, rawMilk, records]);
   const [hoveredRegion, setHoveredRegion] = useState<RegionId | null>(null);
-  const [openGroup, setOpenGroup] = useState<{ region: RegionId; locations: Location[] } | null>(null);
-  const groups = selectedRegion ? markersByRegion[selectedRegion] : [];
+  const [openGroup, setOpenGroup] = useState<{ region: RegionId | null; locations: Location[] } | null>(null);
+  const groups = selectedRegion ? markersByRegion[selectedRegion] : allRegionsSelected ? regionIds.flatMap(region => markersByRegion[region]) : [];
   const selectedLocation = locations.find(location => location.id === selectedLocationId);
   const showSelectedMarker = selectedLocation && accepts(selectedLocation) && (!selectedRegion || selectedLocation.region === selectedRegion);
   function selectGroup(members: Location[]) {
     if (members.length === 1) { setOpenGroup(null); onLocationSelect(members[0].id); }
-    else if (selectedRegion) setOpenGroup({ region: selectedRegion, locations: members });
+    else if (selectedRegion || allRegionsSelected) setOpenGroup({ region: selectedRegion, locations: members });
   }
 
   return (
-    <div className="map-shell" data-has-selection={selectedRegion !== null}>
-      <p className="map-instruction"><span aria-hidden="true">&#8599;</span> {selectedRegion ? "Tryk på en prik · tal viser flere butikker" : "Vælg en region på kortet"}</p>
+    <div className="map-shell" data-has-selection={selectedRegion !== null || allRegionsSelected}>
+      <p className="map-instruction"><span aria-hidden="true">&#8599;</span> {selectedRegion || allRegionsSelected ? "Tryk på en prik · tal viser flere butikker" : "Vælg en region på kortet"}</p>
       <DenmarkSvg
         className="denmark-map"
-        data-active-region={selectedRegion ?? undefined}
+        data-active-region={selectedRegion ?? (allRegionsSelected ? "all" : undefined)}
         data-hover-region={hoveredRegion ?? undefined}
         onMouseDown={(event: MouseEvent<SVGSVGElement>) => {
           event.preventDefault();
@@ -91,7 +92,7 @@ export function DenmarkMap({ selectedRegion, markerPosition, onSelect, selectedL
           onSelect(region);
         }}
       />
-      {selectedRegion && <svg className="map-marker-overlay map-shop-markers" viewBox="-6 -5 1012 820" role="group" aria-label="Gårdbutikker i den valgte region">
+      {(selectedRegion || allRegionsSelected) && <svg className="map-marker-overlay map-shop-markers" viewBox="-6 -5 1012 820" role="group" aria-label={allRegionsSelected ? "Gårdbutikker i hele Danmark" : "Gårdbutikker i den valgte region"}>
         {groups.map((group) => <circle key={`hit-${group.locations[0].id}`} className="map-shop-hit" cx={group.position.x} cy={group.position.y} r="15" aria-hidden="true" onClick={() => selectGroup(group.locations)} />)}
         {groups.map((group) => <g key={group.locations[0].id} className="map-shop-marker" role="button" tabIndex={0} aria-label={group.locations.length === 1 ? `Vis ${group.locations[0].name}, ${group.locations[0].city}` : `Vis ${group.locations.length} gårdbutikker ved ${group.locations[0].city}`} aria-pressed={group.locations.some((location) => selectedLocationId === location.id)} onClick={() => selectGroup(group.locations)} onKeyDown={(event) => {
           if (event.key === "Enter" || event.key === " ") { event.preventDefault(); selectGroup(group.locations); }

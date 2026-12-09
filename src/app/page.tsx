@@ -17,6 +17,7 @@ import type { RegionId } from "@/types/regions";
 export default function Home() { return <ProductionFilterProvider><HomeContent /></ProductionFilterProvider>; }
 function HomeContent() {
   const filters = useProductionFilters();
+  const [allRegionsSelected, setAllRegionsSelected] = useState(false);
   const [selectedRegion, setSelectedRegion] = useState<RegionId | null>(null);
   const [selectedLocation, setSelectedLocation] = useState<DirectoryEntry | null>(null);
   const [pinnedLocationId, setPinnedLocationId] = useState<string | null>(null);
@@ -29,8 +30,9 @@ function HomeContent() {
     if (!location) setPinnedLocationId(null);
   }
 
-  function selectRegion(region: RegionId) {
+  function selectRegion(region: RegionId | null) {
     setPinnedLocationId(null);
+    setAllRegionsSelected(region === null);
     setSelectedRegion(region);
     setQuery("");
     setSelectedLocation(null);
@@ -40,18 +42,12 @@ function HomeContent() {
     <>
       <div id="top" className="page-frame">
         <Header />
-        <main id="find-gaardbutik" className="finder" data-selected={selectedRegion !== null} data-searching={searching} data-filtering={filters.active}>
+        <main id="find-gaardbutik" className="finder" data-selected={selectedRegion !== null || allRegionsSelected} data-searching={searching} data-filtering={filters.active}>
           <div className="content-column">
-            {selectedRegion ? <RegionDirectory
-                key={selectedRegion}
-                regionId={selectedRegion}
+            {(selectedRegion || allRegionsSelected) ? <RegionDirectory
+                key={selectedRegion ?? "all"}
+                regionId={selectedRegion ?? undefined}
                 onRegionSelect={selectRegion}
-                onReset={() => {
-                  setPinnedLocationId(null);
-                  setSelectedRegion(null);
-                  setSelectedLocation(null);
-                  setQuery("");
-                }}
                 onLocationSelect={selectFromList} pinnedId={pinnedLocationId}
                 query={query}
                 onQueryChange={setQuery}
@@ -67,6 +63,7 @@ function HomeContent() {
           <div id="kort" className="map-column">
             <DenmarkMap
               selectedRegion={selectedRegion}
+              allRegionsSelected={allRegionsSelected}
               markerPosition={markerPosition}
               selectedLocationId={selectedLocation?.id ?? null}
               onLocationSelect={(id) => {

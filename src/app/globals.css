@@ -74,7 +74,7 @@ button, a { -webkit-tap-highlight-color:transparent; }
 .denmark-map .region:hover path, .denmark-map .region:focus path, .denmark-map path.region:hover, .denmark-map path.region:focus { fill:#238b49; }
 .denmark-map[data-hover-region="nordjylland"] [data-region="nordjylland"], .denmark-map[data-hover-region="midtjylland"] [data-region="midtjylland"], .denmark-map[data-hover-region="syddanmark"] [data-region="syddanmark"], .denmark-map[data-hover-region="sjaelland"] [data-region="sjaelland"], .denmark-map[data-hover-region="hovedstaden"] [data-region="hovedstaden"] { transform:translateY(-7px) scale(1.018); filter:drop-shadow(0 11px 9px rgb(23 60 41 / .24)); opacity:1; fill:#238b49; }
 .denmark-map[data-active-region] .region { opacity:.4; }
-.denmark-map[data-active-region="nordjylland"] [data-region="nordjylland"], .denmark-map[data-active-region="midtjylland"] [data-region="midtjylland"], .denmark-map[data-active-region="syddanmark"] [data-region="syddanmark"], .denmark-map[data-active-region="sjaelland"] [data-region="sjaelland"], .denmark-map[data-active-region="hovedstaden"] [data-region="hovedstaden"] { opacity:1; fill:#238b49; transform:translateY(-6px) scale(1.012); filter:drop-shadow(0 10px 8px rgb(23 60 41 / .18)); outline:none !important; }
+.denmark-map[data-active-region="all"] [data-region], .denmark-map[data-active-region="nordjylland"] [data-region="nordjylland"], .denmark-map[data-active-region="midtjylland"] [data-region="midtjylland"], .denmark-map[data-active-region="syddanmark"] [data-region="syddanmark"], .denmark-map[data-active-region="sjaelland"] [data-region="sjaelland"], .denmark-map[data-active-region="hovedstaden"] [data-region="hovedstaden"] { opacity:1; fill:#238b49; transform:translateY(-6px) scale(1.012); filter:drop-shadow(0 10px 8px rgb(23 60 41 / .18)); outline:none !important; }
 .directory { max-width:570px; }
 .back-button { border:0; background:transparent; padding:0 0 6px; margin-bottom:clamp(30px, 5vh, 54px); border-bottom:1px solid; font-size:.7rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; cursor:pointer; }
 .directory h1 { font-size:clamp(2.4rem, 3.5vw, 3.8rem); }
@@ -344,3 +344,7 @@ button, a { -webkit-tap-highlight-color:transparent; }
 
 .raw-milk-info .raw-milk-source { margin-top:12px; font-size:.75rem; line-height:1.6; }
 .raw-milk-source a { text-underline-offset:3px; }
+
+.load-more-shops { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:8px 16px; width:100%; min-height:48px; margin-top:4px; padding:12px 18px; border:1px solid var(--line); border-radius:12px; background:var(--cream); color:var(--forest); font:inherit; font-weight:600; cursor:pointer; }
+.load-more-shops span { font-size:.8rem; font-weight:400; }
+.load-more-shops:hover { background:#e9ede3; }
