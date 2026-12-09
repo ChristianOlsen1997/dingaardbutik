@@ -7,14 +7,14 @@ import styles from "./LocationSearch.module.css";
 
 const options: { id: RegionId | null; name: string }[] = [{ id: null, name: "Hele Danmark" }, ...regions];
 
-export function RegionSelect({ value, onChange }: { value?: RegionId; onChange: (region: RegionId | null) => void }) {
+export function RegionSelect({ value, onChange }: { value?: RegionId | null; onChange: (region: RegionId | null) => void }) {
   const id = useId();
   const [open, setOpen] = useState(false);
   const [keyboard, setKeyboard] = useState(false);
   const [active, setActive] = useState(0);
   const trigger = useRef<HTMLButtonElement>(null);
   const list = useRef<HTMLDivElement>(null);
-  const selected = options.find((region) => region.id === (value ?? null));
+  const selected = options.find((region) => region.id === value);
 
   function show(fromKeyboard: boolean) {
     setKeyboard(fromKeyboard);
@@ -43,7 +43,7 @@ export function RegionSelect({ value, onChange }: { value?: RegionId; onChange: 
       onKeyDown={(event) => {
         if (["ArrowDown", "ArrowUp"].includes(event.key)) { event.preventDefault(); show(true); }
       }}>
-      <span id={`${id}-value`}>{selected?.name ?? "Hele Danmark"}</span>
+      <span id={`${id}-value`}>{selected?.name ?? "Vælg region"}</span>
       <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
     </button>
     <div ref={list} id={`${id}-list`} role="listbox" aria-labelledby={`${id}-label`} tabIndex={-1}
@@ -63,9 +63,9 @@ export function RegionSelect({ value, onChange }: { value?: RegionId; onChange: 
         }
       }}>
       {options.map((region, index) => <div key={region.id ?? "all"} id={`${id}-option-${index}`} role="option"
-        aria-selected={(value ?? null) === region.id} data-active={active === index}
+        aria-selected={value === region.id} data-active={active === index}
         onPointerMove={() => setActive(index)} onPointerDown={(event) => event.preventDefault()} onClick={() => choose(region.id)}>
-        <span>{region.name}</span><span aria-hidden="true">{(value ?? null) === region.id ? "✓" : ""}</span>
+        <span>{region.name}</span><span aria-hidden="true">{value === region.id ? "✓" : ""}</span>
       </div>)}
     </div>
   </div>;

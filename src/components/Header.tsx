@@ -10,10 +10,12 @@ export function Header({ homePage = true }: { homePage?: boolean }) {
 
   return (
     <header className="site-header">
-      <Link className={`wordmark ${styles.brand}`} href={homePage ? '#top' : '/'} aria-label="dingårdbutik, gå til forsiden">
+      {/* A full navigation resets the directory, filters and map, even on the homepage. */}
+      {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+      <a className={`wordmark ${styles.brand}`} href="/" aria-label="dingårdbutik, gå til forsiden">
         <Image className={styles.logo} src="/brand-logo.png" alt="" width={40} height={40} />
         <span>dingårdbutik</span>
-      </Link>
+      </a>
       <a className="advertising-slot" href="#annoncering" aria-label="Kontakt om ledig annonceplads">
         <strong>Støt lokale gårdbutikker</strong>
         <span>Annoncér her og hjælp flere med at finde dem.</span>

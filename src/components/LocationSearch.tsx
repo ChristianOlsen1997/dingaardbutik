@@ -54,7 +54,7 @@ export function LocationSearch({ regionId, onLocationSelect, query, onQueryChang
             {query && <button type="button" onClick={() => changeQuery("")} aria-label="Ryd søgning">Ryd</button>}
           </div>
         </div>
-        {onRegionSelect && <RegionSelect value={regionId} onChange={onRegionSelect} /> }
+        {onRegionSelect && <RegionSelect value={regionId ?? (showAll ? null : undefined)} onChange={onRegionSelect} /> }
       </div>
       <div className={styles.actions}>
         <ProductionFilters onChange={() => onLocationSelect(null)} />
