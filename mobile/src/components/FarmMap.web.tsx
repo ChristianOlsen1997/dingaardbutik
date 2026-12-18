@@ -3,7 +3,7 @@ import { farmPinUrl } from "../lib/map-pin";
 import { farmProductBadges } from "../lib/farm-products";
 import { useEffect, useRef } from "react";
 import L from "leaflet";
-import { SEARCH_VIEW_METERS } from "../lib/search-region";
+import { DENMARK_BOUNDS, limitMapCenter, minimumMapZoom, SEARCH_VIEW_METERS } from "../lib/search-region";
 import "leaflet/dist/leaflet.css";
 import { router } from "expo-router";
 import type { Farm } from "../../../shared/types/farm";
@@ -14,8 +14,8 @@ export default function FarmMap({ farms, position, center, overlayHeight = 0, ca
   const map = useRef<L.Map | null>(null);
   useEffect(() => {
     if (!element.current) return;
-    const instance = L.map(element.current, { zoomControl: false, zoomSnap: 0.1 }).setView([56.1, 10.5], 6);
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 18 }).addTo(instance);
+    const instance = L.map(element.current, { zoomControl: false, zoomSnap: 0.1, maxBoundsViscosity: 1, bounceAtZoomLimits: false }).setView([56.1, 10.5], 6);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 18, noWrap: true }).addTo(instance);
     L.control.zoom({ position: "bottomright" }).addTo(instance);
     instance.on("click", () => instance.closePopup());
     map.current = instance;
@@ -23,6 +23,21 @@ export default function FarmMap({ farms, position, center, overlayHeight = 0, ca
     observer.observe(element.current);
     return () => { observer.disconnect(); instance.remove(); map.current = null; };
   }, []);
+  useEffect(() => {
+    const instance = map.current;
+    if (!instance) return;
+    const { south, west, north, east } = DENMARK_BOUNDS;
+    const updateBounds = () => {
+      const { x, y } = instance.getSize();
+      instance.setMinZoom(minimumMapZoom(Math.min(x, Math.max(x / 2, y - overlayHeight))));
+      // Leave space behind the search panel so northern markers remain reachable.
+      const top = instance.project([north, east]).subtract([0, overlayHeight + 32]);
+      instance.setMaxBounds(L.latLngBounds([south, west], instance.unproject(top)));
+    };
+    updateBounds();
+    instance.on("zoomend resize", updateBounds);
+    return () => { instance.off("zoomend resize", updateBounds); };
+  }, [overlayHeight]);
   useEffect(() => {
     const instance = map.current;
     if (!instance) return;
@@ -73,6 +88,14 @@ export default function FarmMap({ farms, position, center, overlayHeight = 0, ca
     if (position) { L.circleMarker([position.latitude, position.longitude], { radius: 8, color: "#3976db" }).addTo(group); }
     return () => { group.remove(); };
   }, [farms, position]);
-  useEffect(() => { if (cameraPaused) return; if (appliedCamera.current?.center === center && appliedCamera.current?.request === focusRequest) return; appliedCamera.current = { center, request: focusRequest }; if (center) map.current?.fitBounds(L.latLng(center.latitude, center.longitude).toBounds(SEARCH_VIEW_METERS), { animate: false, paddingTopLeft: [12, overlayHeight + 12], paddingBottomRight: [12, 12] }); else map.current?.fitBounds([[54.55, 8.05], [57.8, 12.85]], { animate: false, paddingTopLeft: [12, overlayHeight + 12], paddingBottomRight: [12, 12] }); }, [center, overlayHeight, cameraPaused, focusRequest]);
+  useEffect(() => {
+    if (cameraPaused || (appliedCamera.current?.center === center && appliedCamera.current?.request === focusRequest)) return;
+    appliedCamera.current = { center, request: focusRequest };
+    const target = center && limitMapCenter(center);
+    map.current?.fitBounds(target ? L.latLng(target.latitude, target.longitude).toBounds(SEARCH_VIEW_METERS)
+      : [[54.55, 8.05], [57.8, 12.85]], {
+      animate: false, paddingTopLeft: [12, overlayHeight + 12], paddingBottomRight: [12, 12],
+    });
+  }, [center, overlayHeight, cameraPaused, focusRequest]);
   return <div ref={element} aria-label="Kort over gårdbutikker" style={{ flex: 1, minHeight: 160, width: "100%", zIndex: 0 }} />;
 }

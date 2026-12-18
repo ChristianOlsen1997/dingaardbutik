@@ -1,60 +1,51 @@
 import { NewFarmReviews } from "@/components/portal/NewFarmReviews";
-import Link from "next/link";
+import { AdminOverview, type ViewCounts } from "@/components/portal/AdminOverview";
 import { requireAdmin } from "@/lib/portal/auth";
 import { PortalNav } from "@/components/portal/PortalNav";
 import { ActionForm, Submit } from "@/components/portal/Forms";
-import { reviewClaim, revokeAccess } from "../actions";
+import { reviewClaim } from "../actions";
 export default async function Admin() {
   const { client, user } = await requireAdmin();
-  const [claims, memberships, farms, submissions] = await Promise.all([
+  async function getViews(preview: boolean): Promise<ViewCounts[] | null> {
+    const { data, error } = await client.rpc("admin_app_profile_views", { p_preview: preview });
+    return error ? null : data;
+  }
+  const [claims, memberships, farms, submissions, visits, previewVisits] = await Promise.all([
     client
       .from("farm_claims")
       .select("*")
       .order("created_at", { ascending: false }),
-    client.from("farm_memberships").select("*"),
+    client.from("farm_memberships").select("farm_id"),
     client
       .from("farms")
-      .select("id,name,address,city,phone,website_url")
-      .eq("published", true)
+      .select("id,name,address,city,postal_code,phone,published")
       .order("name"),
     client.from("farm_submissions").select("*").order("created_at",{ascending:false}),
+    getViews(false),
+    process.env.NODE_ENV === "development" ? getViews(true) : undefined,
   ]);
   const pending = claims.data?.filter((c) => c.status === "pending") || [];
   const pendingNew = submissions.data?.filter(c => c.status === "pending") || [];
   const lookup = new Map((farms.data || []).map((f) => [f.id, f]));
+  const claimed = new Set(memberships.data?.map(m => m.farm_id));
+  const directory = farms.data?.map(({ id, name, address, city, postal_code, published }) =>
+    ({ id, name, address, city, postal_code, published, hasOwner: claimed.has(id) })) ?? null;
+  const reviewsUnavailable = claims.error || submissions.error || farms.error;
   return (
     <>
-      <PortalNav email={user.email || ""} admin />
-      <div className="portal-heading">
-        <p className="eyebrow">Administration</p>
-        <h1>Giv de rette mennesker adgang.</h1>
-        <p>
-          Kontrollér ejerskab via gårdens kendte kontaktoplysninger, før du
-          godkender en ansøgning.
-        </p>
+      <div className="portal-dashboard-heading">
+        <h1>Administration</h1>
+        <PortalNav email={user.email || ""} />
       </div>
-      <div className="portal-stats">
-        <div>
-          <strong>{pending.length + pendingNew.length}</strong>
-          <span>Afventer svar</span>
-        </div>
-        <div>
-          <strong>{memberships.data?.length || 0}</strong>
-          <span>Gårde med ejeradgang</span>
-        </div>
-        <div>
-          <strong>{farms.data?.length || 0}</strong>
-          <span>Gårdbutikker</span>
-        </div>
-      </div>
-      {claims.error || memberships.error || farms.error || submissions.error ? (
-        <p role="alert" className="portal-message error">
-          Administrationen kunne ikke indlæses. Kontrollér forbindelsen og prøv
-          igen.
-        </p>
-      ) : (
-        <>
-          <h2 className="portal-section-title">Ansøgninger</h2>
+      {memberships.error && <p role="alert">Ejeradgange kunne ikke hentes. Genindlæs siden.</p>}
+      <AdminOverview farms={directory} visits={visits} previewVisits={previewVisits}
+        pending={reviewsUnavailable ? null : pending.length + pendingNew.length}>
+        {reviewsUnavailable ? (
+          <p role="alert" className="portal-message error">Ansøgningerne kunne ikke hentes. Genindlæs siden.</p>
+        ) : <section>
+          <h2>Afventer godkendelse</h2>
+          {(pending.length > 0 || pendingNew.length > 0) &&
+            <p>Kontrollér ejerskab via gårdens kendte kontaktoplysninger, før du godkender en ansøgning.</p>}
           {!pending.length && !pendingNew.length && (
             <section className="portal-card portal-empty">
               <h3>Du er helt med</h3>
@@ -118,44 +109,6 @@ export default async function Admin() {
               );
             })}
           </div>
-          <h2 className="portal-section-title">Gårdbutikker</h2>
-          <section className="portal-card">
-            <p>
-              Du kan redigere alle profiler. Ejeradgang kan fjernes uden at
-              slette gården.
-            </p>
-            <div className="portal-farm-list">
-              {farms.data?.map((f) => {
-                const member = memberships.data?.find(
-                  (m) => m.farm_id === f.id,
-                );
-                return (
-                  <div key={f.id}>
-                    <Link href={"/min-gaard/" + f.id}>
-                      <strong>{f.name}</strong>
-                      <span>
-                        {f.city} ·{" "}
-                        {member ? "Har ejeradgang" : "Ingen ejer tilknyttet"}
-                      </span>
-                    </Link>
-                    {member && (
-                      <details>
-                        <summary>Administrér adgang</summary>
-                        <ActionForm action={revokeAccess}>
-                          <input name="farm" type="hidden" value={f.id} />
-                          <label className="portal-check">
-                            <input name="confirmed" type="checkbox" required />
-                            Fjern nuværende ejers adgang
-                          </label>
-                          <Submit className="secondary">Fjern adgang</Submit>
-                        </ActionForm>
-                      </details>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
-          </section>
           <details className="portal-card portal-history">
             <summary>Behandlede ansøgninger</summary>
             {submissions.data?.filter(c => c.status !== "pending").map(c => <p key={c.id}>{c.name} · {c.contact_email} · {c.status === "approved" ? "Oprettet" : "Afvist"}</p>)}
@@ -168,8 +121,8 @@ export default async function Admin() {
                 </p>
               ))}
           </details>
-        </>
-      )}
+        </section>}
+      </AdminOverview>
     </>
   );
 }

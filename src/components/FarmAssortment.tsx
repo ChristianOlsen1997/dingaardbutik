@@ -1,11 +1,7 @@
-import { farmAssortment, farmSpecialties, type AssortmentFarm } from "../../shared/assortment";
+import { assortmentLabels, type AssortmentFarm } from "../../shared/assortment";
 
 export function FarmAssortment({ farm, profile = false }: { farm: AssortmentFarm; profile?: boolean }) {
-  const specialties = farmSpecialties(farm);
-  const labels = farmAssortment(farm)
-    .filter(category => category.id !== "andre-varer" || !specialties.length)
-    .map(category => category.label);
-  const items = [...new Set([...labels, ...specialties])];
+  const items = assortmentLabels(farm);
   const list = items.length > 0 && <ul>{items.map(label => <li key={label}>{label}</li>)}</ul>;
 
   if (!profile) {

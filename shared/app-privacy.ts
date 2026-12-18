@@ -1,4 +1,4 @@
-export const appPrivacyDate = "2. november 2026";
+export const appPrivacyDate = "18. december 2026";
 export const appPrivacyNotice = "Her kan du læse, hvordan Din Gårdbutik behandler oplysninger, når du bruger appen, kortet og vores kontaktmuligheder.";
 export const appPrivacySections = [
   {
@@ -10,7 +10,14 @@ export const appPrivacySections = [
   {
     "title": "Appen og dine søgninger",
     "paragraphs": [
-      "Denne politik gælder Din Gårdbutik-appen. Du kan bruge den uden en konto. Søgninger efter by, postnummer og gårdbutik behandles lokalt på din enhed og sendes ikke til vores butiksdatabase. Vi har ikke indbygget reklamesporing eller besøgsstatistik i appen. Hjemmesiden har sin egen privatlivspolitik."
+      "Denne politik gælder Din Gårdbutik-appen. Du kan bruge den uden en konto. Søgninger efter by, postnummer og gårdbutik behandles lokalt på din enhed og sendes ikke til vores butiksdatabase. Appen har ingen reklamesporing. Hjemmesiden har sin egen privatlivspolitik."
+    ]
+  },
+  {
+    "title": "Visninger af gårdbutikker",
+    "paragraphs": [
+      "Vi tæller, hvor ofte gårdbutikkernes profiler bliver åbnet i appen. Når du åbner en profil, sender appen butikkens id og en markering af, om det er en testvisning, til Supabase. Tælleren gemmer et samlet antal pr. butik og dag. Den indeholder hverken bruger-id, enheds-id, søgetekst eller GPS-position.",
+      "Statistikken bruges til at se interessen for de enkelte gårdbutikker. Flere åbninger af samme profil tæller flere gange. Som ved hentning af butiksoplysninger kan Supabase behandle tekniske forbindelsesoplysninger."
     ]
   },
   {
@@ -31,7 +38,7 @@ export const appPrivacySections = [
     "title": "Database, billeder og teknisk drift",
     "paragraphs": [
       "Butiksoplysninger og offentlige butiksbilleder leveres via Supabase. Ved hentning behandles tekniske oplysninger, eksempelvis IP-adresse, tidspunkt og anmodningsdata, som er nødvendige for levering, sikkerhed og fejlfinding. Formålet er at drive og beskytte tjenesten, jf. artikel 6, stk. 1, litra f. Der oprettes ikke en brugerprofil i vores database.",
-      "Butiksdatabasen er placeret i Frankfurt. Leverandørernes underleverandører og support kan indebære behandling uden for EU/EØS. Supabases databehandleraftale beskriver grundlaget for behandling og relevante overførselsgarantier, herunder standardkontraktbestemmelser. Tekniske logs ligger i leverandørens løbende loghistorik, hvis længde afhænger af det aktive abonnement. Vi opbygger ikke en særskilt historik over brugernes besøg. Ved en konkret driftsfejl, sikkerhedshændelse eller tvist kan relevante logudtræk opbevares, indtil hændelsen er undersøgt og afsluttet, eller et tilknyttet retskrav er afklaret. Opbevaringen begrænses til de oplysninger, der er nødvendige for dette formål."
+      "Butiksdatabasen er placeret i Frankfurt. Leverandørernes underleverandører og support kan indebære behandling uden for EU/EØS. Supabases databehandleraftale beskriver grundlaget for behandling og relevante overførselsgarantier, herunder standardkontraktbestemmelser. Tekniske logs ligger i leverandørens løbende loghistorik, hvis længde afhænger af det aktive abonnement. Vi fører ingen individuel besøgshistorik. Ved en konkret driftsfejl, sikkerhedshændelse eller tvist kan relevante logudtræk opbevares, indtil hændelsen er undersøgt og afsluttet, eller et tilknyttet retskrav er afklaret. Opbevaringen begrænses til de oplysninger, der er nødvendige for dette formål."
     ]
   },
   {

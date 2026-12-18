@@ -1,12 +1,25 @@
-import { View } from "react-native";
-import { farmAssortment, type AssortmentFarm } from "../../../shared/assortment";
-import { Copy, Heading } from "./ui";
+import { StyleSheet, View } from "react-native";
+import { assortmentLabels, type AssortmentFarm } from "../../../shared/assortment";
 import { theme as t } from "../lib/theme";
+import { Copy, Heading } from "./ui";
+
 export function FarmAssortment({ farm }: { farm: AssortmentFarm }) {
-  const categories = farmAssortment(farm);
-  if (!categories.length) return null;
-  return <View style={{gap:12}}>
-    <Heading style={{fontSize:28,lineHeight:34}}>Varer</Heading>
-    <View style={{flexDirection:"row",flexWrap:"wrap",gap:6}}>{categories.map(category => <View key={category.id} style={{paddingVertical:4,paddingHorizontal:9,borderRadius:7,backgroundColor:t.soft}}><Copy style={{fontSize:12,lineHeight:19}}>{category.label}</Copy></View>)}</View>
+  const labels = assortmentLabels(farm);
+  if (!labels.length) return null;
+  return <View style={styles.section}>
+    <Heading style={styles.title}>Varer</Heading>
+    <View style={styles.tags}>
+      {labels.map(label => <View key={label} style={styles.tag}>
+        <Copy style={styles.label}>{label}</Copy>
+      </View>)}
+    </View>
   </View>;
 }
+
+const styles = StyleSheet.create({
+  section: { gap: 12 },
+  title: { fontSize: 28, lineHeight: 34 },
+  tags: { flexDirection: "row", flexWrap: "wrap", gap: 6 },
+  tag: { paddingVertical: 4, paddingHorizontal: 9, borderRadius: 7, backgroundColor: t.soft, maxWidth: "100%" },
+  label: { fontSize: 12, lineHeight: 19 },
+});

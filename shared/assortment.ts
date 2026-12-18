@@ -21,3 +21,12 @@ export function farmAssortment(farm: AssortmentFarm) {
   const ids = new Set([...(records[farm.id] || []), ...availableProducts(farm).flatMap(productCategoryIds)]);
   return productCategories.filter(category => ids.has(category.id));
 }
+
+/** Keep the same category and specialty names on web and mobile profiles. */
+export function assortmentLabels(farm: AssortmentFarm) {
+  const extras = farmSpecialties(farm);
+  const labels = farmAssortment(farm)
+    .filter(category => category.id !== "andre-varer" || !extras.length)
+    .map(category => category.label);
+  return [...new Set([...labels, ...extras])];
+}

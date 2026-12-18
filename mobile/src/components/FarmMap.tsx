@@ -2,21 +2,31 @@ import { hasOrganicProducts } from "../lib/organic";
 import { OrganicBadge } from "./OrganicBadge";
 import { farmProductBadges } from "../lib/farm-products";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Pressable, View } from "react-native";
+import { Platform, Pressable, View } from "react-native";
 import MapView from "react-native-maps";
 import { FarmMapMarker } from "./FarmMapMarker";
 import { router } from "expo-router";
 import type { Farm } from "../../../shared/types/farm";
 import type { Point } from "../../../shared/discovery";
-import { searchRegion } from "../lib/search-region";
+import { DENMARK_REGION, limitMapCenter, minimumMapZoom, searchRegion, ZOOM_OUT_FACTOR } from "../lib/search-region";
 import { Copy } from "./ui";
 import { theme as t } from "../lib/theme";
+const appleZoomRange = { maxCenterCoordinateDistance: 1_500_000 * ZOOM_OUT_FACTOR, animated: false };
+
 export default function FarmMap({ farms, position, center, overlayHeight = 0, cameraPaused = false, focusRequest = 0 }: { farms: Farm[]; position?: Point; center?: Point; overlayHeight?: number; cameraPaused?: boolean; focusRequest?: number }) {
   const appliedCamera = useRef<{ center?: Point; request: number } | null>(null);
   const ref = useRef<MapView>(null);
   const [mapReady, setMapReady] = useState(false);
   const [mapSize, setMapSize] = useState({ width: 0, height: 0 });
   const [selection, setSelection] = useState<{ id: string; farms: Farm[]; center?: Point } | null>(null);
+  // MapKit has no setMapBoundaries command here. Correct only an out-of-bounds
+  // center after a drag so zoom, heading and normal navigation stay untouched.
+  const constrainCamera = useCallback((region: Point) => {
+    const target = limitMapCenter(region);
+    if (Math.abs(region.latitude - target.latitude) > 0.001 || Math.abs(region.longitude - target.longitude) > 0.001) {
+      ref.current?.animateCamera({ center: target }, { duration: 220 });
+    }
+  }, []);
   const selectedId = selection?.farms === farms && selection?.center === center ? selection?.id : null;
   // One shared handler keeps every unselected marker's props stable on taps.
   const selectFarm = useCallback((id: string) => {
@@ -32,13 +42,17 @@ export default function FarmMap({ farms, position, center, overlayHeight = 0, ca
     if (appliedCamera.current?.center === center && appliedCamera.current?.request === focusRequest) return;
     const frame = requestAnimationFrame(() => {
       appliedCamera.current = { center, request: focusRequest };
-      ref.current?.animateToRegion(center ? searchRegion(center) : { latitude: 56.15, longitude: 10.55, latitudeDelta: 3.5, longitudeDelta: 4.7 }, 0);
+      ref.current?.animateToRegion(center ? searchRegion(limitMapCenter(center)) : DENMARK_REGION, 0);
     });
     return () => cancelAnimationFrame(frame);
   }, [center, mapReady, overlayHeight, mapSize.width, mapSize.height, cameraPaused, focusRequest]);
   return <View style={{ flex: 1 }}>
-    <MapView onLayout={({ nativeEvent: { layout } }) => setMapSize(previous =>
-      previous.width === layout.width && previous.height === layout.height ? previous : { width: layout.width, height: layout.height })} onMapReady={() => setMapReady(true)} ref={ref} style={{ flex: 1 }} mapPadding={{ top: overlayHeight, right: 12, bottom: 12, left: 12 }} initialRegion={{ latitude: 56.15, longitude: 10.55, latitudeDelta: 3.5, longitudeDelta: 4.7 }} showsUserLocation={!!position} showsMyLocationButton={false} moveOnMarkerPress={false}
+    <MapView
+      cameraZoomRange={Platform.OS === "ios" ? appleZoomRange : undefined}
+      minZoomLevel={Platform.OS === "android" ? minimumMapZoom(mapSize.width) : undefined}
+      onRegionChangeComplete={constrainCamera}
+      onLayout={({ nativeEvent: { layout } }) => setMapSize(previous =>
+      previous.width === layout.width && previous.height === layout.height ? previous : { width: layout.width, height: layout.height })} onMapReady={() => setMapReady(true)} ref={ref} style={{ flex: 1 }} mapPadding={{ top: overlayHeight, right: 12, bottom: 12, left: 12 }} initialRegion={DENMARK_REGION} showsUserLocation={!!position} showsMyLocationButton={false} moveOnMarkerPress={false}
       onPress={event => { if (event.nativeEvent.action !== "marker-press") setSelection(null); }}>
       {farms.filter(f => f.latitude !== null && f.longitude !== null).map(f => <FarmMapMarker key={f.id} farm={f} selected={selectedId === f.id}
         onSelect={selectFarm} />)}

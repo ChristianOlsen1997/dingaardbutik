@@ -5,7 +5,7 @@ import type { AppFarmImage } from "../lib/data";
 import { Copy } from "./ui";
 import { theme as t } from "../lib/theme";
 
-export function FarmGallery({ images }: { images: AppFarmImage[] }) {
+export function FarmGallery({ images, onGalleryTouch }: { images: AppFarmImage[]; onGalleryTouch?: () => void }) {
   const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
   const [width, setWidth] = useState(0);
   const [index, setIndex] = useState(0);
@@ -24,8 +24,13 @@ export function FarmGallery({ images }: { images: AppFarmImage[] }) {
       <Feather name="image" size={28} color={t.muted} />
       <Copy style={{ color: t.muted }}>Billeder på vej</Copy>
     </View> : <>
-      <View style={{ borderRadius: 10, overflow: "hidden", backgroundColor: t.soft }}>
+      <View style={{ borderRadius: 10, overflow: "hidden", backgroundColor: t.soft }}
+        onStartShouldSetResponderCapture={() => {
+          if (images.length > 1) onGalleryTouch?.();
+          return false;
+        }}>
         {width > 0 && <ScrollView ref={scroll} horizontal pagingEnabled directionalLockEnabled showsHorizontalScrollIndicator={false}
+          scrollEnabled={images.length > 1}
           onScroll={event => setIndex(Math.max(0, Math.min(images.length - 1, Math.round(event.nativeEvent.contentOffset.x / width))))}
           scrollEventThrottle={32} style={{ height: width * .75 }}>
           {images.map(image => <Image key={image.id} source={image.local_source ?? { uri: image.url }} accessibilityLabel={image.alt_text || "Billede fra gårdbutikken"}

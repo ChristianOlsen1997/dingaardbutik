@@ -39,12 +39,12 @@ export default async function EditFarm({
     images = imagesResult.data || [];
   return (
     <>
-      <PortalNav email={user.email || ""} admin={admin.data === true} backHref="/min-gaard" />
+      <PortalNav email={user.email || ""} admin={admin.data === true} backHref={admin.data ? "/admin" : "/min-gaard"} />
       <div className="portal-heading">
         <h1>{farm.name}</h1>
         <div className="portal-address-line">
           <p>{farm.address} · {farm.postal_code} {farm.city}</p>
-          <PortalProfileLink farm={id} />
+          {farm.published ? <PortalProfileLink farm={id} /> : <span className="portal-tag">Skjult profil</span>}
         </div>
 
       </div>

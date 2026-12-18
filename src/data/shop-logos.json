@@ -1,4 +1,8 @@
 {
+  "aarstiderne": {
+    "src": "/images/shop-logos/aarstiderne.png",
+    "dark": false
+  },
   "adamsgaarden": {
     "src": "/images/shop-logos/adamsgaarden.png",
     "dark": true
@@ -15,6 +19,18 @@
     "src": "/images/shop-logos/ausumgaard.png",
     "dark": false
   },
+  "avernakoe-gaardbutik": {
+    "src": "/images/shop-logos/avernakoe-gaardbutik.png",
+    "dark": false
+  },
+  "baaring-vig-frugtplantage": {
+    "src": "/images/shop-logos/baaring-vig-frugtplantage.png",
+    "dark": false
+  },
+  "baastrup-skovgaard": {
+    "src": "/images/shop-logos/baastrup-skovgaard.png",
+    "dark": false
+  },
   "baksminde": {
     "src": "/images/shop-logos/baksminde.png",
     "dark": false
@@ -25,6 +41,10 @@
   },
   "birthesminde": {
     "src": "/images/shop-logos/birthesminde.png",
+    "dark": false
+  },
+  "boegebjerggaard": {
+    "src": "/images/shop-logos/boegebjerggaard.png",
     "dark": false
   },
   "bondegaarden": {
@@ -51,10 +71,6 @@
     "src": "/images/shop-logos/byaasgaard-gaardbutik.png",
     "dark": false
   },
-  "baaring-vig-frugtplantage": {
-    "src": "/images/shop-logos/baaring-vig-frugtplantage.png",
-    "dark": false
-  },
   "copenhagen-goat-milk": {
     "src": "/images/shop-logos/copenhagen-goat-milk.jpg",
     "dark": false
@@ -62,6 +78,10 @@
   "dalsgaard": {
     "src": "/images/shop-logos/dalsgaard.png",
     "dark": true
+  },
+  "den-bornholmske-kalv": {
+    "src": "/images/shop-logos/den-bornholmske-kalv.png",
+    "dark": false
   },
   "den-glade-gris": {
     "src": "/images/shop-logos/den-glade-gris.png",
@@ -111,6 +131,14 @@
     "src": "/images/shop-logos/esromgaard.png",
     "dark": false
   },
+  "farm-living-ged-og-groent": {
+    "src": "/images/shop-logos/farm-living-ged-og-groent.png",
+    "dark": false
+  },
+  "farmersmarket-i-helsinge": {
+    "src": "/images/shop-logos/farmersmarket-i-helsinge.png",
+    "dark": false
+  },
   "fjerland": {
     "src": "/images/shop-logos/fjerland.png",
     "dark": false
@@ -139,6 +167,14 @@
     "src": "/images/shop-logos/frydendal-ismejeri.png",
     "dark": false
   },
+  "frydenlund-slots-frugtplantage-gaardbutikken": {
+    "src": "/images/shop-logos/frydenlund-slots-frugtplantage-gaardbutikken.png",
+    "dark": false
+  },
+  "fuglhoejgaard": {
+    "src": "/images/shop-logos/fuglhoejgaard.png",
+    "dark": false
+  },
   "fuglsanggaard": {
     "src": "/images/shop-logos/fuglsanggaard.png",
     "dark": false
@@ -149,6 +185,22 @@
   },
   "fynshoved-cafe": {
     "src": "/images/shop-logos/fynshoved-cafe.png",
+    "dark": false
+  },
+  "gaardagergaard": {
+    "src": "/images/shop-logos/gaardagergaard.png",
+    "dark": false
+  },
+  "gaardbutik-paa-ajstrupvej": {
+    "src": "/images/shop-logos/gaardbutik-paa-ajstrupvej.png",
+    "dark": false
+  },
+  "gaardbutikken-planter-og-pesto": {
+    "src": "/images/shop-logos/gaardbutikken-planter-og-pesto.png",
+    "dark": false
+  },
+  "gaardens-groent": {
+    "src": "/images/shop-logos/gaardens-groent.png",
     "dark": false
   },
   "gartnergaarden": {
@@ -171,16 +223,20 @@
     "src": "/images/shop-logos/gothenborg.png",
     "dark": false
   },
+  "graasten-fjerkrae-gaardbutik": {
+    "src": "/images/shop-logos/graasten-fjerkrae-gaardbutik.png",
+    "dark": false
+  },
   "gram-slot": {
     "src": "/images/shop-logos/gram-slot.png",
     "dark": true
   },
+  "grennessminde": {
+    "src": "/images/shop-logos/grennessminde.png",
+    "dark": true
+  },
   "groentsagshytten": {
     "src": "/images/shop-logos/groentsagshytten.png",
-    "dark": false
-  },
-  "graasten-fjerkrae-gaardbutik": {
-    "src": "/images/shop-logos/graasten-fjerkrae-gaardbutik.png",
     "dark": false
   },
   "guldager-highland-cattle": {
@@ -191,17 +247,9 @@
     "src": "/images/shop-logos/gyldenlund.png",
     "dark": true
   },
-  "gaardagergaard": {
-    "src": "/images/shop-logos/gaardagergaard.png",
-    "dark": false
-  },
-  "gaardbutik-paa-ajstrupvej": {
-    "src": "/images/shop-logos/gaardbutik-paa-ajstrupvej.png",
-    "dark": false
-  },
-  "gaardens-groent": {
-    "src": "/images/shop-logos/gaardens-groent.png",
-    "dark": false
+  "hallegaard": {
+    "src": "/images/shop-logos/hallegaard.png",
+    "dark": true
   },
   "hammersly": {
     "src": "/images/shop-logos/hammersly.png",
@@ -223,12 +271,24 @@
     "src": "/images/shop-logos/hegnsholt.png",
     "dark": false
   },
+  "hegnstrup-oekologisk-jordbrug": {
+    "src": "/images/shop-logos/hegnstrup-oekologisk-jordbrug.png",
+    "dark": false
+  },
   "hestehavegaard-frugtplantage": {
     "src": "/images/shop-logos/hestehavegaard-frugtplantage.png",
     "dark": false
   },
   "hoejgaard": {
     "src": "/images/shop-logos/hoejgaard.png",
+    "dark": false
+  },
+  "hoekildegaard": {
+    "src": "/images/shop-logos/hoekildegaard.png",
+    "dark": false
+  },
+  "holgers-jordbaer": {
+    "src": "/images/shop-logos/holgers-jordbaer.png",
     "dark": false
   },
   "holmelund": {
@@ -255,6 +315,10 @@
     "src": "/images/shop-logos/jysk-naturkoed.png",
     "dark": false
   },
+  "kaloe-oekologisk-gaardbutik": {
+    "src": "/images/shop-logos/kaloe-oekologisk-gaardbutik.png",
+    "dark": true
+  },
   "karensminde-frugtplantage": {
     "src": "/images/shop-logos/karensminde-frugtplantage.png",
     "dark": false
@@ -271,8 +335,20 @@
     "src": "/images/shop-logos/kirstineborg.png",
     "dark": false
   },
+  "klintholm-gods": {
+    "src": "/images/shop-logos/klintholm-gods.png",
+    "dark": false
+  },
   "knabegaarden": {
     "src": "/images/shop-logos/knabegaarden.png",
+    "dark": false
+  },
+  "koed-og-ko": {
+    "src": "/images/shop-logos/koed-og-ko.png",
+    "dark": false
+  },
+  "koeng": {
+    "src": "/images/shop-logos/koeng.png",
     "dark": false
   },
   "kokaergaard": {
@@ -303,12 +379,24 @@
     "src": "/images/shop-logos/lammefjordens-spisekammer.png",
     "dark": true
   },
+  "langebjerggaard-eskebjerg": {
+    "src": "/images/shop-logos/langebjerggaard-eskebjerg.png",
+    "dark": false
+  },
+  "langemarksgaard": {
+    "src": "/images/shop-logos/langemarksgaard.png",
+    "dark": false
+  },
   "lille-jord": {
     "src": "/images/shop-logos/lille-jord.png",
     "dark": false
   },
   "lindbjerggaard": {
     "src": "/images/shop-logos/lindbjerggaard.png",
+    "dark": false
+  },
+  "lindegaarden": {
+    "src": "/images/shop-logos/lindegaarden.png",
     "dark": false
   },
   "lindhoej": {
@@ -321,6 +409,14 @@
   },
   "lophave": {
     "src": "/images/shop-logos/lophave.png",
+    "dark": false
+  },
+  "lundsbjerggaard": {
+    "src": "/images/shop-logos/lundsbjerggaard.png",
+    "dark": false
+  },
+  "maansson": {
+    "src": "/images/shop-logos/maansson.png",
     "dark": false
   },
   "madsens": {
@@ -347,8 +443,8 @@
     "src": "/images/shop-logos/moen-is.png",
     "dark": false
   },
-  "maansson": {
-    "src": "/images/shop-logos/maansson.png",
+  "munkebjerggaard": {
+    "src": "/images/shop-logos/munkebjerggaard.png",
     "dark": false
   },
   "naturmaelk-butikken": {
@@ -357,6 +453,10 @@
   },
   "noerbys-groentsager": {
     "src": "/images/shop-logos/noerbys-groentsager.png",
+    "dark": false
+  },
+  "noergaards-geder": {
+    "src": "/images/shop-logos/noergaards-geder.png",
     "dark": false
   },
   "noerregaarden": {
@@ -383,6 +483,10 @@
     "src": "/images/shop-logos/oellingegaard.png",
     "dark": false
   },
+  "oester-hegnet": {
+    "src": "/images/shop-logos/oester-hegnet.png",
+    "dark": false
+  },
   "oestergaard-frugt-most": {
     "src": "/images/shop-logos/oestergaard-frugt-most.png",
     "dark": false
@@ -399,9 +503,21 @@
     "src": "/images/shop-logos/palleshavegaard.png",
     "dark": true
   },
+  "peters-gartneri": {
+    "src": "/images/shop-logos/peters-gartneri.png",
+    "dark": true
+  },
   "pluk-selv-aarhus": {
     "src": "/images/shop-logos/pluk-selv-aarhus.png",
     "dark": true
+  },
+  "poetgaard-faareost-gaardmejeri": {
+    "src": "/images/shop-logos/poetgaard-faareost-gaardmejeri.png",
+    "dark": true
+  },
+  "raevhede": {
+    "src": "/images/shop-logos/raevhede.png",
+    "dark": false
   },
   "raunsmed-fjerkraefarm": {
     "src": "/images/shop-logos/raunsmed-fjerkraefarm.png",
@@ -447,6 +563,10 @@
     "src": "/images/shop-logos/skodsboel-fjerkrae.png",
     "dark": false
   },
+  "skotsgaard": {
+    "src": "/images/shop-logos/skotsgaard.png",
+    "dark": true
+  },
   "skovloekke": {
     "src": "/images/shop-logos/skovloekke.png",
     "dark": false
@@ -465,6 +585,10 @@
   },
   "soetofte-gaardmejeri": {
     "src": "/images/shop-logos/soetofte-gaardmejeri.png",
+    "dark": false
+  },
+  "solkaergaard": {
+    "src": "/images/shop-logos/solkaergaard.png",
     "dark": false
   },
   "solskin": {
@@ -491,8 +615,16 @@
     "src": "/images/shop-logos/storhaven.png",
     "dark": false
   },
+  "svanholm": {
+    "src": "/images/shop-logos/svanholm.png",
+    "dark": false
+  },
   "thorlin-spisested-og-gaardbutik": {
     "src": "/images/shop-logos/thorlin-spisested-og-gaardbutik.png",
+    "dark": false
+  },
+  "thorshoejgaard": {
+    "src": "/images/shop-logos/thorshoejgaard.png",
     "dark": false
   },
   "thorslundgaard-gaardbutik": {
@@ -501,6 +633,10 @@
   },
   "thy-gaardbutik": {
     "src": "/images/shop-logos/thy-gaardbutik.png",
+    "dark": false
+  },
+  "thy-oekobaer": {
+    "src": "/images/shop-logos/thy-oekobaer.png",
     "dark": false
   },
   "tinnetgaard": {
@@ -523,6 +659,10 @@
     "src": "/images/shop-logos/troldgaarden.png",
     "dark": false
   },
+  "tvis-gaardbutik": {
+    "src": "/images/shop-logos/tvis-gaardbutik.png",
+    "dark": false
+  },
   "uldum-moelle": {
     "src": "/images/shop-logos/uldum-moelle.png",
     "dark": false
@@ -541,6 +681,14 @@
   },
   "vestermark-skovlandbrug": {
     "src": "/images/shop-logos/vestermark-skovlandbrug.png",
+    "dark": false
+  },
+  "vibaekgaard": {
+    "src": "/images/shop-logos/vibaekgaard.png",
+    "dark": false
+  },
+  "vild-hvede": {
+    "src": "/images/shop-logos/vild-hvede.png",
     "dark": false
   },
   "vores-lille-gaard": {

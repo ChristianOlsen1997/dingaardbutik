@@ -35,8 +35,14 @@ export function productQuery(query: string) {
   return { requirements, words: rest.trim().split(/\s+/).filter(Boolean) };
 }
 const textHas = (text: string, word: string) => text.includes(word) || (word === "cph" && text.includes("copenhagen"));
+const categoryPatterns = new Map(productCategories.map(category => [
+  category.id,
+  new RegExp(`(?<![a-z0-9])${escapeRegex(normalize(category.label))}(?![a-z0-9])`),
+]));
 function matchesCategories(ids: string[], text: string, requirements: string[][]) {
-  return requirements.every(options => options.some(id => ids.includes(id) || (id !== "andre-varer" && new RegExp(`(?<![a-z0-9])${escapeRegex(normalize(productCategories.find(c => c.id === id)?.label || "__unknown__"))}(?![a-z0-9])`).test(text))));
+  return requirements.every(options => options.some(id =>
+    ids.includes(id) || (id !== "andre-varer" && categoryPatterns.get(id)?.test(text))
+  ));
 }
 export function matchesProductQuery(product: FarmProduct, query: string, context = "") {
   const { requirements, words } = productQuery(query);
@@ -45,22 +51,31 @@ export function matchesProductQuery(product: FarmProduct, query: string, context
   return matchesCategories(ids, text, requirements) && words.every(word => textHas(text + " " + normalize(context), word));
 }
 export type SearchableFarm = AssortmentFarm & { name: string; description: string; editorial?: { intro: string; paragraphs: string[] }; city?: string | null; address?: string | null; postalCode?: string; postal_code?: string | null; kind?: string };
-export function matchesFarmQuery(farm: SearchableFarm, query: string, offersOnly = false, category?: string) {
-  if (closureNotice(farm)) return false;
-  const identity = [farm.name, farm.address, farm.city, farm.postalCode ?? farm.postal_code, farm.kind === "webshop" ? "online webshop" : ""].join(" ");
-  if (category && !farmAssortment(farm).some(item => item.id === category)) return false;
-  if (normalize(query.trim()) === normalize(farm.name)) return !offersOnly || availableProducts(farm).some(p => p.is_on_offer === true && (!category || productCategoryIds(p).includes(category)));
-  if (offersOnly) {
-    // Category, search words and offer flag must belong to the SAME available product.
-    return availableProducts(farm).some(product => product.is_on_offer === true && (!category || productCategoryIds(product).includes(category)) && matchesProductQuery(product, query, identity));
-  }
-  const categories = farmAssortment(farm);
-  const text = normalize([identity, farm.editorial?.intro ?? farm.description, ...(farm.editorial?.paragraphs || []), ...categories.map(c => c.label), ...farmSpecialties(farm), ...availableProducts(farm).map(p => p.name)].join(" "));
+// The same terms are tested against every farm in a search.
+export function createFarmMatcher(query: string, offersOnly = false, category?: string) {
+  const term = normalize(query.trim());
   const { requirements, words } = productQuery(query);
-  const ids = categories.map(c => c.id);
-  // Some shops sell meat outside the named categories, e.g. bison or rabbit.
-  if (farmSpecialties(farm).some(label => label.toLowerCase().endsWith("kød"))) ids.push("koed");
-  return matchesCategories(ids, text, requirements) && words.every(word => textHas(text, word));
+  return (farm: SearchableFarm) => {
+    if (closureNotice(farm)) return false;
+    if (!term && !offersOnly && !category) return true;
+    const identity = [farm.name, farm.address, farm.city, farm.postalCode ?? farm.postal_code, farm.kind === "webshop" ? "online webshop" : ""].join(" ");
+    if (category && !farmAssortment(farm).some(item => item.id === category)) return false;
+    if (term === normalize(farm.name)) return !offersOnly || availableProducts(farm).some(p => p.is_on_offer === true && (!category || productCategoryIds(p).includes(category)));
+    if (offersOnly) {
+      // Category, search words and offer flag must belong to the SAME available product.
+      return availableProducts(farm).some(product => product.is_on_offer === true && (!category || productCategoryIds(product).includes(category)) && matchesProductQuery(product, query, identity));
+    }
+    const categories = farmAssortment(farm);
+    const text = normalize([identity, farm.editorial?.intro ?? farm.description, ...(farm.editorial?.paragraphs || []), ...categories.map(c => c.label), ...farmSpecialties(farm), ...availableProducts(farm).map(p => p.name)].join(" "));
+    const ids = categories.map(c => c.id);
+    // Some shops sell meat outside the named categories, e.g. bison or rabbit.
+    if (farmSpecialties(farm).some(label => label.toLowerCase().endsWith("kød"))) ids.push("koed");
+    return matchesCategories(ids, text, requirements) && words.every(word => textHas(text, word));
+  };
+}
+
+export function matchesFarmQuery(farm: SearchableFarm, query: string, offersOnly = false, category?: string) {
+  return createFarmMatcher(query, offersOnly, category)(farm);
 }
 export function productSuggestions(query: string) {
   const term = normalize(query).trim();
