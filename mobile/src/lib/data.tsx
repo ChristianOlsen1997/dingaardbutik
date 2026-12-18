@@ -1,3 +1,5 @@
+import { openingHoursFor } from "../../../shared/opening-hours";
+import { productSearchText } from "../../../shared/products";
 import { loadFarmContent } from "../../../shared/load-farm-content";
 import type { FarmContent } from "../../../shared/content-types";
 import { withEditorialImages, withEditorialFarms } from './editorial-images';
@@ -14,7 +16,7 @@ async function loadFarms(): Promise<AppFarm[]> {
     if (!url || !key) throw new Error("Supabase-forbindelsen er ikke færdigkonfigureret.");
     const all: AppFarm[] = [];
     for (let offset = 0; ; offset += 500) {
-      const response = await fetch(url.replace(/\/$/, "") + "/rest/v1/farms?select=*,farm_images(*),farm_opening_hours(*)&published=eq.true&order=id&limit=500&offset=" + offset,
+      const response = await fetch(url.replace(/\/$/, "") + "/rest/v1/farms?select=*,premium_status,farm_images(*),farm_opening_hours(*),farm_products(*)&published=eq.true&order=id&limit=500&offset=" + offset,
         { headers: { apikey: key }, signal: AbortSignal.timeout(15000) });
       if (!response.ok) throw new Error("Butikkerne kunne ikke hentes. Prøv igen om lidt.");
       const page: AppFarm[] = await response.json();
@@ -27,7 +29,7 @@ async function loadFarms(): Promise<AppFarm[]> {
       console.warn('Fælles profiltekster kunne ikke hentes; bruger de medfølgende tekster.', error);
       return {} as Record<string, FarmContent>;
     });
-    return withEditorialFarms(all).map(withEditorialImages).map(farm => content[farm.id]
+    return withEditorialFarms(all).map(withEditorialImages).map(farm => ({...farm,product_search_text:productSearchText(farm.farm_products || [])})).map(farm => content[farm.id]
       ? { ...farm, editorial: content[farm.id], description: content[farm.id].intro }
       : farm);
   }
@@ -48,22 +50,23 @@ async function loadFarms(): Promise<AppFarm[]> {
         latitude: physical?.coordinates.latitude ?? null, longitude: physical?.coordinates.longitude ?? null,
         phone: entry.phone ?? null, website_url: facebook ? null : entry.website ?? null,
         facebook_url: facebook ? entry.website ?? null : null, source_url: entry.source ?? null,
-        legacy_map_position: physical?.mapPosition ?? null, opening_hours_note: null,
+        legacy_map_position: physical?.mapPosition ?? null, opening_hours_note: entry.openingHoursNote ?? null,
+        opening_hours_source_url: entry.openingHoursNote ? entry.source ?? null : null,
         timezone: "Europe/Copenhagen", published: true,
       };
     }).map(withEditorialImages);
   }
   throw new Error("Appen mangler forbindelse til butiksdatabasen.");
 }
-type Data = { sprayFreeOnly: boolean; setSprayFreeOnly: (value: boolean) => void; grassFedOnly: boolean; setGrassFedOnly: (value: boolean) => void; rawMilkOnly: boolean; setRawMilkOnly: (value: boolean) => void; filtersActive: boolean; clearFilters: () => void; organicOnly: boolean; setOrganicOnly: (value: boolean) => void; farms: AppFarm[]; loading: boolean; error: string | null; reload: () => void };
-const Context = createContext<Data>({ sprayFreeOnly: false, setSprayFreeOnly: () => {}, grassFedOnly: false, setGrassFedOnly: () => {}, rawMilkOnly: false, setRawMilkOnly: () => {}, filtersActive: false, clearFilters: () => {}, organicOnly: false, setOrganicOnly: () => {}, farms: [], loading: true, error: null, reload: () => {} });
+type Data = { sprayFreeOnly: boolean; setSprayFreeOnly: (value: boolean) => void; grassFedOnly: boolean; setGrassFedOnly: (value: boolean) => void; offersOnly: boolean; setOffersOnly: (value: boolean) => void; filtersActive: boolean; clearFilters: () => void; organicOnly: boolean; setOrganicOnly: (value: boolean) => void; farms: AppFarm[]; loading: boolean; error: string | null; reload: () => void };
+const Context = createContext<Data>({ sprayFreeOnly: false, setSprayFreeOnly: () => {}, grassFedOnly: false, setGrassFedOnly: () => {}, offersOnly: false, setOffersOnly: () => {}, filtersActive: false, clearFilters: () => {}, organicOnly: false, setOrganicOnly: () => {}, farms: [], loading: true, error: null, reload: () => {} });
 export function FarmProvider({ children }: { children: ReactNode }) {
   const [organicOnly, setOrganicOnly] = useState(false);
   const [sprayFreeOnly, setSprayFreeOnly] = useState(false);
   const [grassFedOnly, setGrassFedOnly] = useState(false);
-  const [rawMilkOnly, setRawMilkOnly] = useState(false);
-  const filtersActive = organicOnly || sprayFreeOnly || grassFedOnly || rawMilkOnly;
-  function clearFilters() { setOrganicOnly(false); setSprayFreeOnly(false); setGrassFedOnly(false); setRawMilkOnly(false); }
+  const [offersOnly, setOffersOnly] = useState(false);
+  const filtersActive = organicOnly || sprayFreeOnly || grassFedOnly || offersOnly;
+  function clearFilters() { setOrganicOnly(false); setSprayFreeOnly(false); setGrassFedOnly(false); setOffersOnly(false); }
   const [farms, setFarms] = useState<AppFarm[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -73,12 +76,16 @@ export function FarmProvider({ children }: { children: ReactNode }) {
 
     loadFarms().then(loaded => {
       const overrides: Record<string, string> = descriptions;
-      const data = loaded.map(farm => !farm.editorial && overrides[farm.id] ? { ...farm, description: overrides[farm.id] } : farm);
+      const data = loaded.map(farm => ({
+        ...farm,
+        ...openingHoursFor(farm),
+        description: (!farm.editorial && overrides[farm.id]) || farm.description,
+      }));
       if (active) { setFarms(data); setError(null); } })
       .catch(e => { if (active) setError(e instanceof Error ? e.message : "Der opstod en fejl."); })
       .finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
   }, [attempt]);
-  return <Context.Provider value={{ sprayFreeOnly, setSprayFreeOnly, grassFedOnly, setGrassFedOnly, rawMilkOnly, setRawMilkOnly, filtersActive, clearFilters, organicOnly, setOrganicOnly, farms, loading, error, reload: () => { setLoading(true); setError(null); setAttempt(n => n + 1); } }}>{children}</Context.Provider>;
+  return <Context.Provider value={{ sprayFreeOnly, setSprayFreeOnly, grassFedOnly, setGrassFedOnly, offersOnly, setOffersOnly, filtersActive, clearFilters, organicOnly, setOrganicOnly, farms, loading, error, reload: () => { setLoading(true); setError(null); setAttempt(n => n + 1); } }}>{children}</Context.Provider>;
 }
 export const useFarms = () => useContext(Context);

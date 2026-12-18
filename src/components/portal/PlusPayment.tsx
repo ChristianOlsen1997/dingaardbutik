@@ -1,15 +1,15 @@
 import Link from "next/link";
 import { changePlan } from "@/app/(portal)/plus-actions";
-import { options, reconcile, upgradePath } from "@/lib/portal/billing";
+import { options, upgradePath } from "@/lib/portal/billing";
 import type { RecordRow } from "@/lib/portal/billing-core";
 
-export async function PlusPayment({farm,hasPlus,error}:{farm:string;hasPlus:boolean;error:boolean}) {
+export type PaymentStatus = { row?: RecordRow; failed: boolean };
+
+export function PlusPayment({farm,hasPlus,error,payment}:{farm:string;hasPlus:boolean;error:boolean;payment:PaymentStatus}) {
   const config=options();
   const enabled=config.card || config.mobilepay;
-  let row:RecordRow|undefined;
-  try {
-    if(enabled) row=await reconcile(farm);
-  } catch {
+  const { row } = payment;
+  if (payment.failed) {
     return <p role="alert">Vi kan ikke hente din betalingsstatus lige nu. Prøv igen senere.</p>;
   }
   if(hasPlus && !row) return <p className="portal-plus-availability">Du har allerede Plus-adgang.</p>;
@@ -27,7 +27,7 @@ export async function PlusPayment({farm,hasPlus,error}:{farm:string;hasPlus:bool
         {row.provider==="mobilepay" && <p>Afvis anmodningen i MobilePay, hvis du vil skifte betalingsmetode.</p>}
       </> : <>
         {config.mobilepay && <button className="portal-button" name="choice" value="mobilepay">Betal med MobilePay</button>}
-        {config.card && <button className={config.mobilepay ? "portal-button secondary" : "portal-button"} name="choice" value="card">Betal med kort</button>}
+        {config.card && <button className={config.mobilepay ? "portal-button secondary" : "portal-button"} name="choice" value="card">Opgrader til Plus</button>}
         {!enabled && <p>Vi åbner snart for betaling. Du kan fortsat bruge din gratis profil.</p>}
       </>}
     </> : <>

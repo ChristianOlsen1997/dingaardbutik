@@ -1,0 +1,115 @@
+<!doctype html><html lang="da"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Din Gårdbutik · Supabase</title><style>body{background:#f3f0e7;color:#173c29;font:16px/1.5 Arial;max-width:780px;margin:auto;padding:20px}h1,h2{font-family:Georgia}button{background:#173c29;color:white;border:0;border-radius:8px;padding:12px;cursor:pointer;margin:4px}iframe{width:100%;height:565px;border:0}textarea{width:100%;height:140px}section{border-top:1px solid #ccc;padding:16px 0}</style><h1>Din Gårdbutik · Mails til Supabase</h1><p>Åbn Authentication → Email → Templates. Vælg den tilsvarende skabelon, indsæt emnet i Subject og HTML i Body, og gem. Knapperne i eksemplerne er inaktive.</p><section><h2>Confirm signup</h2><p>Bekræft din e-mail til Din Gårdbutik</p><button>Kopiér emne</button><button>Kopiér HTML</button><details><summary>Vis HTML</summary><textarea readonly>&lt;!doctype html>
+&lt;html lang="da">
+&lt;head>&lt;meta charset="utf-8">&lt;meta name="viewport" content="width=device-width, initial-scale=1">&lt;title>Bekræft din e-mail til Din Gårdbutik&lt;/title>&lt;/head>
+&lt;body style="margin:0;background:#f3f0e7;color:#173c29;font-family:Arial,sans-serif">
+&lt;table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#f3f0e7">
+&lt;tr>&lt;td align="center" style="padding:32px 12px">
+&lt;table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#faf8f1" style="max-width:540px;border:1px solid #dedacc;border-radius:20px">
+&lt;tr>&lt;td style="padding:32px 26px;color:#173c29">
+&lt;img src="https://www.dingaardbutik.dk/brand-logo.png" alt="" width="42" height="42" style="vertical-align:middle">
+&lt;strong style="font-size:12px;letter-spacing:2px">DIN GÅRDBUTIK&lt;/strong>
+&lt;h1 style="font: bold 32px/1.15 Georgia,serif;margin:28px 0 16px">Velkommen til Din Gårdbutik&lt;/h1>
+&lt;p style="font-size:16px;line-height:1.6;margin:0 0 24px">Bekræft din e-mailadresse for at færdiggøre oprettelsen af din konto. Derefter kan du oprette en gårdbutik eller søge om adgang til en eksisterende profil.&lt;/p>
+&lt;table role="presentation" cellpadding="0" cellspacing="0">&lt;tr>&lt;td bgcolor="#173c29" style="border-radius:10px;mso-padding-alt:15px 20px">
+&lt;a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:15px 20px;color:#ffffff;text-decoration:none;font:bold 15px Arial,sans-serif">Bekræft min e-mail &amp;rarr;&lt;/a>
+&lt;/td>&lt;/tr>&lt;/table>
+&lt;p style="font-size:14px;line-height:1.5;margin:20px 0 24px">Åbn linket i den samme browser på den samme enhed, som du brugte til at starte processen.&lt;/p>
+&lt;p style="border-top:1px solid #dedacc;padding-top:20px;margin:0;color:#526957;font-size:13px;line-height:1.55">Hvis du ikke har oprettet en konto, kan du ignorere denne mail.&lt;/p>
+&lt;/td>&lt;/tr>&lt;/table>
+&lt;/td>&lt;/tr>&lt;/table>
+&lt;/body>&lt;/html></textarea></details><iframe title="Confirm signup" sandbox srcdoc="<!doctype html>
+<html lang=&quot;da&quot;>
+<head><meta charset=&quot;utf-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Bekræft din e-mail til Din Gårdbutik</title></head>
+<body style=&quot;margin:0;background:#f3f0e7;color:#173c29;font-family:Arial,sans-serif&quot;>
+<table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; bgcolor=&quot;#f3f0e7&quot;>
+<tr><td align=&quot;center&quot; style=&quot;padding:32px 12px&quot;>
+<table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; bgcolor=&quot;#faf8f1&quot; style=&quot;max-width:540px;border:1px solid #dedacc;border-radius:20px&quot;>
+<tr><td style=&quot;padding:32px 26px;color:#173c29&quot;>
+<img src=&quot;https://www.dingaardbutik.dk/brand-logo.png&quot; alt=&quot;&quot; width=&quot;42&quot; height=&quot;42&quot; style=&quot;vertical-align:middle&quot;>
+<strong style=&quot;font-size:12px;letter-spacing:2px&quot;>DIN GÅRDBUTIK</strong>
+<h1 style=&quot;font: bold 32px/1.15 Georgia,serif;margin:28px 0 16px&quot;>Velkommen til Din Gårdbutik</h1>
+<p style=&quot;font-size:16px;line-height:1.6;margin:0 0 24px&quot;>Bekræft din e-mailadresse for at færdiggøre oprettelsen af din konto. Derefter kan du oprette en gårdbutik eller søge om adgang til en eksisterende profil.</p>
+<table role=&quot;presentation&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot;><tr><td bgcolor=&quot;#173c29&quot; style=&quot;border-radius:10px;mso-padding-alt:15px 20px&quot;>
+<a href=&quot;#&quot; style=&quot;display:inline-block;padding:15px 20px;color:#ffffff;text-decoration:none;font:bold 15px Arial,sans-serif&quot;>Bekræft min e-mail &amp;rarr;</a>
+</td></tr></table>
+<p style=&quot;font-size:14px;line-height:1.5;margin:20px 0 24px&quot;>Åbn linket i den samme browser på den samme enhed, som du brugte til at starte processen.</p>
+<p style=&quot;border-top:1px solid #dedacc;padding-top:20px;margin:0;color:#526957;font-size:13px;line-height:1.55&quot;>Hvis du ikke har oprettet en konto, kan du ignorere denne mail.</p>
+</td></tr></table>
+</td></tr></table>
+</body></html>"></iframe></section><section><h2>Reset password</h2><p>Nulstil din adgangskode til Din Gårdbutik</p><button>Kopiér emne</button><button>Kopiér HTML</button><details><summary>Vis HTML</summary><textarea readonly>&lt;!doctype html>
+&lt;html lang="da">
+&lt;head>&lt;meta charset="utf-8">&lt;meta name="viewport" content="width=device-width, initial-scale=1">&lt;title>Nulstil din adgangskode til Din Gårdbutik&lt;/title>&lt;/head>
+&lt;body style="margin:0;background:#f3f0e7;color:#173c29;font-family:Arial,sans-serif">
+&lt;table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#f3f0e7">
+&lt;tr>&lt;td align="center" style="padding:32px 12px">
+&lt;table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#faf8f1" style="max-width:540px;border:1px solid #dedacc;border-radius:20px">
+&lt;tr>&lt;td style="padding:32px 26px;color:#173c29">
+&lt;img src="https://www.dingaardbutik.dk/brand-logo.png" alt="" width="42" height="42" style="vertical-align:middle">
+&lt;strong style="font-size:12px;letter-spacing:2px">DIN GÅRDBUTIK&lt;/strong>
+&lt;h1 style="font: bold 32px/1.15 Georgia,serif;margin:28px 0 16px">Vælg en ny adgangskode&lt;/h1>
+&lt;p style="font-size:16px;line-height:1.6;margin:0 0 24px">Vi har modtaget en anmodning om at nulstille adgangskoden til din konto hos Din Gårdbutik. Brug knappen nedenfor for at vælge en ny.&lt;/p>
+&lt;table role="presentation" cellpadding="0" cellspacing="0">&lt;tr>&lt;td bgcolor="#173c29" style="border-radius:10px;mso-padding-alt:15px 20px">
+&lt;a href="{{ .RedirectTo }}/bekraeft#recovery={{ .TokenHash }}" style="display:inline-block;padding:15px 20px;color:#ffffff;text-decoration:none;font:bold 15px Arial,sans-serif">Nulstil adgangskode &amp;rarr;&lt;/a>
+&lt;/td>&lt;/tr>&lt;/table>
+&lt;p style="font-size:14px;line-height:1.5;margin:20px 0 24px">Tryk på “Fortsæt til nyt kodeord” på siden, og vælg derefter dit nye kodeord.&lt;/p>
+&lt;p style="border-top:1px solid #dedacc;padding-top:20px;margin:0;color:#526957;font-size:13px;line-height:1.55">Hvis du ikke har bedt om en ny adgangskode, kan du ignorere denne mail. Din adgangskode er uændret.&lt;/p>
+&lt;/td>&lt;/tr>&lt;/table>
+&lt;/td>&lt;/tr>&lt;/table>
+&lt;/body>&lt;/html></textarea></details><iframe title="Reset password" sandbox srcdoc="<!doctype html>
+<html lang=&quot;da&quot;>
+<head><meta charset=&quot;utf-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Nulstil din adgangskode til Din Gårdbutik</title></head>
+<body style=&quot;margin:0;background:#f3f0e7;color:#173c29;font-family:Arial,sans-serif&quot;>
+<table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; bgcolor=&quot;#f3f0e7&quot;>
+<tr><td align=&quot;center&quot; style=&quot;padding:32px 12px&quot;>
+<table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; bgcolor=&quot;#faf8f1&quot; style=&quot;max-width:540px;border:1px solid #dedacc;border-radius:20px&quot;>
+<tr><td style=&quot;padding:32px 26px;color:#173c29&quot;>
+<img src=&quot;https://www.dingaardbutik.dk/brand-logo.png&quot; alt=&quot;&quot; width=&quot;42&quot; height=&quot;42&quot; style=&quot;vertical-align:middle&quot;>
+<strong style=&quot;font-size:12px;letter-spacing:2px&quot;>DIN GÅRDBUTIK</strong>
+<h1 style=&quot;font: bold 32px/1.15 Georgia,serif;margin:28px 0 16px&quot;>Vælg en ny adgangskode</h1>
+<p style=&quot;font-size:16px;line-height:1.6;margin:0 0 24px&quot;>Vi har modtaget en anmodning om at nulstille adgangskoden til din konto hos Din Gårdbutik. Brug knappen nedenfor for at vælge en ny.</p>
+<table role=&quot;presentation&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot;><tr><td bgcolor=&quot;#173c29&quot; style=&quot;border-radius:10px;mso-padding-alt:15px 20px&quot;>
+<a href=&quot;#&quot; style=&quot;display:inline-block;padding:15px 20px;color:#ffffff;text-decoration:none;font:bold 15px Arial,sans-serif&quot;>Nulstil adgangskode &amp;rarr;</a>
+</td></tr></table>
+<p style=&quot;font-size:14px;line-height:1.5;margin:20px 0 24px&quot;>Tryk på “Fortsæt til nyt kodeord” på siden, og vælg derefter dit nye kodeord.</p>
+<p style=&quot;border-top:1px solid #dedacc;padding-top:20px;margin:0;color:#526957;font-size:13px;line-height:1.55&quot;>Hvis du ikke har bedt om en ny adgangskode, kan du ignorere denne mail. Din adgangskode er uændret.</p>
+</td></tr></table>
+</td></tr></table>
+</body></html>"></iframe></section><section><h2>Change email address</h2><p>Bekræft ændring af din e-mail hos Din Gårdbutik</p><button>Kopiér emne</button><button>Kopiér HTML</button><details><summary>Vis HTML</summary><textarea readonly>&lt;!doctype html>
+&lt;html lang="da">
+&lt;head>&lt;meta charset="utf-8">&lt;meta name="viewport" content="width=device-width, initial-scale=1">&lt;title>Bekræft ændring af din e-mail hos Din Gårdbutik&lt;/title>&lt;/head>
+&lt;body style="margin:0;background:#f3f0e7;color:#173c29;font-family:Arial,sans-serif">
+&lt;table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#f3f0e7">
+&lt;tr>&lt;td align="center" style="padding:32px 12px">
+&lt;table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#faf8f1" style="max-width:540px;border:1px solid #dedacc;border-radius:20px">
+&lt;tr>&lt;td style="padding:32px 26px;color:#173c29">
+&lt;img src="https://www.dingaardbutik.dk/brand-logo.png" alt="" width="42" height="42" style="vertical-align:middle">
+&lt;strong style="font-size:12px;letter-spacing:2px">DIN GÅRDBUTIK&lt;/strong>
+&lt;h1 style="font: bold 32px/1.15 Georgia,serif;margin:28px 0 16px">Bekræft din ændring&lt;/h1>
+&lt;p style="font-size:16px;line-height:1.6;margin:0 0 24px">Du har bedt om at ændre e-mailadressen til din konto hos Din Gårdbutik. Hvis du får en mail på både din nuværende og din nye adresse, skal du bekræfte ændringen begge steder.&lt;/p>
+&lt;table role="presentation" cellpadding="0" cellspacing="0">&lt;tr>&lt;td bgcolor="#173c29" style="border-radius:10px;mso-padding-alt:15px 20px">
+&lt;a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:15px 20px;color:#ffffff;text-decoration:none;font:bold 15px Arial,sans-serif">Bekræft ændring &amp;rarr;&lt;/a>
+&lt;/td>&lt;/tr>&lt;/table>
+&lt;p style="font-size:14px;line-height:1.5;margin:20px 0 24px">Åbn linket i den samme browser på den samme enhed, som du brugte til at starte processen.&lt;/p>
+&lt;p style="border-top:1px solid #dedacc;padding-top:20px;margin:0;color:#526957;font-size:13px;line-height:1.55">Hvis du ikke har bedt om ændringen, skal du lade være med at klikke på knappen og kontakte os på info@dingaardbutik.dk.&lt;/p>
+&lt;/td>&lt;/tr>&lt;/table>
+&lt;/td>&lt;/tr>&lt;/table>
+&lt;/body>&lt;/html></textarea></details><iframe title="Change email address" sandbox srcdoc="<!doctype html>
+<html lang=&quot;da&quot;>
+<head><meta charset=&quot;utf-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Bekræft ændring af din e-mail hos Din Gårdbutik</title></head>
+<body style=&quot;margin:0;background:#f3f0e7;color:#173c29;font-family:Arial,sans-serif&quot;>
+<table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; bgcolor=&quot;#f3f0e7&quot;>
+<tr><td align=&quot;center&quot; style=&quot;padding:32px 12px&quot;>
+<table role=&quot;presentation&quot; width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; bgcolor=&quot;#faf8f1&quot; style=&quot;max-width:540px;border:1px solid #dedacc;border-radius:20px&quot;>
+<tr><td style=&quot;padding:32px 26px;color:#173c29&quot;>
+<img src=&quot;https://www.dingaardbutik.dk/brand-logo.png&quot; alt=&quot;&quot; width=&quot;42&quot; height=&quot;42&quot; style=&quot;vertical-align:middle&quot;>
+<strong style=&quot;font-size:12px;letter-spacing:2px&quot;>DIN GÅRDBUTIK</strong>
+<h1 style=&quot;font: bold 32px/1.15 Georgia,serif;margin:28px 0 16px&quot;>Bekræft din ændring</h1>
+<p style=&quot;font-size:16px;line-height:1.6;margin:0 0 24px&quot;>Du har bedt om at ændre e-mailadressen til din konto hos Din Gårdbutik. Hvis du får en mail på både din nuværende og din nye adresse, skal du bekræfte ændringen begge steder.</p>
+<table role=&quot;presentation&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot;><tr><td bgcolor=&quot;#173c29&quot; style=&quot;border-radius:10px;mso-padding-alt:15px 20px&quot;>
+<a href=&quot;#&quot; style=&quot;display:inline-block;padding:15px 20px;color:#ffffff;text-decoration:none;font:bold 15px Arial,sans-serif&quot;>Bekræft ændring &amp;rarr;</a>
+</td></tr></table>
+<p style=&quot;font-size:14px;line-height:1.5;margin:20px 0 24px&quot;>Åbn linket i den samme browser på den samme enhed, som du brugte til at starte processen.</p>
+<p style=&quot;border-top:1px solid #dedacc;padding-top:20px;margin:0;color:#526957;font-size:13px;line-height:1.55&quot;>Hvis du ikke har bedt om ændringen, skal du lade være med at klikke på knappen og kontakte os på info@dingaardbutik.dk.</p>
+</td></tr></table>
+</td></tr></table>
+</body></html>"></iframe></section><script>document.querySelectorAll('section').forEach(s=>s.querySelectorAll('button').forEach((b,i)=>b.onclick=async()=>{const t=s.querySelector('textarea');try{await navigator.clipboard.writeText(i?t.value:s.querySelector('p').textContent);const l=b.textContent;b.textContent='Kopieret ✓';setTimeout(()=>b.textContent=l,1600)}catch{if(i){s.querySelector('details').open=true;t.select()}else window.getSelection().selectAllChildren(s.querySelector('p'));b.textContent='Tryk Ctrl+C'}}))</script></html>

@@ -14,8 +14,8 @@ const bundledImages: Record<string, number[]> = {
 };
 
 /** Supply editorial photos when the database has no gallery. Keep uploaded galleries intact. */
-export function withEditorialImages<T extends { id: string; farm_images?: FarmImage[] }>(farm: T): T {
-  if (farm.farm_images?.length) return farm;
+export function withEditorialImages<T extends { id: string; gallery_managed?: boolean; farm_images?: FarmImage[] }>(farm: T): T {
+  if (farm.gallery_managed || farm.farm_images?.length) return farm;
   const photos = locationMedia[farm.id]?.images;
   if (!photos?.length) return farm;
   return { ...farm, farm_images: photos.map((photo, index) => ({

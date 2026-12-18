@@ -1,0 +1,21 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
+require('./lib/load-ts.cjs');
+const assert = require('node:assert/strict');
+const {locations} = require('../src/data/locations.ts');
+const {regions, regionArea} = require('../src/data/regions.ts');
+const {searchLocations} = require('../src/lib/location-search.ts');
+const {mergePublicLocations} = require('../src/lib/public-profiles.ts');
+const bornholm=locations.filter(f=>/^37[0-9]{2}$/.test(f.postalCode));
+assert.ok(bornholm.length>=5);
+assert.ok(bornholm.every(f=>f.region==='bornholm'));
+assert.ok(locations.filter(f=>f.region==='hovedstaden').every(f=>!bornholm.includes(f)));
+assert.equal(regions.filter(r=>r.id==='bornholm').length,1);
+assert.equal(regionArea(regions.find(r=>r.id==='bornholm')),'på Bornholm');
+assert.ok(!regions.find(r=>r.id==='hovedstaden').introduction.includes('Bornholm'));
+assert.deepEqual(new Set(searchLocations(locations,'','bornholm').matches.map(m=>m.location.id)),new Set(bornholm.map(f=>f.id)));
+assert.ok(searchLocations(locations,'','hovedstaden').matches.every(m=>!bornholm.includes(m.location)));
+const location={...bornholm[0]};delete location.id;delete location.name;delete location.description;
+const dynamic={ownerUpdated:true,name:'New Bornholm farm',description:'New local farm',location,products:[],phone:null,website:null,hours:null,productImageBase:''};
+const merged=mergePublicLocations(locations,{'new-bornholm':dynamic});
+assert.ok(searchLocations(merged,'','bornholm').matches.some(m=>m.location.id==='new-bornholm'));
+console.log('PASS: Bornholm fallback data, search separation, approved live additions and Danish region labels');

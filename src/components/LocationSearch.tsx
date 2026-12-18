@@ -68,7 +68,7 @@ export function LocationSearch({ regionId, onLocationSelect, query, onQueryChang
         <div className={styles.searchColumn}>
           <label htmlFor={inputId}>Søg {area}</label>
           <div className="search-field">
-            <input id={inputId} type="search" value={query} onChange={(event) => changeQuery(event.target.value)} placeholder={productsOnly ? "Vare, by eller postnr." : "Butik, vare eller by"} aria-describedby={`${inputId}-status`} />
+            <input id={inputId} type="search" value={query} onChange={(event) => changeQuery(event.target.value)} placeholder={productsOnly ? "Søg efter vare" : "Butik, vare eller by"} aria-describedby={`${inputId}-status`} />
             {query && <button type="button" onClick={() => changeQuery("")} aria-label="Ryd søgning">Ryd</button>}
           </div>
         </div>

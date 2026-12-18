@@ -1,0 +1,27 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
+require('./lib/load-ts.cjs');
+const assert=require('node:assert/strict');
+const {findFarms,resolveArea}=require('../shared/discovery.ts');
+const {searchLocations}=require('../src/lib/location-search.ts');
+const {productSearchText}=require('../shared/products.ts');
+const codes=require('../src/data/postal-codes.json');
+const center=codes['9000'];
+const product=(category='oksekoed',available=true)=>({id:'product',farm_id:'farm',name:category==='oksekoed'?'Bøffer':'Kartofler',category_ids:[category],is_available:available});
+const farm=(id,offset,premium=true,products=[product()])=>({id,name:id,description:'Oksekød fra gården',kind:'farm',latitude:center.latitude+offset,longitude:center.longitude,city:'Aalborg',postal_code:'9000',address:'Testvej 1',premium_status:premium,farm_products:products,product_search_text:productSearchText(products)});
+const farms=[farm('Gratis tæt på',.01,false),farm('Premium længere væk',.12),farm('Premium tættere på',.08),farm('Premium udenfor',1),farm('Premium forkert vare',.02,true,[product('kartofler')]),farm('Premium skjult produkt',.03,true,[product('oksekoed',false)])];
+let result=findFarms(farms,'oksekød',center);
+assert.deepEqual(result.map(r=>r.farm.name),['Premium tættere på','Premium længere væk','Gratis tæt på','Premium forkert vare','Premium skjult produkt']);
+assert.deepEqual(result.filter(r=>r.promoted).map(r=>r.farm.name),['Premium tættere på','Premium længere væk']);
+assert.equal(findFarms(farms,'',center)[0].farm.name,'Gratis tæt på');
+assert.ok(findFarms(farms,'Premium',center).every(r=>!r.promoted),'farm-name search is not promoted');
+assert.ok(findFarms(farms,'oksekød').every(r=>!r.promoted),'no local priority without location');
+assert.ok(!findFarms(farms,'oksekød',center,Infinity).find(r=>r.farm.name==='Premium udenfor').promoted,'far map results never get local priority');
+const web=farms.map(f=>({id:f.id,name:f.name,kind:'farm',description:f.description,region:'nordjylland',address:f.address,postalCode:f.postal_code,city:f.city,coordinates:{latitude:f.latitude,longitude:f.longitude},mapPosition:{x:1,y:1},premium:f.premium_status,products:f.farm_products,productSearchText:f.product_search_text}));
+assert.deepEqual(searchLocations(web,'9000 oksekød').matches.map(r=>r.location.name),result.map(r=>r.farm.name),'web and app same product priority');
+assert.deepEqual(searchLocations(web,'oksekød Aalborg').matches.map(r=>r.location.name),result.map(r=>r.farm.name),'town and product search');
+assert.ok(searchLocations(web,'9000').matches.every(r=>!r.promoted),'location-only browse keeps distance order');
+assert.ok(searchLocations(web,'9000','nordjylland','oksekoed').matches.find(r=>r.location.name==='Premium tættere på').promoted,'explicit product filter allows priority');
+assert.equal(resolveArea('Aalborg oksekød',codes).text,'oksekoed');
+assert.equal(resolveArea('Aal',codes).center,undefined,'partial town does not move search');
+assert.deepEqual(searchLocations(web,'9000 oksekød','sjaelland').matches,[],'region exclusion before ranking');
+console.log('PASS: relevant Premium products first within 50 km, distance within tiers, no unrelated/out-of-range/hidden boosts, unchanged ordinary browsing, shared app/web ordering and Aalborg + product queries.');

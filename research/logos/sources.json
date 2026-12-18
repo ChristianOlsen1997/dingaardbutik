@@ -2208,5 +2208,19 @@
     "height": 343,
     "approved": false,
     "dark": false
+  },
+  {
+    "id": "copenhagen-goat-milk",
+    "name": "Copenhagen Goat Milk",
+    "status": "candidate",
+    "website": "https://www.facebook.com/CopenhagenGoatMilk/",
+    "source": "https://scontent.faal1-2.fna.fbcdn.net/v/t39.30808-1/910870104_1858906949006025_3309213816098688772_n.avif?stp=dst-jpg_tt6&cstp=mx707x707&ctp=s707x707&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=1g3D7oFIPIsQ7kNvwEzpHsy&_nc_oc=AdrvSxRsLjmp_wIQTrdLQP0bXFyxacJt2yBiDcQxTgUR2xItmj8QLFla8t4KYstBnQQ&_nc_zt=24&_nc_ht=scontent.faal1-2.fna&_nc_gid=GmuqXFTEeH1nz3WN8u_9OA&_nc_ss=70389&oh=00_AQU0tH0yqZFao8F5t_dHyu99nt7gNDiTdfE6zBFWThigJQ&oe=6B2862A9",
+    "file": "copenhagen-goat-milk.jpg",
+    "alt": "Copenhagen Goat Milk — Håndlavet og naturlig",
+    "width": 707,
+    "height": 707,
+    "approved": true,
+    "dark": false,
+    "retrievedAt": "2026-12-16"
   }
 ]

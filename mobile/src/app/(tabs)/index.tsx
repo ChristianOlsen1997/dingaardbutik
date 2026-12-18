@@ -41,7 +41,7 @@ export default function MapScreen() {
       <Heading numberOfLines={1} adjustsFontSizeToFit style={{ fontSize: Math.min(32, (width - 62) / 11.5), lineHeight: 39, textAlign: "center" }}>Find din gårdbutik 🌱</Heading>
       <View style={{ flexDirection: "row", alignItems: "stretch", gap: 8 }}>
         <View style={{ flex: 1, minWidth: 0 }}>
-          <SearchField label="Søg på kortet" placeholder="by/postnr/gårdbutik" value={query} onChangeText={changeQuery} onSubmit={submitSearch} onFocusChange={setSearchFocused} />
+          <SearchField label="Søg efter varer eller gårdbutikker på kortet" placeholder="Vare, by eller gårdbutik" value={query} onChangeText={changeQuery} onSubmit={submitSearch} onFocusChange={setSearchFocused} />
         </View>
         <Pressable accessibilityRole="button" accessibilityLabel={gps.busy ? "Finder din placering" : center ? "Vis hele Danmark" : "Find gårdbutikker nær mig"}
           accessibilityState={{ disabled: gps.busy }} disabled={gps.busy}

@@ -45,7 +45,6 @@ export function FarmGallery({ images }: { images: AppFarmImage[] }) {
           </View>;
         })}
       </View>}
-      {!!images[current]?.caption && <Copy style={{ fontSize: 12, color: t.muted }}>{images[current].caption}</Copy>}
     </>}
   </View>;
 }

@@ -732,7 +732,11 @@
 .portal-nav-compact + .portal-heading h1 {margin-top:0;}
 .portal-dashboard-heading {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;max-width:1080px;margin:0 0 28px;}
 .portal-dashboard-heading h1 {margin:0;}
-.portal-dashboard-heading .portal-nav {margin-left:auto;}
+.portal-dashboard-heading .portal-nav {margin-left:auto;max-width:100%;}
+.portal-dashboard-heading .portal-nav-actions {flex-wrap:wrap;justify-content:flex-end;min-width:0;}
+@media(max-width:600px) {
+  .portal-dashboard-heading .portal-farm-identity {flex-basis:100%;margin-right:0;}
+}
 .portal-dashboard-heading .portal-nav-admin {order:-1;}
 .portal-dashboard {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1080px;margin-bottom:28px;}
 .portal-dashboard-card {padding:24px;min-height:164px;display:flex;align-items:center;gap:20px;text-decoration:none;transition:border-color 160ms ease,box-shadow 160ms ease;}
@@ -895,12 +899,17 @@ a.portal-dashboard-card:focus-visible {outline:2px solid #719b76;outline-offset:
 @media (prefers-reduced-motion: reduce) { .portal-save-notice { animation: none; } .portal-save-notice button { transition: none; } }
 
 /* Plus overview: one compact card, with the price kept beside the benefits. */
-.portal-plus-card {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;max-width:980px;padding:28px;}
-.portal .portal-plus-benefits h2 {font-size:27px;margin:0 0 10px;}
-.portal .portal-plus-benefits>p {font-size:13px;line-height:1.6;color:#607566;margin:0 0 24px;max-width:40ch;}
-.portal-plus-features {display:grid;gap:18px;margin:0;}
-.portal-plus-features dt {display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13px;font-weight:650;line-height:1.5;}
-.portal-plus-features dd {margin:4px 0 0;font-size:12px;line-height:1.6;color:#607566;max-width:43ch;}
+.portal-plus-card {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:980px;padding:22px;}
+.portal .portal-plus-card h2 {font-size:27px;margin:0 0 10px;}
+.portal-plus-benefits {padding:26px 12px;}
+.portal-current-label {display:inline-block;background:var(--forest);color:#fff;padding:6px 11px;border-radius:8px;font-size:12px;font-weight:600;margin-bottom:16px;}
+.portal-plan-list {display:grid;gap:12px;list-style:none;padding:20px 0 0;margin:0 0 22px;border-top:1px solid #dcd8cb;width:100%;font-size:13px;line-height:1.55;}
+.portal-plan-list li {position:relative;padding-left:21px;}
+.portal-plan-list li::before {content:"✓";position:absolute;left:0;color:#457450;font-weight:700;}
+.portal-plus-benefits .portal-plan-list {margin-bottom:0;}
+@media(max-width:700px) {
+  .portal-plus-benefits {padding:4px;}
+}
 .portal-plus-soon {font-size:10px;font-weight:500;line-height:1.5;padding:3px 7px;background:#e9eddf;border-radius:6px;}
 .portal-plus-summary {min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:26px;border:1px solid #e0e5d7;background:#eff2e8;border-radius:16px;}
 .portal-plus-label {font-size:12px;font-weight:650;}

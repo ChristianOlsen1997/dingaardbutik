@@ -7,12 +7,12 @@ import { Copy } from "./ui";
 
 export function FarmFilters() {
   const [expanded, setExpanded] = useState(false);
-  const { organicOnly, setOrganicOnly, sprayFreeOnly, setSprayFreeOnly, grassFedOnly, setGrassFedOnly, rawMilkOnly, setRawMilkOnly } = useFarms();
+  const { organicOnly, setOrganicOnly, sprayFreeOnly, setSprayFreeOnly, grassFedOnly, setGrassFedOnly, offersOnly, setOffersOnly } = useFarms();
   const options = [
     { label: "Økologisk", active: organicOnly, set: setOrganicOnly },
     { label: "Sprøjtefri", active: sprayFreeOnly, set: setSprayFreeOnly },
     { label: "Græsfodret", active: grassFedOnly, set: setGrassFedOnly },
-    { label: "Rå Mælk", active: rawMilkOnly, set: setRawMilkOnly },
+    { label: "Kun tilbud", active: offersOnly, set: setOffersOnly },
   ];
   const count = options.filter(option => option.active).length;
   return <View pointerEvents="box-none" style={{ gap: 4, alignItems: "flex-start" }}>

@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const { parseFarmContent } = require('../shared/content-types.ts');
 const { loadFarmContent } = require('../shared/load-farm-content.ts');
 const { profileContent } = require('../shared/profile-content.ts');
-const { matchesProductionFilters, productionDetails, descriptionFor } = require('../shared/production.ts');
+const { matchesProductionFilters, productionDetails, productionNotes, descriptionFor } = require('../shared/production.ts');
 
 async function main() {
   const { repairTextEncoding } = require('../shared/repair-text-encoding.ts');
@@ -24,6 +24,12 @@ async function main() {
   assert.deepEqual(profileContent(buresoedal).paragraphs,[],'A later online edit/removal must supersede the dated local story');
   assert.deepEqual(productionDetails(farm),[],'Removing online claims must not revive old local claims');
   assert.equal(matchesProductionFilters(farm,{organic:true,sprayFree:false,grassFed:false}),false);
+  const tagged = { ...farm, editorial: { ...farm.editorial, production: {
+    ...blank, organic: { status: 'source-confirmed', note: null },
+    grass_fed: { status: 'unconfirmed', note: 'Unconfirmed' },
+  } } };
+  assert.deepEqual(productionDetails(tagged).map(item => item.id), ['organic'], 'A confirmed tag needs no description');
+  assert.deepEqual(productionNotes(tagged), [], 'Keep the regional list free of empty notes');
   const claim={status:'source-confirmed',note:'Delvis græsfodring',source_url:null};
   farm.editorial.production={organic:claim,spray_free:null,grass_fed:claim};
   assert.equal(matchesProductionFilters(farm,{organic:true,sprayFree:false,grassFed:true}),true);

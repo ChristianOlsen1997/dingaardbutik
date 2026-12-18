@@ -23,7 +23,7 @@ export default function FarmList() {
         <Heading numberOfLines={1} adjustsFontSizeToFit style={{ fontSize: Math.min(32, (width - 44) / 11.5), lineHeight: 39 }}>Find din gårdbutik 🌱</Heading>
       <View style={{ flexDirection: "row", alignItems: "stretch", gap: 8 }}>
         <View style={{ flex: 1, minWidth: 0 }}>
-          <SearchField label="Søg efter gårdbutik, by eller postnummer" placeholder="by/postnr/gårdbutik" value={query} onChangeText={setQuery} />
+          <SearchField label="Søg efter vare, gårdbutik, by eller postnummer" placeholder="Vare, by eller gårdbutik" value={query} onChangeText={setQuery} />
         </View>
         <Pressable accessibilityRole="button" accessibilityLabel={gps.busy ? "Finder din placering" : center ? "Vis hele Danmark" : "Find gårdbutikker nær mig"}
           accessibilityState={{ disabled: gps.busy }} disabled={gps.busy}
@@ -44,7 +44,7 @@ export default function FarmList() {
       keyExtractor={item => item.farm.id}
       keyboardShouldPersistTaps="handled"
       contentContainerStyle={{ paddingBottom: 24 }}
-      renderItem={({ item }) => <FarmCard farm={item.farm} distance={item.distance} />}
+      renderItem={({ item }) => <FarmCard farm={item.farm} distance={item.distance} promoted={item.promoted} />}
       ListEmptyComponent={!loading && !error && !pending ? <View style={{ padding: 22, gap: 14 }}>
         <Heading style={{ fontSize: 28, lineHeight: 34 }}>Ingen steder fundet</Heading>
         <Copy>{filtersActive ? "Ingen steder matcher både din søgning og dine filtre. Prøv at fjerne filteret eller søge et andet sted." : "Prøv en anden by, et postnummer eller et bredere søgeord."}</Copy>

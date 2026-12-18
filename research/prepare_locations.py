@@ -53,7 +53,7 @@ additional_sources = {entry['farm'][0]: entry['sources'] for entry in additions}
 def merc(lat):
     return math.log(math.tan(math.pi / 4 + math.radians(lat) / 2))
 
-# Reference points embedded in src/assets/danmark-regioner.svg.
+# Use the same Mercator projection as src/lib/map-position.ts and the region map.
 ax = (545.5 - 90.9) / (11.975559929457779 - 8.44687340696684)
 ay = (449.5 - 738.1) / (merc(56.000749030975314) - merc(54.727718541943865))
 def project(lon, lat):
@@ -63,6 +63,7 @@ locations = []
 geo = []
 for f in farms:
     ident, name, region, street, postal, city, phone, website, description, source = f
+    if re.fullmatch(r"37\d{2}", postal): region = "bornholm"
     entry = addresses[ident]
     expected = fallbacks.get(ident, street)
     if ident in fallbacks and not any(a['vejnavn'] + ' ' + a['husnr'] == expected and a['postnr'] == postal for a in entry['matches']):

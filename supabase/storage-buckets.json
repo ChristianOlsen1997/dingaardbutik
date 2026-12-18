@@ -1,0 +1,26 @@
+[
+  {
+    "id": "farm-images",
+    "name": "farm-images",
+    "public": true,
+    "file_size_limit": 2097152,
+    "allowed_mime_types": [
+      "image/webp",
+      "image/jpeg",
+      "image/png"
+    ]
+  },
+  {
+    "id": "farm-originals",
+    "name": "farm-originals",
+    "public": false,
+    "file_size_limit": 20971520,
+    "allowed_mime_types": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "image/heic",
+      "image/heif"
+    ]
+  }
+]

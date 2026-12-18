@@ -41,7 +41,11 @@ export default async function MyFarms({
     <>
       <div className="portal-heading portal-dashboard-heading">
         <h1>Min Gårdbutik</h1>
-        <PortalNav email={user.email || ""} farmNames={farmNames} admin={admin.data === true} />
+        <PortalNav
+          email={user.email || ""}
+          farmNames={farmNames}
+          admin={admin.data === true}
+        />
       </div>
       {notice && (
         <p className="portal-message">
@@ -91,6 +95,25 @@ export default async function MyFarms({
                 <strong className="portal-dashboard-action">{password.data === false ? "Vælg kodeord og redigér konto" : "E-mail og kodeord"} <span aria-hidden="true">↗</span></strong>
               </div>
             </Link>
+            {memberships.data?.map(m => {
+              const farm = lookup.get(m.farm_id);
+              return (
+                <Link key={m.farm_id} className="portal-card portal-dashboard-card" href={"/min-gaard/" + encodeURIComponent(m.farm_id) + "/opgrader"} prefetch={false}>
+                  <span className="portal-dashboard-icon" aria-hidden="true">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="#435345">
+                      <rect x="2" y="7" width="36" height="26" rx="5" />
+                      <path stroke="#edf0e6" strokeWidth="4" d="M2 15h36" />
+                      <path stroke="#edf0e6" strokeWidth="3" strokeLinecap="round" d="M9 26h8" />
+                    </svg>
+                  </span>
+                  <div className="portal-dashboard-content">
+                    <h2>Mit abonnement</h2>
+                    <p>{(memberships.data?.length || 0) > 1 && (farm?.name || m.farm_id) + " · "}{farm?.premium_status ? "Plus" : "Gratis"}</p>
+                    <strong className="portal-dashboard-action">{farm?.premium_status ? "Administrér Plus" : "Se muligheder for opgradering"} <span aria-hidden="true">↗</span></strong>
+                  </div>
+                </Link>
+              );
+            })}
           </div>}
           {!memberships.data?.length && <div className="portal-columns">
             <section className="portal-card">

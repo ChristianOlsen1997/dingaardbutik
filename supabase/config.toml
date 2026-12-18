@@ -1,0 +1,5 @@
+project_id = "dingaardbutik"
+
+[auth]
+site_url = "https://www.dingaardbutik.dk"
+additional_redirect_urls = ["https://www.dingaardbutik.dk/auth/callback", "http://localhost:3000/auth/callback", "https://www.dingaardbutik.dk/auth/password", "http://localhost:3000/auth/password"]

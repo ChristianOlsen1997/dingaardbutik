@@ -1,8 +1,9 @@
+import { FarmAssortment } from "../../components/FarmAssortment";
+import { FarmProducts } from "../../components/FarmProducts";
 import { useState } from "react";
 import Feather from "@expo/vector-icons/Feather";
 import { profileContent } from "../../../../shared/profile-content";
 import { productionDetails } from "../../../../shared/production";
-import { rawMilkInfo } from "../../../../shared/raw-milk";
 import { hasOrganicProducts } from "../../lib/organic";
 import { OrganicBadge } from "../../components/OrganicBadge";
 import { FarmGallery } from "../../components/FarmGallery";
@@ -24,7 +25,6 @@ export default function Detail() {
   if (loading || error) return <View style={page}><DataStatus /></View>;
   if (!farm) return <View style={[page, { padding: 24, gap: 18 }]}><Heading>Butikken findes ikke</Heading><Button label="Til oversigten" onPress={() => router.replace("/")} /></View>;
   const methods = productionDetails(farm);
-  const milk = rawMilkInfo(farm);
   const content = profileContent(farm);
   const address = [farm.address, farm.postal_code, farm.city].filter(Boolean).join(", ");
   const destination = farm.id === "den-lille-mark" ? `${farm.latitude},${farm.longitude}` : address;
@@ -36,17 +36,21 @@ export default function Detail() {
       <Copy style={{ fontFamily: t.bold, fontSize: 17, lineHeight: 27 }}>{content.intro}</Copy>
       {content.paragraphs.map((paragraph, i) => <Copy key={i} style={{ fontSize: 15, lineHeight: 25, color: "#626b65" }}>{paragraph}</Copy>)}
     </View>
-    {methods.map(method => <View key={method.id} style={{ gap: 6 }}>
-      <Copy style={{ fontFamily: t.bold }}>{method.label}</Copy>
-      <Copy style={{ fontSize: 13, lineHeight: 20, color: t.muted }}>{method.note}</Copy>
-      {method.id === "spray-free" && <Copy style={{ fontSize: 12, lineHeight: 18, color: t.muted }}>Baseret på producentoplysninger. Kan gælde dele af produktionen og er ikke en garanti fra Din Gårdbutik.</Copy>}
-      {method.source_url && <Button label="Læs hos producenten ↗" onPress={() => open(method.source_url!)} quiet />}
-    </View>)}
-    {milk && <View style={{ gap: 6 }}>
-      <Copy style={{ fontFamily: t.bold }}>Rå Mælk</Copy>
-      <Copy style={{ fontSize: 13, lineHeight: 20, color: t.muted }}>{milk.note}</Copy>
-      <Copy style={{ fontSize: 12, lineHeight: 18, color: t.muted }}>Bekræft pris og tilgængelighed med gården før besøget.</Copy>
-    </View>}
+    {methods.length > 0 && (
+      <View style={{ gap: 14 }}>
+        <Heading style={{ fontSize: 28, lineHeight: 34 }}>Forhold</Heading>
+        {methods.map(method => (
+          <View key={method.id} style={{ gap: 6 }}>
+            <Copy style={{ fontFamily: t.bold }}>{method.label}</Copy>
+            {!!method.note && <Copy style={{ fontSize: 13, lineHeight: 20, color: t.muted }}>{method.note}</Copy>}
+            {method.id === "spray-free" && <Copy style={{ fontSize: 12, lineHeight: 18, color: t.muted }}>Baseret på producentoplysninger. Kan gælde dele af produktionen og er ikke en garanti fra Din Gårdbutik.</Copy>}
+            {method.source_url && <Button label="Læs hos producenten ↗" onPress={() => open(method.source_url!)} quiet />}
+          </View>
+        ))}
+      </View>
+    )}
+    <FarmAssortment farm={farm} />
+    <FarmProducts products={farm.farm_products || []} />
     {!!address && <View style={{ padding: 20, backgroundColor: t.soft, borderRadius: 16, gap: 12 }}>
       <Copy style={{ fontFamily: t.bold, textAlign: "center" }}>Adresse</Copy><Copy style={{ textAlign: "center" }}>{farm.address}{"\n"}{[farm.postal_code, farm.city].filter(Boolean).join(" ")}</Copy>
       <Button label="Vis vej" onPress={() => open(Platform.OS === "ios" ? "https://maps.apple.com/?daddr=" + encodeURIComponent(destination) : "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(destination))} />
