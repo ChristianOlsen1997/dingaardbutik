@@ -1,5 +1,5 @@
 import importedImages from './imported-location-images.json';
-export type LocationImage = { src: string; alt: string; width: number; height: number };
+export type LocationImage = { src: string; alt: string; caption?: string; width: number; height: number };
 export type LocationMedia = { logo?: LocationImage; images?: LocationImage[]; videoUrl?: string; videoThumbnail?: LocationImage; facebook?: string; instagram?: string };
 const base = '/images/vestermark-skovlandbrug';
 export const locationMedia: Record<string, LocationMedia> = {

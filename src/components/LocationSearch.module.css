@@ -55,7 +55,7 @@
   display: flex; align-items: center; justify-content: space-between; gap: 8px;
   width: 100%; height: 50px; padding: 0 12px;
   border: 1px solid var(--line); border-radius: 6px;
-  background: var(--cream); color: var(--forest);
+  background: #fff; color: var(--forest);
   font: inherit; font-size: .8rem; cursor: pointer;
   transition: background 150ms ease, transform 150ms cubic-bezier(.23,1,.32,1);
 }
@@ -66,13 +66,13 @@
 .regionSelect:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
 .regionMenu {
   position: absolute; z-index: 20; top: calc(100% + 6px); right: 0;
-  width: max(100%, 172px); padding: 5px;
+  width: max(100%, 172px); max-height: min(320px, 50dvh); overflow-y: auto; overscroll-behavior: contain; padding: 5px;
   border: 1px solid var(--line); border-radius: 10px;
-  background: var(--cream); box-shadow: 0 4px 8px #173c2908, 0 12px 30px #173c2914;
+  background: #fff; box-shadow: 0 4px 8px #173c2908, 0 12px 30px #173c2914;
   opacity: 0; visibility: hidden; transform: translateY(-4px) scale(.97); transform-origin: top right;
   transition: opacity 120ms ease, transform 120ms cubic-bezier(.23,1,.32,1), visibility 120ms;
 }
-.regionMenu[data-open="true"] { opacity: 1; visibility: visible; transform: none; transition-duration: 180ms; }
+.regionMenu[data-open="true"] { opacity: 1; visibility: visible; transform: none; transition-property:opacity, transform; transition-duration: 180ms; }
 .regionMenu:focus { outline: none; }
 .regionMenu [role="option"] {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
@@ -80,6 +80,55 @@
 }
 .regionMenu [data-active="true"] { background: #e4e9dc; }
 .regionMenu[data-keyboard="true"] { transition: none; }
-@media (hover: hover) and (pointer: fine) { .regionSelect:hover { background: #eeece2; } }
+@media (hover: hover) and (pointer: fine) { .regionSelect:hover:not(:disabled) { background: #f7f8f4; } }
 @media (max-width: 420px) { .searchRow { grid-template-columns: minmax(0, 1fr) 128px; gap: 8px; } }
 @media (prefers-reduced-motion: reduce) { .regionSelect, .regionSelect svg, .regionMenu { transition: none; } }
+
+/* Use the same region picker inside owner forms, including native form validation. */
+.regionField { margin-bottom: 20px; }
+.regionPicker.regionField > label { display: block; margin: 0 0 8px; }
+.regionField .regionSelect { font-size: 16px; }
+.regionSelect:disabled { cursor: wait; opacity: .6; }
+.regionSelect[data-invalid="true"] { border-color: #944d3c; }
+.regionPicker .regionFormValue {
+  position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0;
+  border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+  pointer-events: none;
+}
+.regionError { display: block; margin-top: 8px; color: #843c2e; font-size: .8rem; }
+
+.compactPicker.regionField { margin-bottom: 0; }
+.regionPicker.compactPicker > label { margin-bottom: 6px; }
+.compactPicker .regionSelect { height: 38px; padding: 0 10px; border-radius: 8px; font-size: 14px; background: #fff; }
+.compactPicker .regionMenu { width: 100%; min-width: 100px; }
+.compactPicker .regionMenu [role="option"] { min-height: 36px; font-size: 14px; }
+@media (hover: hover) and (pointer: fine) { .compactPicker .regionSelect:hover:not(:disabled) { background: #f7f8f4; } }
+
+.hiddenLabel { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.optionGroup { padding:12px 10px 5px; font-size:11px; font-weight:600; color:#607566; }
+.productControls { display:flex; align-items:center; gap:8px; margin-top:12px; }
+.productPicker { width:172px; min-width:0; }
+.productPicker .regionSelect { height:40px; background:var(--cream); }
+.productPicker .regionMenu { left:0; right:auto; width:220px; transform-origin:top left; background:var(--cream); }
+.productControls label.offerToggle { display:inline-flex; align-items:center; gap:10px; height:40px; margin:0 !important; padding:0 10px; border:1px solid var(--line); border-radius:8px; background:var(--cream); font-size:.8rem; cursor:pointer; }
+.offerToggle input { position:absolute; opacity:0; width:1px; height:1px; }
+.offerToggle:has(input:checked) { background:#e4e9dc; border-color:var(--forest); }
+.offerToggle input:checked + span { background:var(--forest); }
+.offerToggle input:checked + span::after { transform:translateX(16px); }
+.offerToggle:has(input:focus-visible) { outline:2px solid var(--forest); outline-offset:3px; }
+
+.resultsHeading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 28px 0 0;
+  font: 560 1.12rem/1.3 var(--font-display), serif;
+  color: var(--forest);
+}
+.resultsHeading::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+.resultsHeading + :global(.location-list) { margin-top: 14px; }

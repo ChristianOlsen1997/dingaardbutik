@@ -585,7 +585,7 @@ export const locations: Location[] = [
   {
     "id": "bondegaarden",
     "name": "Bondegaarden",
-    "region": "hovedstaden",
+    "region": "sjaelland",
     "address": "Engtoften 14-16",
     "postalCode": "3670",
     "city": "Veksø Sjælland",
@@ -1814,7 +1814,7 @@ export const locations: Location[] = [
   {
     "id": "hallegaard",
     "name": "Hallegård",
-    "region": "hovedstaden",
+    "region": "bornholm",
     "address": "Aspevej 3",
     "postalCode": "3751",
     "city": "Østermarie",
@@ -1834,7 +1834,7 @@ export const locations: Location[] = [
   {
     "id": "wagyu-bornholm",
     "name": "Wagyu Bornholm – Torvehal Bornholm",
-    "region": "hovedstaden",
+    "region": "bornholm",
     "address": "Gartnervangen 6",
     "postalCode": "3700",
     "city": "Rønne",
@@ -1854,7 +1854,7 @@ export const locations: Location[] = [
   {
     "id": "den-bornholmske-kalv",
     "name": "Den Bornholmske Kalv – Nygård-Pilegård",
-    "region": "hovedstaden",
+    "region": "bornholm",
     "address": "Simblegårdsvej 22",
     "postalCode": "3790",
     "city": "Hasle",
@@ -1874,7 +1874,7 @@ export const locations: Location[] = [
   {
     "id": "krogsholm-frugt",
     "name": "Krogsholm Frugt",
-    "region": "hovedstaden",
+    "region": "bornholm",
     "address": "Kongensmark 12",
     "postalCode": "3700",
     "city": "Rønne",
@@ -4649,7 +4649,7 @@ export const locations: Location[] = [
   {
     "id": "hammersly",
     "name": "Hammersly",
-    "region": "hovedstaden",
+    "region": "bornholm",
     "address": "Kirkebyen 36",
     "postalCode": "3790",
     "city": "Hasle",

@@ -3,7 +3,8 @@ export type RegionId =
   | "midtjylland"
   | "syddanmark"
   | "sjaelland"
-  | "hovedstaden";
+  | "hovedstaden"
+  | "bornholm";
 
 export type Region = {
   id: RegionId;

@@ -9,7 +9,7 @@ export type FarmContent = {
   source_url: string | null;
   updated_at?: string;
 };
-export type ContentFarm = { id: string; editorial?: FarmContent };
+export type ContentFarm = { productSearchText?: string; productCategoryIds?: string[]; id: string; editorial?: FarmContent };
 
 export function parseFarmContent(value: unknown): FarmContent {
   if (!value || typeof value !== 'object') throw new Error('Ugyldigt butiksindhold.');

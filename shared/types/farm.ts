@@ -1,6 +1,9 @@
 /** Shared discovery contract. Existing web rendering remains unchanged. */
-export type FarmRegion = "nordjylland" | "midtjylland" | "syddanmark" | "sjaelland" | "hovedstaden";
+export type FarmRegion = "nordjylland" | "midtjylland" | "syddanmark" | "sjaelland" | "hovedstaden" | "bornholm";
 export interface Farm {
+  premium_status?: boolean;
+  farm_products?: import("../products").FarmProduct[];
+  product_search_text?: string;
   /** Existing URL-friendly ID; never regenerate when renaming a farm. */
   id: string;
   kind: "farm" | "webshop";
@@ -24,6 +27,7 @@ export interface Farm {
   opening_hours_checked_at?: string | null;
   timezone: "Europe/Copenhagen";
   published: boolean;
+  gallery_managed?: boolean;
 }
 /** Missing day means unknown, never closed. ISO weekdays, local HH:mm times. */
 export interface FarmOpeningDay {

@@ -1,0 +1,570 @@
+{
+  "checkedAt": "2026-12-17",
+  "farms": {
+    "alsoe": {
+      "note": "Mandag og fredag kl. 16–18.\nLørdag kl. 9–12.",
+      "source": "https://akra.dk/producenter/alsoe-gaardbutik/"
+    },
+    "asgaard-alleroed": {
+      "note": "Døgnåbent alle dage.",
+      "source": "https://www.xn--opdaggrd-f0a.dk/butik/asgaard-alleroed"
+    },
+    "astrup-gods": {
+      "note": "Alle dage kl. 9–17.",
+      "source": "https://akra.dk/producenter/astrup-gods/"
+    },
+    "babberup": {
+      "note": "Alle dage kl. 10–18.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/babberup-gammelgaard"
+    },
+    "baksminde": {
+      "note": "Alle dage kl. 9–21.",
+      "source": "https://akra.dk/producenter/oekogaarden-baksminde/"
+    },
+    "birkemosegaard": {
+      "note": "Juleåbent kl. 10–16 den 18.–23. og 26.–30. december 2026 samt 2.–3. januar 2027. Lukket 24.–25. december og 31. december–1. januar.",
+      "source": "https://birkemosegaard.dk/gardbutik",
+      "until": "2027-01-03",
+      "resumeSchedule": true
+    },
+    "birkemosehus": {
+      "note": "Åbent de fleste dage efter aftale.",
+      "source": "https://birkemosehus.dk"
+    },
+    "bondegaarden": {
+      "note": "Alle dage kl. 9–16.",
+      "source": "https://bondegaarden.dk/gavekort/"
+    },
+    "buresoedal": {
+      "note": "Alle dage kl. 9–18.",
+      "source": "https://www.xn--opdaggrd-f0a.dk/butik/buresoedal"
+    },
+    "by-nygaard": {
+      "note": "Fredag kl. 14–17, lørdag og søndag kl. 11–14. Ring for at aftale andre tidspunkter.",
+      "source": "https://bynygaard.dk/aabningstider/"
+    },
+    "byaasgaard-gaardbutik": {
+      "note": "Gårdbutik og kaffebar holder vinterpause fra de faste weekendtider frem til påske 2027.",
+      "source": "https://byaas.dk/open/",
+      "until": "2027-03-24"
+    },
+    "copenhagen-goat-milk": {
+      "note": "Alle dage kl. 8–20.",
+      "source": "https://akra.dk/producenter/copenhagen-goat-milk/"
+    },
+    "dalhoejgaard": {
+      "note": "Alle dage kl. 8–20.",
+      "source": "https://findvejbod.dk/steder/dalhoejgaard/"
+    },
+    "den-bornholmske-kalv": {
+      "note": "Fredag kl. 15.30–17.30. Andre dage efter aftale.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/den-bornholmske-kalv"
+    },
+    "den-glade-gris": {
+      "note": "Onsdag kl. 10–15 og torsdag kl. 10–16. Bestilte varer kan afhentes torsdag til kl. 17 efter aftale.",
+      "source": "https://www.xn--grdbutikkendengladegris-k8b.dk/"
+    },
+    "den-groenne-vogn": {
+      "note": "Alle dage kl. 10–18.",
+      "source": "https://vendsysselfoedevarer.dk/frugt_og_groent/"
+    },
+    "den-lille-bondegaard": {
+      "note": "Juleåbent 17.–22. december 2026 kl. 11–17.",
+      "source": "https://lillebondegaard.dk/",
+      "until": "2026-12-22"
+    },
+    "det-var-soerens": {
+      "note": "Lukket for sæsonen. Kontakt gården om næste salgsdag.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/det-var-soerens",
+      "until": "2027-02-28"
+    },
+    "diddesminde": {
+      "note": "I lige uger er der åbent fredag kl. 15–17 og lørdag kl. 10–12.",
+      "source": "https://direktefragaarden.dk/producent/diddesminde-gaardbutik"
+    },
+    "ditlevsdal-bison-farm": {
+      "note": "Torsdag kl. 15–17, fredag kl. 15–18 og lørdag kl. 10–12. Fra 21. til 31. december 2026 er gårdbutikken kun åben den 29. og 30. kl. 10–17.",
+      "source": "https://ditlevsdal.dk/kontakt/",
+      "until": "2026-12-31",
+      "resumeSchedule": true
+    },
+    "dm-aeg": {
+      "note": "Afhentning efter aftale.",
+      "source": "https://direktefragaarden.dk/producent/dm-aeg"
+    },
+    "dreyers": {
+      "note": "Selvbetjening alle dage kl. 8–20. Bemandet 17. og 21.–22. december kl. 16–18, 18. december kl. 14–18 og 19.–20. december kl. 10–16.",
+      "source": "https://xn--dreyersgrdbutik-olb.dk/gaardbutikken/",
+      "until": "2026-12-22",
+      "resumeSchedule": true
+    },
+    "dyssegaarden": {
+      "note": "Onsdag kl. 15–18 og lørdag kl. 10–14. Andre dage efter aftale.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/dyssegaardens-gaardbutik"
+    },
+    "enemaerkegaards-hereford": {
+      "note": "Torsdag kl. 16–18 og lørdag kl. 9–11.",
+      "source": "https://akra.dk/producenter/enemaerkegaard/"
+    },
+    "engmosegaard": {
+      "note": "Fredag kl. 12–17 og lørdag kl. 10–15. Grøntsalget har selvbetjening alle dage.",
+      "source": "https://www.findglocal.com/DK/Hundested/884950464696232/Engmosegaard-%C3%98kologisk-Landbrug"
+    },
+    "esromgaard": {
+      "note": "Gårdsalget er åbent alle dage om sommeren.",
+      "source": "https://esromgaard.dk/gaardsalg/"
+    },
+    "fam-christoffersens": {
+      "note": "Alle dage kl. 9.30–18.",
+      "source": "https://www.foodbevg.com/DK/N%C3%A6stved/851391235009448/Fam.-Christoffersens-G%C3%A5rdbutik"
+    },
+    "farm-living-ged-og-groent": {
+      "note": "Butikken er bemandet, når ejerne er hjemme. Ellers er der selvbetjening. Se dagens tider på Facebook.",
+      "source": "https://www.visitdenmark.dk/danmark/explore/farm-living-ged-og-groent-gdk1146649"
+    },
+    "fjand": {
+      "note": "Til og med 10. januar 2027 er der åbent torsdag–søndag kl. 10–16. Lukket 21.–26. og 31. december samt 1. januar.",
+      "source": "https://fjand-gaardbutik.dk/kontakt/aabningstider/",
+      "until": "2027-01-10"
+    },
+    "freerslev-kotel": {
+      "note": "Ring for at aftale et besøg uden for de faste åbningstider.",
+      "source": "https://www.freerslevkotel.dk/gaardbutik-freerslev-kotel/"
+    },
+    "froelund-oekologi": {
+      "note": "Gårdboden er åben alle dage.",
+      "source": "https://direktefragaarden.dk/producent/froelund-oekologi"
+    },
+    "fuglebjerggaard": {
+      "note": "Alle dage kl. 10–16.",
+      "source": "https://akra.dk/producenter/fuglebjerggaard/"
+    },
+    "fuglhoejgaard": {
+      "note": "Afhentning på gården efter aftale.",
+      "source": "https://akra.dk/producenter/fuglhoejgaard/"
+    },
+    "fuglsanggaard": {
+      "note": "Selvbetjening i gårdboden alle dage året rundt. Gårdbutik og selvpluk holder lukket frem til foråret 2027.",
+      "source": "https://www.fuglsanggaard.info/contact",
+      "until": "2027-02-28",
+      "after": "Selvbetjening i gårdboden alle dage året rundt."
+    },
+    "fynshoved-cafe": {
+      "note": "Den 19.–20. og 26.–29. december 2026 kl. 12–17.",
+      "source": "https://fynshovedgaardbutik.dk/abningstider/",
+      "until": "2026-12-29"
+    },
+    "gloevermosegaard": {
+      "note": "I december er der åbent torsdag og fredag kl. 14–18 og lørdag kl. 10–14. Også den 21.–22. og 28.–29. december kl. 14–18. Tjek helligdage hos gården.",
+      "source": "https://glovermosegaard.dk/",
+      "until": "2026-12-31",
+      "after": "Torsdag kl. 14–18. I december også fredag kl. 14–18 og lørdag kl. 10–14."
+    },
+    "gothenborg": {
+      "note": "Frem til 22. december 2026 er der åbent på hverdage kl. 11–17, lørdag kl. 9–17 og søndag kl. 10–17. Julelukket 23. december–19. januar. Æg sælges også ved selvbetjening.",
+      "source": "https://gothenborg.dk/",
+      "until": "2027-01-19",
+      "resumeSchedule": true
+    },
+    "grantoftegaard": {
+      "note": "Selvbetjening i stadevognen alle dage året rundt.",
+      "source": "https://grantoftegaard.dk/besoeg-os/aabningstider/"
+    },
+    "graverens-groentsager": {
+      "note": "Alle dage kl. 8–18 i sæsonen.",
+      "source": "https://akra.dk/producenter/graverens-groentsager/"
+    },
+    "grennessminde": {
+      "note": "Tirsdag–fredag kl. 10–15 og lørdag–søndag kl. 10–16. Mandag lukket. Juleferie 21. december 2026–5. januar 2027.",
+      "source": "https://gminde.dk/",
+      "until": "2027-01-05",
+      "resumeSchedule": true
+    },
+    "groentsagshytten": {
+      "note": "Døgnåbent alle dage.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/groentsagshytten-i-onsbjerg"
+    },
+    "graasten-fjerkrae-gaardbutik": {
+      "note": "Gårdbutikken er åben fredag kl. 11–17.",
+      "source": "https://unghanen.dk/"
+    },
+    "gyldenlund": {
+      "note": "Besøg i mølleriet efter aftale.",
+      "source": "https://www.gyldenlund.info/om-os/"
+    },
+    "gaardbutikken-marielyst": {
+      "note": "Selvbetjening tirsdag–søndag. Mandag lukket. Tiderne kan variere med sæsonen.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/gaardbutikken-marielyst"
+    },
+    "gaardbutikken-planter-og-pesto": {
+      "note": "Fredag kl. 10–17.\nLørdag kl. 8–13.\nSøndag kl. 10–13.",
+      "source": "https://akra.dk/producenter/gaardbutikken-planter-og-pesto/"
+    },
+    "gaardens-groent": {
+      "note": "Blomsterboden er døgnåben fra juni til oktober. Græskar fra ca. 20. september til 1. november.",
+      "source": "https://gaardensgroent.dk/"
+    },
+    "haekbaek-oekologiske-frugtplantage": {
+      "note": "Åbent kl. 11–15. Julelukket 23.–28. december 2026 og 30. december–5. januar 2027. Andre tider efter aftale eller når skiltet er ude.",
+      "source": "https://www.haekbaek.dk/aabningstider/",
+      "until": "2027-01-05",
+      "after": "Alle dage kl. 11–15. Andre tider efter aftale eller når skiltet er ude."
+    },
+    "hallegaard": {
+      "note": "Gårdbutikken holder lukket frem til 22. december. Den 22. og 23. december 2026 er der åbent kl. 11–16.",
+      "source": "https://hallegaard.eu/",
+      "until": "2026-12-23"
+    },
+    "hammersly": {
+      "note": "Sæsonåbent. Gården annoncerer åbningsdagene på Facebook og Instagram.",
+      "source": "https://www.hammersly.dk/gaardbutik"
+    },
+    "hasagergaard": {
+      "note": "Døgnåbent alle dage.",
+      "source": "https://www.xn--opdaggrd-f0a.dk/butik/hasagergaard"
+    },
+    "havredal-gaardbutik": {
+      "note": "Selvbetjening alle dage kl. 8–20.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/havredal-gaardbutik"
+    },
+    "hebbelstrupgaard-is": {
+      "note": "Frem til jul fredag og lørdag kl. 14.30–16.30. Ekstra åbent 22., 29. og 30. december 2026 kl. 10–17. Ferielukket i januar.",
+      "source": "https://www.hebbelstrupgaard.com/",
+      "until": "2027-01-31"
+    },
+    "hegnsholt": {
+      "note": "Torsdag og fredag kl. 9–17.\nLørdag kl. 9–16.\nSøndag kl. 9–14.",
+      "source": "https://www.hegnsholt.net/kontakt-1"
+    },
+    "henrik-obling": {
+      "note": "Alle dage kl. 8–20.",
+      "source": "https://www.foodbevg.com/DK/Ikast/533038276716590/Oblings-G%C3%A5rdbutik"
+    },
+    "hoejlund-gaardbutik": {
+      "note": "Døgnåbent alle dage.",
+      "source": "https://norre-snede.cylex.dk/firma/h%C3%B8jlund-g%C3%A5rdbutik-v-kent-christensen/14175283.html"
+    },
+    "hoekildegaard": {
+      "note": "Fredag kl. 15–17 og lørdag kl. 10–13. Også efter aftale.",
+      "source": "https://hoekildegaard.dk/"
+    },
+    "holistia": {
+      "note": "Torsdag den 17. december kl. 14–18. Vinterlukket fra 18. december 2026. Gården åbner igen 12. maj 2027. Udvalgte varer kan købes efter aftale i vinterpausen.",
+      "source": "https://holistia.dk/",
+      "until": "2027-05-11",
+      "resumeSchedule": true
+    },
+    "hovedvejens-gaardbutik-nr-aaby": {
+      "note": "Mandag–fredag kl. 14–18.\nLørdag kl. 15–18.\nSøndag kl. 10–18.",
+      "source": "http://www.hovedvejensgaardbutik.dk/index.html"
+    },
+    "hvolbaekgaard": {
+      "note": "Døgnåbent alle dage.",
+      "source": "https://skanderborg.cylex.dk/firma/hvolb%C3%A6kgaard-%C3%B8ko%C3%A6g/14100362.html"
+    },
+    "jordbaergaarden": {
+      "note": "Den 17.–23. december 2026 kl. 11–16. Lukket 24.–27. december.",
+      "source": "https://jordbaergaarden.dk/",
+      "until": "2026-12-27"
+    },
+    "kaeragergaard-grisen": {
+      "note": "Torsdag og fredag kl. 10–17. Ring gerne før besøget.",
+      "source": "https://akra.dk/producenter/kaeragergaard-grisen-gaardbutik/"
+    },
+    "karensminde-frugtplantage": {
+      "note": "Torsdag og fredag kl. 12–17.\nLørdag og søndag kl. 10–15.",
+      "source": "https://www.karensminde-frugt.dk/"
+    },
+    "kirstineborg": {
+      "note": "Frem til slutningen af januar 2027 er der åbent mandag–fredag kl. 10–17.30 og lørdag kl. 10–16. Lukket mellem jul og nytår. Ring om søndage, da butikkens oplysninger er modstridende.",
+      "source": "https://kirstineborg.dk/",
+      "until": "2027-01-31"
+    },
+    "klintholm-gods": {
+      "note": "Vinterlukket frem til påske. Ring til gården ved forespørgsler.",
+      "source": "https://www.klintholm.dk/gaardbutik",
+      "until": "2027-03-24"
+    },
+    "knabegaarden": {
+      "note": "Afhentning efter aftale.",
+      "source": "https://www.knabegaarden.dk/gaardsalg/"
+    },
+    "koed-og-ko": {
+      "note": "Om vinteren annoncerer gården åbningstiderne måned for måned. Besøg også efter aftale. Æggeboden er døgnåben.",
+      "source": "https://www.koedogko.dk/k%C3%B8b-k%C3%B8d"
+    },
+    "kraghoejgaard": {
+      "note": "Mandag–fredag kl. 9–19.\nLørdag og søndag kl. 12–18.",
+      "source": "https://klithedegaarden.dk/nordjylland/thisted/kraghojgard-gardbutik/"
+    },
+    "krogsholm-frugt": {
+      "note": "Fredag den 18. december 2026 kl. 12–16. Derefter juleferie.",
+      "source": "https://krogsholmfrugt.dk/",
+      "until": "2026-12-31"
+    },
+    "laboellegaard": {
+      "note": "Åbent efter aftale.",
+      "source": "https://laboellegaard.dk/Webshoplaboellegaard/gaardbutiklaboellegaard/"
+    },
+    "laden-langaa": {
+      "note": "Torsdag og fredag kl. 10–17.\nLørdag kl. 10–14. Tjek Facebook for sæsonændringer.",
+      "source": "https://vores-langaa.dk/h/mad-og-restauranter/laden-gaardbutik/a/"
+    },
+    "lammehave": {
+      "note": "Selvbetjening hele dagen.",
+      "source": "https://www.lammehaveoekologi.dk/g%C3%A5rdbutikken"
+    },
+    "langebjerggaard-eskebjerg": {
+      "note": "Selvbetjening alle dage kl. 9–19.",
+      "source": "https://www.langebjerggard.dk/kopi-af-ferielejligheden"
+    },
+    "langemarksgaard": {
+      "note": "Åbent alle dage.",
+      "source": "https://langemarksgaard.dk/"
+    },
+    "lf-koed": {
+      "note": "Onsdag kl. 12–17.\nTorsdag og fredag kl. 10–17.\nLørdag kl. 9–13. Ring gerne inden besøget.",
+      "source": "https://danskstatsborger.com/slagterforretning/naestved/lf-kod/"
+    },
+    "lindbjerggaard": {
+      "note": "Torsdag kl. 15–17 og efter aftale. Ekstra åbent 19.–20. december 2026 kl. 10–12. Afhentning den 21. kl. 15–17.",
+      "source": "https://lindbjerggaard.dk/",
+      "until": "2026-12-21",
+      "resumeSchedule": true
+    },
+    "lindhoej": {
+      "note": "Fredag kl. 16–18.",
+      "source": "https://akra.dk/producenter/lindhoejs-dexter/"
+    },
+    "lophave": {
+      "note": "Torsdag–søndag kl. 12–17.",
+      "source": "https://lophave.dk/"
+    },
+    "madsens": {
+      "note": "Onsdag kl. 10–15.30, torsdag og fredag kl. 10–17 og lørdag kl. 10–13. Lørdag kun bestillinger og frostvarer. Den 23. december 2026 kl. 10–14. Lukket 24.–26. december og 31. december–2. januar. Tjek øvrige juletider hos butikken.",
+      "source": "https://www.madsensgaardbutik.dk/",
+      "until": "2027-01-02",
+      "resumeSchedule": true
+    },
+    "melbjerggaard-groent": {
+      "note": "Selvbetjening alle ugens dage.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/melbjerggaard-groent"
+    },
+    "moellebakkegaard-gaardbutik": {
+      "note": "Selvbetjening alle ugens dage. Ring til gården for at få de præcise tider.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/moellebakkegaard"
+    },
+    "moeltrup": {
+      "note": "Torsdag og fredag kl. 13–17, lørdag kl. 10–13. Lukket 24. december 2026–14. januar 2027.",
+      "source": "https://www.moltrup.dk/mad/gardbutikken",
+      "until": "2027-01-14",
+      "resumeSchedule": true
+    },
+    "muuhhies": {
+      "note": "Selvbetjening alle dage kl. 8–20.",
+      "source": "https://www.foodbevg.com/DK/N%C3%A6stved/1159271967264446/Muuhhies---Frisk-m%C3%A6lk-%26-g%C3%A5rdvarer"
+    },
+    "maarager-gaardbutik": {
+      "note": "Alle dage kl. 8–22.",
+      "source": "https://find-aaben.dk/lokken/maarager-g%C3%A5rdbutik-219796"
+    },
+    "naturbruget-tranum": {
+      "note": "Selvbetjent vejbod med døgnåbent i sæsonen fra maj.",
+      "source": "https://akra.dk/producenter/naturbruget-tranum/"
+    },
+    "noergaard-charolais": {
+      "note": "Afhentning efter forudbestilling via Facebook.",
+      "source": "https://direktefragaarden.dk/producent/noergaard-charolais"
+    },
+    "noergaards-geder": {
+      "note": "Døgnåbent med selvbetjening.",
+      "source": "https://noergaards-geder.dk/om-os/"
+    },
+    "norlin-wagyu": {
+      "note": "Afhentning efter aftale. Salgsdage for fersk kød annonceres i nyhedsbrevet.",
+      "source": "https://direktefragaarden.dk/producent/norlin-wagyu"
+    },
+    "nybro-frugtplantage": {
+      "note": "Alle dage kl. 6–21.",
+      "source": "https://nybrofrugt.dk/gardbutikken/"
+    },
+    "nystedgaard": {
+      "note": "Æggesalg i gårdbutikken alle dage.",
+      "source": "https://nystedgaard.dk/"
+    },
+    "oestergaard-frugt-most": {
+      "note": "Lørdage kl. 10–15 efter uge 42 i efterårssæsonen 2026. Ring for at få bekræftet sæsonens slutdato.",
+      "source": "https://oefm.dk/gaardbutik/",
+      "until": "2026-12-31"
+    },
+    "oesterlund": {
+      "note": "Selvbetjening med mælk og æg alle dage.",
+      "source": "https://gudmekongensland.dk/portfolio/oesterlund-i-s/"
+    },
+    "omfaun": {
+      "note": "Selvbetjening alle dage kl. 8–17.",
+      "source": "https://omfaun.dk/pages/regenerativt-landbrug-og-gaardbutik"
+    },
+    "peters-gartneri": {
+      "note": "Gårdboden har sæson fra midten af juli til midten af november. Om vinteren er der salg fra lagerbutikken. Kontakt gården for dagens tider.",
+      "source": "https://petersgartneri.dk/"
+    },
+    "raevhede": {
+      "note": "Mandag–fredag kl. 8–17.\nLørdag kl. 9–13.",
+      "source": "https://raevhedecharcuteri.dk/"
+    },
+    "rishoejgaard": {
+      "note": "Tirsdag–fredag kl. 11–17.\nLørdag og søndag kl. 10–16.",
+      "source": "https://akra.dk/producenter/rishoejgaard/"
+    },
+    "rixgaarden": {
+      "note": "Juleåbent tirsdag–søndag kl. 9.30–16.30 frem til jul 2026. Mandag lukket.",
+      "source": "https://www.foodbevg.com/DK/Randers/1704472446456187/Rixgaarden",
+      "until": "2026-12-23"
+    },
+    "roejlegaardens": {
+      "note": "Selvbetjening alle dage kl. 8–20.",
+      "source": "https://www.grocery10.com/DK/M%C3%B8rk%C3%B8v/561749533696782/R%C3%B8jleg%C3%A5rdens-G%C3%A5rdbutik"
+    },
+    "rokkedysse": {
+      "note": "Juleåbent den 22. december 2026 kl. 10–12.",
+      "source": "https://rokkedysse.dk/kontakt/",
+      "until": "2026-12-22"
+    },
+    "rosenbeck": {
+      "note": "Onsdag og fredag kl. 10–17, lørdag kl. 10–12. Ekstra åbent 22. december 2026 kl. 10–17. Lukket på helligdage samt i uge 1 og 2.",
+      "source": "https://frilandskoed.dk/gaardbutikken/",
+      "until": "2026-12-22",
+      "resumeSchedule": true
+    },
+    "rydskovgaard": {
+      "note": "Åbent når gårdens ejere er hjemme. Ring inden besøget.",
+      "source": "https://rydskovgaard.dk/index.php/gardbutik/abningstider"
+    },
+    "ryttergaarden": {
+      "note": "Alle dage kl. 7–20.",
+      "source": "https://roskilde.cylex.dk/firma/ryttergaarden/14087546.html"
+    },
+    "sandgaarden-hoeve": {
+      "note": "Alle dage kl. 8–19.",
+      "source": "https://www.xn--opdaggrd-f0a.dk/butik/sandgaarden"
+    },
+    "saxenhoej": {
+      "note": "Mandag–torsdag kl. 8–15.\nFredag kl. 8–13.30.\nLørdag og søndag kl. 8.30–13.30. Helligdage kan afvige.",
+      "source": "https://aabentlandbrug.dk/besoeg-en-gaardbutik/kort/saxenhoej-oekologi/"
+    },
+    "skodsboel-fjerkrae": {
+      "note": "November og december på hverdage kl. 16–18 og i weekenden kl. 10–16. Forudbestilt frisk fjerkræ kan afhentes 22. december kl. 9–18 og 23. december kl. 9–13.",
+      "source": "https://finnh.dk/gardbutik/",
+      "until": "2026-12-23",
+      "after": "November og december på hverdage kl. 16–18 og i weekenden kl. 10–16."
+    },
+    "soetofte-gaardmejeri": {
+      "note": "Selvbetjening alle dage kl. 9–18 året rundt.",
+      "source": "https://www.xn--stoftegrdmejeri-nlb03a.dk/gardsalg-og-forhandlere"
+    },
+    "solskin": {
+      "note": "Grøntsagsvognen har åbent torsdag den 17. december kl. 9–19. Vinterlukket fra 18. december 2026 til maj 2027.",
+      "source": "https://solskin.biz/",
+      "until": "2027-04-30"
+    },
+    "sommergroent": {
+      "note": "Sæsonåbent, normalt lukket om vinteren. Se gårdens opslag før besøget.",
+      "source": "https://akra.dk/producenter/sommergroent/"
+    },
+    "stald-kaersgaard": {
+      "note": "Døgnåbent alle dage.",
+      "source": "https://www.xn--opdaggrd-f0a.dk/butik/stald-kaersgaard"
+    },
+    "steensgaard": {
+      "note": "Fredag og lørdag kl. 11–18.",
+      "source": "https://direktefragaarden.dk/producent/steensgaard"
+    },
+    "stengaarden": {
+      "note": "December 2026\n17.–18. og 28.–30. kl. 11–17.\n19.–20. og 23. kl. 10–16.\n21.–22. kl. 10–17.\nLukket 24.–27. og 31. december samt 1. og 3. januar. Den 2. januar kl. 10–16.",
+      "source": "https://stengaardenoko.dk/pages/abningstider",
+      "until": "2027-01-03",
+      "resumeSchedule": true
+    },
+    "storhaven": {
+      "note": "Åbningstiderne varierer med sæsonen. Se dagens tider på Storhavens Facebookside eller hos Visit Læsø.",
+      "source": "https://storhaven.dk/"
+    },
+    "strandgaardens-frugtplantage": {
+      "note": "Vejboden er døgnåben. Selvpluk følger sæsonen.",
+      "source": "https://akra.dk/producenter/strandgaardens-frugtplantage/"
+    },
+    "the-branding-garage": {
+      "note": "Om sommeren fredag–søndag. Tjek gårdens opslag for de aktuelle åbningsdage.",
+      "source": "https://www.autoyas.com/DK/Ruds-Vedby/702839409795137/The-Branding-Garage"
+    },
+    "thorlin-spisested-og-gaardbutik": {
+      "note": "Ring for at aftale et besøg i gårdbutikken.",
+      "source": "https://bellis.io/app/attraktion/thorlin_gaardbutik"
+    },
+    "thorshoejgaard": {
+      "note": "Fra 1. oktober til 1. maj fredag–søndag kl. 10–17. Ellers hverdage kl. 10–17. I ferier alle dage kl. 10–17.",
+      "source": "https://www.thorshoejgaard-biodynamisk.dk/"
+    },
+    "thorslundgaard-gaardbutik": {
+      "note": "Vejboden med grøntsager er døgnåben.",
+      "source": "https://www.visitdenmark.dk/danmark/explore/thorslundgaard-gaardbutik-i-skamby-gdk1151501"
+    },
+    "thy-gaardbutik": {
+      "note": "Alle dage kl. 10–17.",
+      "source": "https://thygaardbutik.dk"
+    },
+    "thy-oekobaer": {
+      "note": "Alle dage kl. 9–17.",
+      "source": "https://snedsted.cylex.dk/firma/thy-%C3%B8kob%C3%A6r-aps/14157570.html"
+    },
+    "toftegaards-oerbaek": {
+      "note": "Alle dage kl. 17–21.",
+      "source": "https://orbaek.cylex.dk/firma/toftegaards-g%C3%A5rdbutik/14000109.html"
+    },
+    "torup-bakkegaard-orelund": {
+      "note": "Til jul 2026 er der åbent onsdag–lørdag kl. 8–20.",
+      "source": "https://torupbakkegaard.dk/gaardbutikken",
+      "until": "2026-12-23"
+    },
+    "tranum-oekobrug": {
+      "note": "Åbent efter aftale.",
+      "source": "https://vendsysselfoedevarer.dk/koed-og-fjerkrae/"
+    },
+    "tvis-gaardbutik": {
+      "note": "Åbningstiderne skifter fra uge til uge. Se ugens tider på gårdens hjemmeside.",
+      "source": "https://tvisgaardbutik.dk/"
+    },
+    "uldum-moelle": {
+      "note": "Til og med maj 2027 er der åbent tirsdag kl. 10–16 og torsdag kl. 10–17.",
+      "source": "https://uldummolle.dk/aabningstider/",
+      "until": "2027-05-31"
+    },
+    "velfaerdskoed-v-karen-torben": {
+      "note": "Fredag kl. 13–16, lørdag kl. 10–16. Åbent søndag til kl. 16. Ring for at få bekræftet, hvornår søndagens salg starter.",
+      "source": "https://akra.dk/producenter/velfaerdskoed-v-karen-torben/"
+    },
+    "verningelund": {
+      "note": "Torsdag kl. 14–18. Andre dage efter aftale.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/gaardbutik-verningelund"
+    },
+    "vestkystens": {
+      "note": "Alle dage kl. 10–17.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/vestkystens-gaardbutik"
+    },
+    "vibaekgaard": {
+      "note": "Mandag–fredag kl. 10–17.\nLørdag og søndag kl. 10–16.",
+      "source": "https://vibaekgaard.com"
+    },
+    "wagyu-bornholm": {
+      "note": "Mandag–fredag kl. 10–17.\nLørdag og søndag kl. 10–15.",
+      "source": "https://goforlocal.dk/find-lokale-foedevarer/torvehal-bornholm"
+    },
+    "aarstiderne": {
+      "note": "Hverdage kl. 10–18, weekend kl. 10–16. Den 23. og 27.–30. december 2026 kl. 10–16. Lukket 24.–26. december og 31. december–5. januar.",
+      "source": "https://kundeservice.aarstiderne.com/da/articles/3919-vores-cafe-og-gardbutik-pa-krogerup-i-humlebaek",
+      "until": "2027-01-05",
+      "resumeSchedule": true
+    }
+  }
+}

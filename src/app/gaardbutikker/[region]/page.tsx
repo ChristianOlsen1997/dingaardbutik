@@ -2,8 +2,7 @@ import { RegionFilteredList } from "@/components/RegionFilteredList";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { locations } from "@/data/locations";
-import { regions } from "@/data/regions";
+import { regions, regionArea } from "@/data/regions";
 import { SiteFooter } from "@/components/SiteFooter";
 
 type Props = { params: Promise<{ region: string }> };
@@ -20,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!region) notFound();
   return {
     alternates: { canonical: `/gaardbutikker/${region.id}` },
-    title: `Gårdbutikker i ${region.name} | Din Gårdbutik`,
+    title: `Gårdbutikker ${regionArea(region)} | Din Gårdbutik`,
     description: `${region.introduction} Se adresser, lokale varer og kontaktoplysninger, og planlæg dit besøg.`,
   };
 }
@@ -29,8 +28,7 @@ export default async function RegionPage({ params }: Props) {
   const { region: id } = await params;
   const region = regions.find((item) => item.id === id);
   if (!region) notFound();
-  const matches = locations.filter((location) => location.region === id)
-    .sort((a, b) => a.name.localeCompare(b.name, "da"));
+
 
   return (
     <div className="page-frame">
@@ -40,14 +38,10 @@ export default async function RegionPage({ params }: Props) {
       </header>
       <main className="region-page">
         <Link className="back-button" href="/">← Hele Danmark</Link>
-        <p className="eyebrow">{matches.length} gårdbutikker i oversigten</p>
-        <h1>Gårdbutikker i {region.name}</h1>
+        <h1>Gårdbutikker {regionArea(region)}</h1>
         <p className="region-intro">{region.introduction} Her finder du adresser, beskrivelser af udvalget og links til producenterne.</p>
         <p>Kontakt gårdbutikken inden dit besøg for at bekræfte åbningstider og det aktuelle udvalg.</p>
-        <RegionFilteredList locations={matches} />
-        <nav className="region-links" aria-label="Gårdbutikker i andre regioner">
-          {regions.map((item) => <Link href={`/gaardbutikker/${item.id}`} key={item.id} aria-current={item.id === id ? "page" : undefined}>{item.name}</Link>)}
-        </nav>
+        <RegionFilteredList region={region.id} />
       </main>
       <SiteFooter />
     </div>

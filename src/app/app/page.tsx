@@ -26,7 +26,7 @@ export default function AppLandingPage() {
   return (
     <div className={styles.page}>
       <div className="page-frame">
-        <Header homePage={false} advertisingHref="/#annoncering" />
+        <Header homePage={false} />
       </div>
       <main className={styles.content}>
         <Link href="/" className={styles.brand} aria-label="Din Gårdbutik, gå til hjemmesiden">

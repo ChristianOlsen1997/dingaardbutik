@@ -13,15 +13,35 @@
   object-fit: contain;
 }
 
-.navigation.navigation { gap:clamp(12px, 1.5vw, 24px); }
-.navigation.navigation > a { position:relative; display:inline-flex; align-items:center; min-height:44px; line-height:1.2; }
-.navigation.navigation > a::after { position:absolute; left:0; bottom:7px; padding-top:0; }
-.storeLink { display:inline-flex; align-items:center; gap:8px; white-space:nowrap; }
-.storeLink img { flex-shrink:0; }
-.storeLink.storeLink::after { display:none; }
-.storeLink:hover span { text-decoration:underline; text-underline-offset:5px; }
+.navigation.navigation { gap:8px; }
+.navigation.navigation > a {
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  min-height:40px; padding:10px 14px; border:1px solid #dcd8cb; border-radius:10px;
+  background:var(--cream); color:var(--forest); font-size:12px; font-weight:600;
+  line-height:1.2; letter-spacing:0; text-transform:none; text-decoration:none;
+  box-shadow:0 1px 2px #173c2907;
+  transition:background-color 150ms ease,border-color 150ms ease,transform 150ms cubic-bezier(.23,1,.32,1);
+}
+.navigation.navigation > a::after { display:none; }
+.navigation.navigation > .ownerLink { background:var(--forest); border-color:var(--forest); color:var(--cream); }
+.navigation.navigation > a:active { transform:scale(.97); }
+.navigation.navigation > a:focus-visible { outline:2px solid #719b76; outline-offset:3px; }
+.menuButton.menuButton { min-height:40px; padding:10px 14px; border:1px solid #dcd8cb; border-radius:10px; background:var(--cream); letter-spacing:0; text-transform:none; font-size:12px; font-weight:600; cursor:pointer; }
+@media (hover:hover) and (pointer:fine) {
+  .navigation.navigation > a:hover { background:#edf0e6; border-color:#acb9a5; }
+  .navigation.navigation > .ownerLink:hover { background:#245039; border-color:#245039; }
+}
+@media (max-width:800px) { .navigation.navigation { align-items:stretch; gap:8px; } }
+@media (prefers-reduced-motion:reduce) { .navigation.navigation > a { transition:none; } .navigation.navigation > a:active { transform:none; } }
 
 @media (max-width: 600px) {
   .logo { width: 34px; height: 34px; }
   .brand { gap: 8px; }
 }
+
+.social { display:flex; align-items:center; justify-content:center; }
+.social a { display:grid; place-items:center; width:34px; height:40px; border-radius:10px; }
+.social a::after { display:none; }
+.social a:hover { background:#edf0e6; }
+.social a:focus-visible { outline:2px solid #719b76; }
+@media (max-width:800px) { .social a { width:44px; height:44px; } }

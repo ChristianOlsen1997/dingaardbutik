@@ -55,6 +55,10 @@
     "src": "/images/shop-logos/baaring-vig-frugtplantage.png",
     "dark": false
   },
+  "copenhagen-goat-milk": {
+    "src": "/images/shop-logos/copenhagen-goat-milk.jpg",
+    "dark": false
+  },
   "dalsgaard": {
     "src": "/images/shop-logos/dalsgaard.png",
     "dark": true

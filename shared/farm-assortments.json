@@ -1,0 +1,1694 @@
+{
+  "abildskaer": [
+    "lam",
+    "kylling",
+    "aeg",
+    "oksekoed",
+    "svinekoed"
+  ],
+  "adamsgaarden": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "honning",
+    "saft",
+    "krydderurter"
+  ],
+  "alsoe": [
+    "oksekoed"
+  ],
+  "asgaard-alleroed": [
+    "andre-grontsager",
+    "aeg",
+    "honning",
+    "marmelade"
+  ],
+  "astrup-gods": [
+    "vildt"
+  ],
+  "ausumgaard": [
+    "mel",
+    "oksekoed",
+    "paalaeg",
+    "honning",
+    "marmelade"
+  ],
+  "avernakoe-gaardbutik": [
+    "andre-grontsager",
+    "lam",
+    "saft",
+    "oksekoed",
+    "svinekoed",
+    "paalaeg"
+  ],
+  "babberup": [
+    "oksekoed",
+    "lam",
+    "vildt",
+    "aeg",
+    "paalaeg",
+    "honning",
+    "marmelade"
+  ],
+  "bakkemosegaard": [
+    "oksekoed"
+  ],
+  "bigaard-oekologisk-gartneri": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "gulerodder",
+    "kaal",
+    "loeg",
+    "tomater",
+    "agurker",
+    "salat",
+    "rodfrugter",
+    "graeskar",
+    "krydderurter"
+  ],
+  "birkemosegaard": [
+    "andre-grontsager",
+    "baer",
+    "anden-frugt",
+    "oksekoed",
+    "kartofler",
+    "aebler",
+    "svinekoed",
+    "lam",
+    "andet-fjerkrae",
+    "aeg",
+    "ost",
+    "honning",
+    "mel",
+    "marmelade",
+    "saft",
+    "kylling"
+  ],
+  "birkemosehus": [
+    "lam",
+    "kartofler",
+    "krydderurter"
+  ],
+  "birthesminde": [
+    "paalaeg",
+    "svinekoed",
+    "lam"
+  ],
+  "bondegaarden": [
+    "oksekoed",
+    "paalaeg"
+  ],
+  "bradstrupgaard-gaardsalg": [
+    "oksekoed",
+    "aeg"
+  ],
+  "brodamgaard": [
+    "andre-grontsager",
+    "aeg"
+  ],
+  "buresoedal": [
+    "kartofler",
+    "kaal",
+    "rodfrugter",
+    "graeskar",
+    "andre-grontsager",
+    "jordbaer",
+    "aeg",
+    "oksekoed"
+  ],
+  "butik-pilti": [
+    "andre-grontsager"
+  ],
+  "by-nygaard": [
+    "aeg"
+  ],
+  "byaasgaard-gaardbutik": [
+    "andre-grontsager",
+    "aeg",
+    "kartofler",
+    "jordbaer",
+    "paalaeg"
+  ],
+  "boegebjerggaard": [
+    "honning",
+    "marmelade"
+  ],
+  "baaring-vig-frugtplantage": [
+    "aebler",
+    "paerer",
+    "saft",
+    "kartofler",
+    "graeskar",
+    "andre-grontsager",
+    "honning"
+  ],
+  "baastrup-skovgaard": [
+    "oksekoed"
+  ],
+  "calendula-gaardbutik": [
+    "andre-grontsager",
+    "kartofler",
+    "kaal",
+    "loeg",
+    "salat",
+    "graeskar",
+    "oksekoed"
+  ],
+  "copenhagen-goat-milk": [
+    "gedemaelk",
+    "ost",
+    "yoghurt",
+    "is",
+    "raa-maelk"
+  ],
+  "dalhoejgaard": [
+    "andre-varer"
+  ],
+  "dalsgaard": [
+    "andre-grontsager",
+    "anden-frugt",
+    "aeg",
+    "honning",
+    "kartofler",
+    "aebler",
+    "oksekoed",
+    "marmelade",
+    "saft"
+  ],
+  "den-bornholmske-kalv": [
+    "oksekoed",
+    "paalaeg"
+  ],
+  "den-glade-gris": [
+    "paalaeg",
+    "svinekoed"
+  ],
+  "den-groenne-vogn": [
+    "gulerodder",
+    "kartofler",
+    "tomater",
+    "andre-grontsager"
+  ],
+  "den-lille-bondegaard": [
+    "andre-grontsager",
+    "anden-frugt",
+    "aeg",
+    "svinekoed",
+    "lam",
+    "kylling",
+    "andet-fjerkrae",
+    "ost"
+  ],
+  "den-lille-mark": [
+    "andre-grontsager"
+  ],
+  "det-lille-oekori": [
+    "andre-grontsager",
+    "aeg",
+    "svinekoed",
+    "mel"
+  ],
+  "det-var-soerens": [
+    "andre-varer"
+  ],
+  "diddesminde": [
+    "oksekoed",
+    "kylling"
+  ],
+  "ditlevsdal-bison-farm": [
+    "andre-varer"
+  ],
+  "dm-aeg": [
+    "aeg"
+  ],
+  "dreyers": [
+    "oksekoed",
+    "lam",
+    "andet-fjerkrae",
+    "aeg",
+    "svinekoed",
+    "gedekoed",
+    "kylling",
+    "paalaeg"
+  ],
+  "drivhuset": [
+    "andre-grontsager",
+    "anden-frugt",
+    "mel",
+    "broed"
+  ],
+  "dyssegaarden": [
+    "andet-fjerkrae",
+    "oksekoed",
+    "svinekoed",
+    "lam",
+    "kylling",
+    "paalaeg",
+    "honning"
+  ],
+  "egebjerggaard-groent": [
+    "andre-grontsager",
+    "aeg",
+    "honning"
+  ],
+  "elkaerholm-aroniabaer": [
+    "saft"
+  ],
+  "elmegaarden": [
+    "ost",
+    "oksekoed",
+    "svinekoed",
+    "lam",
+    "andet-fjerkrae",
+    "paalaeg",
+    "marmelade"
+  ],
+  "enemaerkegaards-hereford": [
+    "oksekoed",
+    "paalaeg"
+  ],
+  "engmosegaard": [
+    "oksekoed",
+    "svinekoed",
+    "aeg",
+    "komaelk"
+  ],
+  "esromgaard": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "graeskar",
+    "marmelade"
+  ],
+  "fam-christoffersens": [
+    "kartofler",
+    "andre-grontsager",
+    "anden-frugt",
+    "aeg",
+    "honning",
+    "saft"
+  ],
+  "farm-living-ged-og-groent": [
+    "ost"
+  ],
+  "farmersmarket-i-helsinge": [
+    "andre-grontsager",
+    "lam",
+    "aeg",
+    "honning",
+    "oksekoed",
+    "svinekoed"
+  ],
+  "fiskbaek": [
+    "aeg",
+    "honning",
+    "saft",
+    "komaelk"
+  ],
+  "fjand": [
+    "andre-varer"
+  ],
+  "fjerland": [
+    "andet-fjerkrae",
+    "aeg",
+    "kartofler",
+    "tomater",
+    "graeskar",
+    "andre-grontsager",
+    "kylling",
+    "honning",
+    "olie"
+  ],
+  "fjordvang-frugtplantage": [
+    "aebler",
+    "paerer",
+    "baer"
+  ],
+  "freerslev-kotel": [
+    "oksekoed",
+    "aeg",
+    "marmelade",
+    "saft",
+    "paalaeg"
+  ],
+  "fridalund": [
+    "andre-grontsager",
+    "aeg",
+    "lam",
+    "broed",
+    "kylling"
+  ],
+  "fru-hansens": [
+    "paalaeg",
+    "marmelade",
+    "saft",
+    "olie"
+  ],
+  "fru-moellers": [
+    "mel",
+    "broed",
+    "is",
+    "paalaeg"
+  ],
+  "frugthaven": [
+    "aebler",
+    "paerer",
+    "honning",
+    "marmelade",
+    "saft"
+  ],
+  "frydendal-ismejeri": [
+    "andre-grontsager",
+    "is",
+    "oksekoed",
+    "kylling"
+  ],
+  "frydenlund-slots-frugtplantage-gaardbutikken": [
+    "anden-frugt",
+    "is",
+    "marmelade",
+    "saft",
+    "honning"
+  ],
+  "froelund-oekologi": [
+    "andre-grontsager",
+    "baer",
+    "anden-frugt"
+  ],
+  "fuglebjerggaard": [
+    "andre-grontsager",
+    "anden-frugt",
+    "svinekoed",
+    "lam",
+    "paalaeg",
+    "honning",
+    "mel",
+    "broed",
+    "saft",
+    "krydderurter"
+  ],
+  "fuglehal-landbrug": [
+    "lam",
+    "aeg",
+    "paalaeg",
+    "oksekoed",
+    "andet-fjerkrae",
+    "kylling"
+  ],
+  "fuglhoejgaard": [
+    "svinekoed",
+    "paalaeg",
+    "oksekoed"
+  ],
+  "fuglsanggaard": [
+    "andre-grontsager",
+    "baer",
+    "is",
+    "marmelade",
+    "saft",
+    "krydderurter",
+    "tomater",
+    "agurker",
+    "rodfrugter",
+    "aebler",
+    "jordbaer",
+    "honning"
+  ],
+  "fyns-graesaeg": [
+    "aeg"
+  ],
+  "fynshoved-cafe": [
+    "lam",
+    "oksekoed"
+  ],
+  "faellinggaard": [
+    "oksekoed",
+    "paalaeg"
+  ],
+  "gartnergaarden": [
+    "broed"
+  ],
+  "gartneriet-lumbygaard": [
+    "andre-grontsager",
+    "aeg",
+    "oksekoed",
+    "svinekoed",
+    "lam"
+  ],
+  "gartneriet-roedmose": [
+    "andre-grontsager",
+    "anden-frugt"
+  ],
+  "gloevermosegaard": [
+    "andet-fjerkrae",
+    "aeg",
+    "oksekoed",
+    "svinekoed",
+    "lam",
+    "kylling",
+    "paalaeg",
+    "honning",
+    "saft"
+  ],
+  "gothenborg": [
+    "andet-fjerkrae",
+    "kylling",
+    "aeg",
+    "ost"
+  ],
+  "gram-slot": [
+    "kartofler",
+    "paalaeg",
+    "ost",
+    "mel",
+    "komaelk"
+  ],
+  "grantoftegaard": [
+    "andre-grontsager",
+    "oksekoed"
+  ],
+  "graverens-groentsager": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "gulerodder",
+    "kaal",
+    "salat",
+    "rodfrugter",
+    "aeg",
+    "krydderurter"
+  ],
+  "grennessminde": [
+    "andre-grontsager",
+    "broed",
+    "krydderurter"
+  ],
+  "grolykke": [
+    "marmelade"
+  ],
+  "groentsagshytten": [
+    "kartofler",
+    "andre-grontsager",
+    "gulerodder",
+    "loeg",
+    "rodfrugter"
+  ],
+  "graasten-fjerkrae-gaardbutik": [
+    "andet-fjerkrae"
+  ],
+  "guldager-highland-cattle": [
+    "oksekoed"
+  ],
+  "gyldenlund": [
+    "mel"
+  ],
+  "gaardagergaard": [
+    "anden-frugt",
+    "saft",
+    "aebler",
+    "paerer",
+    "baer",
+    "honning"
+  ],
+  "gaardbutik-paa-ajstrupvej": [
+    "kartofler",
+    "kaal",
+    "andre-grontsager",
+    "jordbaer",
+    "anden-frugt",
+    "gulerodder",
+    "agurker",
+    "baer"
+  ],
+  "bodebjergvej-42": [
+    "oksekoed",
+    "lam",
+    "marmelade",
+    "saft"
+  ],
+  "gaardbutikken-marielyst": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "baer",
+    "honning",
+    "saft",
+    "gulerodder",
+    "marmelade"
+  ],
+  "maansson": [
+    "andre-grontsager",
+    "anden-frugt",
+    "aeg"
+  ],
+  "gaardbutikken-planter-og-pesto": [
+    "marmelade"
+  ],
+  "gaardens-groent": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "graeskar"
+  ],
+  "gaardstoften": [
+    "svinekoed",
+    "paalaeg"
+  ],
+  "hallegaard": [
+    "paalaeg",
+    "oksekoed"
+  ],
+  "hammersly": [
+    "andre-grontsager"
+  ],
+  "hasagergaard": [
+    "kartofler",
+    "jordbaer",
+    "oksekoed",
+    "lam",
+    "kylling",
+    "aeg"
+  ],
+  "havredal-gaardbutik": [
+    "andre-grontsager",
+    "oksekoed",
+    "svinekoed"
+  ],
+  "hebbelstrupgaard-is": [
+    "is"
+  ],
+  "hedeagergaard": [
+    "oksekoed",
+    "svinekoed",
+    "lam",
+    "kylling",
+    "andet-fjerkrae",
+    "paalaeg",
+    "ost",
+    "smoer",
+    "honning",
+    "saft"
+  ],
+  "hegnsholt": [
+    "andre-grontsager",
+    "aeg",
+    "broed",
+    "svinekoed",
+    "andet-fjerkrae"
+  ],
+  "hegnstrup-oekologisk-jordbrug": [
+    "andre-grontsager",
+    "baer",
+    "anden-frugt",
+    "aeg",
+    "honning",
+    "kartofler",
+    "kaal",
+    "loeg",
+    "tomater",
+    "agurker",
+    "salat",
+    "paerer",
+    "krydderurter"
+  ],
+  "henrik-obling": [
+    "andre-grontsager"
+  ],
+  "hestehavegaard-frugtplantage": [
+    "andre-grontsager",
+    "aebler",
+    "paerer",
+    "anden-frugt",
+    "saft",
+    "kartofler",
+    "jordbaer",
+    "aeg",
+    "honning"
+  ],
+  "hjoernegaarden-dollerup": [],
+  "holgers-jordbaer": [
+    "andre-grontsager",
+    "jordbaer",
+    "oksekoed",
+    "marmelade"
+  ],
+  "holistia": [
+    "andre-grontsager",
+    "anden-frugt"
+  ],
+  "holmelund": [
+    "oksekoed"
+  ],
+  "hopballe-moelle": [
+    "kylling",
+    "oksekoed",
+    "svinekoed",
+    "lam",
+    "andet-fjerkrae",
+    "paalaeg",
+    "ost"
+  ],
+  "horstmann": [
+    "oksekoed",
+    "aeg"
+  ],
+  "hovedvejens-gaardbutik-nr-aaby": [
+    "andre-grontsager",
+    "anden-frugt",
+    "saft"
+  ],
+  "hvolbaekgaard": [
+    "aeg"
+  ],
+  "haekbaek-oekologiske-frugtplantage": [
+    "aebler",
+    "paerer",
+    "jordbaer",
+    "saft",
+    "kartofler",
+    "kaal",
+    "loeg",
+    "baer"
+  ],
+  "hoejgaard": [
+    "oksekoed"
+  ],
+  "hoejlund-gaardbutik": [],
+  "hoekildegaard": [
+    "oksekoed",
+    "svinekoed",
+    "lam",
+    "andet-fjerkrae"
+  ],
+  "jensen-jordbaer": [
+    "jordbaer"
+  ],
+  "jordbaergaarden": [
+    "jordbaer",
+    "kartofler",
+    "loeg",
+    "rodfrugter",
+    "graeskar",
+    "andre-grontsager",
+    "aebler",
+    "paerer",
+    "baer",
+    "honning",
+    "marmelade",
+    "saft"
+  ],
+  "jordkaergaard": [
+    "kaal",
+    "tomater",
+    "rodfrugter",
+    "andre-grontsager",
+    "baer",
+    "anden-frugt",
+    "krydderurter"
+  ],
+  "jysk-naturkoed": [
+    "oksekoed",
+    "svinekoed",
+    "lam",
+    "kylling",
+    "andet-fjerkrae",
+    "vildt",
+    "paalaeg"
+  ],
+  "kaloe-oekologisk-gaardbutik": [
+    "andre-grontsager",
+    "raa-maelk",
+    "yoghurt",
+    "broed",
+    "marmelade"
+  ],
+  "karensminde-frugtplantage": [
+    "aebler",
+    "paerer",
+    "baer",
+    "anden-frugt",
+    "kartofler",
+    "jordbaer",
+    "marmelade",
+    "saft"
+  ],
+  "kildegaardbutik": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "saft"
+  ],
+  "kildegaarden-highland-cattle": [
+    "oksekoed"
+  ],
+  "kirstineborg": [
+    "anden-frugt",
+    "aebler",
+    "saft"
+  ],
+  "klintholm-gods": [
+    "oksekoed",
+    "paalaeg"
+  ],
+  "klippingegaard": [
+    "andre-grontsager",
+    "kartofler",
+    "kaal",
+    "jordbaer"
+  ],
+  "knabegaarden": [
+    "kartofler",
+    "andre-grontsager",
+    "tomater",
+    "agurker",
+    "jordbaer"
+  ],
+  "knoldbjerggaard": [
+    "andre-grontsager"
+  ],
+  "knudsens-oeko-graesaeg": [
+    "aeg"
+  ],
+  "kokaergaard": [
+    "svinekoed",
+    "honning",
+    "saft",
+    "aeg"
+  ],
+  "kraghoejgaard": [
+    "svinekoed",
+    "andre-grontsager",
+    "oksekoed",
+    "kylling",
+    "vildt",
+    "mel"
+  ],
+  "krastrupsoegaard": [
+    "oksekoed",
+    "ost",
+    "paalaeg"
+  ],
+  "kroghs-groent": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "aebler",
+    "anden-frugt",
+    "marmelade",
+    "saft",
+    "kylling",
+    "is"
+  ],
+  "krogsholm-frugt": [
+    "andre-grontsager",
+    "baer",
+    "anden-frugt",
+    "marmelade",
+    "saft",
+    "honning"
+  ],
+  "kraemmergaard": [
+    "kartofler",
+    "aebler",
+    "jordbaer",
+    "saft",
+    "andre-grontsager",
+    "aeg",
+    "honning",
+    "marmelade",
+    "olie"
+  ],
+  "kaeragergaard-grisen": [
+    "svinekoed",
+    "paalaeg"
+  ],
+  "koed-og-ko": [
+    "oksekoed",
+    "lam",
+    "aeg",
+    "svinekoed"
+  ],
+  "koeng": [
+    "tomater",
+    "andre-grontsager"
+  ],
+  "laboellegaard": [
+    "oksekoed",
+    "aeg"
+  ],
+  "laden-langaa": [
+    "broed"
+  ],
+  "lamdrup-naturkoed": [
+    "oksekoed",
+    "paalaeg"
+  ],
+  "lammefjordens-spisekammer": [
+    "kartofler",
+    "andre-grontsager",
+    "gulerodder",
+    "rodfrugter",
+    "aebler",
+    "kaal"
+  ],
+  "lammehave": [
+    "andre-grontsager",
+    "lam",
+    "aeg",
+    "mel"
+  ],
+  "langebjerggaard-eskebjerg": [
+    "lam",
+    "kylling",
+    "aeg",
+    "honning",
+    "marmelade"
+  ],
+  "langemarksgaard": [
+    "kartofler",
+    "andre-grontsager",
+    "anden-frugt",
+    "krydderurter",
+    "gulerodder",
+    "kaal",
+    "salat",
+    "rodfrugter",
+    "graeskar",
+    "aebler",
+    "paerer",
+    "jordbaer",
+    "baer",
+    "marmelade",
+    "saft"
+  ],
+  "lf-koed": [
+    "andre-varer"
+  ],
+  "lille-jord": [
+    "oksekoed",
+    "svinekoed",
+    "lam",
+    "paalaeg",
+    "honning"
+  ],
+  "lindbjerggaard": [
+    "oksekoed",
+    "andet-fjerkrae",
+    "kylling"
+  ],
+  "lindegaarden": [
+    "andre-grontsager",
+    "anden-frugt",
+    "kartofler",
+    "kaal",
+    "aebler",
+    "jordbaer",
+    "kylling",
+    "marmelade",
+    "saft"
+  ],
+  "lindhoej": [
+    "oksekoed"
+  ],
+  "lolle-frugt": [
+    "anden-frugt",
+    "saft",
+    "kartofler",
+    "andre-grontsager",
+    "aebler",
+    "paerer",
+    "jordbaer",
+    "baer",
+    "honning",
+    "marmelade"
+  ],
+  "lophave": [
+    "oksekoed",
+    "paalaeg"
+  ],
+  "lov-gaardbutik": [],
+  "lundsbjerggaard": [
+    "oksekoed",
+    "is",
+    "paalaeg"
+  ],
+  "lykkegaardens-geder": [
+    "gedemaelk",
+    "raa-maelk"
+  ],
+  "lysemosegaard": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "aeg"
+  ],
+  "lystbaekgaard": [
+    "lam"
+  ],
+  "lystlunden": [
+    "kartofler",
+    "jordbaer"
+  ],
+  "madsens": [
+    "oksekoed",
+    "svinekoed",
+    "lam",
+    "andet-fjerkrae",
+    "paalaeg"
+  ],
+  "mejnerts-gaardbutik": [
+    "kartofler",
+    "honning",
+    "mel"
+  ],
+  "melbjerggaard-groent": [
+    "kartofler",
+    "andre-grontsager",
+    "aeg",
+    "honning",
+    "saft",
+    "gulerodder",
+    "kaal",
+    "loeg",
+    "rodfrugter",
+    "aebler",
+    "olie"
+  ],
+  "mindelundgaard": [
+    "andre-grontsager",
+    "honning",
+    "gulerodder",
+    "kartofler",
+    "loeg",
+    "tomater",
+    "agurker",
+    "rodfrugter",
+    "graeskar",
+    "jordbaer",
+    "marmelade"
+  ],
+  "munkebjerggaard": [
+    "andre-grontsager",
+    "baer",
+    "anden-frugt",
+    "kartofler",
+    "loeg",
+    "salat",
+    "rodfrugter",
+    "jordbaer",
+    "ost",
+    "marmelade",
+    "saft",
+    "krydderurter"
+  ],
+  "muuhhies": [
+    "komaelk"
+  ],
+  "moellebakkegaard-gaardbutik": [
+    "aeg",
+    "oksekoed",
+    "lam"
+  ],
+  "moellehoej": [
+    "andre-grontsager",
+    "anden-frugt",
+    "aeg",
+    "kartofler",
+    "saft"
+  ],
+  "moeltrup": [
+    "paalaeg",
+    "oksekoed",
+    "svinekoed",
+    "broed",
+    "marmelade"
+  ],
+  "moen-is": [
+    "is",
+    "oksekoed",
+    "paalaeg",
+    "ost",
+    "mel",
+    "olie"
+  ],
+  "maarager-gaardbutik": [
+    "andre-grontsager",
+    "oksekoed",
+    "aeg",
+    "marmelade",
+    "saft"
+  ],
+  "naturbruget-tranum": [
+    "kartofler",
+    "andre-grontsager"
+  ],
+  "naturmaelk-butikken": [
+    "ost",
+    "komaelk",
+    "yoghurt",
+    "smoer"
+  ],
+  "norlin-wagyu": [
+    "oksekoed",
+    "paalaeg"
+  ],
+  "nybro-frugtplantage": [
+    "aebler",
+    "paerer",
+    "saft",
+    "kartofler",
+    "jordbaer",
+    "baer",
+    "honning"
+  ],
+  "nystedgaard": [
+    "aeg"
+  ],
+  "noerbys-groentsager": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "gulerodder",
+    "loeg",
+    "tomater",
+    "agurker",
+    "salat",
+    "rodfrugter",
+    "graeskar",
+    "baer",
+    "aeg",
+    "honning",
+    "mel",
+    "marmelade",
+    "saft",
+    "olie"
+  ],
+  "noergaard-charolais": [
+    "oksekoed"
+  ],
+  "noergaards-geder": [
+    "gedemaelk",
+    "ost",
+    "yoghurt"
+  ],
+  "noerregaarden": [
+    "andre-grontsager",
+    "aeg",
+    "honning",
+    "oksekoed",
+    "lam",
+    "paalaeg",
+    "marmelade",
+    "saft",
+    "olie"
+  ],
+  "omfaun": [
+    "aeg",
+    "oksekoed",
+    "lam",
+    "kylling"
+  ],
+  "over-ugilt": [
+    "oksekoed",
+    "svinekoed",
+    "kylling",
+    "aeg",
+    "lam",
+    "andet-fjerkrae"
+  ],
+  "palleshavegaard": [
+    "andre-grontsager",
+    "mel",
+    "saft",
+    "gulerodder",
+    "kartofler",
+    "kaal",
+    "loeg",
+    "jordbaer",
+    "olie"
+  ],
+  "paradiset": [
+    "andre-grontsager",
+    "anden-frugt",
+    "saft",
+    "olie"
+  ],
+  "peters-gartneri": [
+    "andre-grontsager",
+    "baer",
+    "anden-frugt",
+    "krydderurter",
+    "kaal",
+    "loeg",
+    "rodfrugter",
+    "graeskar",
+    "aebler"
+  ],
+  "peterslyst": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "aeg",
+    "honning",
+    "marmelade",
+    "saft"
+  ],
+  "pluk-selv-aarhus": [
+    "kartofler",
+    "kaal",
+    "graeskar",
+    "andre-grontsager",
+    "jordbaer"
+  ],
+  "projekt-livsalling": [
+    "komaelk",
+    "raa-maelk"
+  ],
+  "poetgaard-faareost-gaardmejeri": [
+    "svinekoed",
+    "lam",
+    "paalaeg",
+    "ost",
+    "raa-maelk",
+    "komaelk",
+    "faaremaelk",
+    "oksekoed"
+  ],
+  "raunsmed-fjerkraefarm": [],
+  "ravnsminde": [
+    "marmelade",
+    "saft",
+    "svinekoed",
+    "lam",
+    "kylling",
+    "andet-fjerkrae",
+    "broed",
+    "oksekoed"
+  ],
+  "rishoejgaard": [
+    "andre-grontsager",
+    "anden-frugt",
+    "aeg"
+  ],
+  "rixgaarden": [
+    "andre-grontsager",
+    "anden-frugt",
+    "aeg"
+  ],
+  "rokkedysse": [
+    "baer",
+    "anden-frugt",
+    "kartofler",
+    "tomater",
+    "andre-grontsager",
+    "aebler",
+    "paerer",
+    "jordbaer",
+    "marmelade",
+    "saft"
+  ],
+  "rosagergaard-gaardbutik": [
+    "aeg",
+    "svinekoed",
+    "lam",
+    "kylling",
+    "andet-fjerkrae"
+  ],
+  "rosenbeck": [
+    "svinekoed",
+    "paalaeg",
+    "oksekoed",
+    "lam",
+    "andet-fjerkrae",
+    "vildt",
+    "ost",
+    "honning",
+    "kylling"
+  ],
+  "rosilde-hoejgaard": [
+    "kartofler",
+    "andre-grontsager",
+    "anden-frugt"
+  ],
+  "rydskovgaard": [
+    "oksekoed",
+    "svinekoed",
+    "paalaeg"
+  ],
+  "ryttergaarden": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "aeg",
+    "honning"
+  ],
+  "raevhede": [
+    "vildt",
+    "paalaeg",
+    "oksekoed",
+    "ost"
+  ],
+  "roejlegaardens": [
+    "aeg"
+  ],
+  "roenhave-slagteren": [
+    "paalaeg",
+    "oksekoed",
+    "svinekoed",
+    "kylling"
+  ],
+  "roenhoejgaard": [
+    "andet-fjerkrae",
+    "kylling"
+  ],
+  "samsoe-baer": [
+    "marmelade",
+    "saft",
+    "olie"
+  ],
+  "sandgaarden-hoeve": [
+    "andre-grontsager",
+    "baer",
+    "andet-fjerkrae",
+    "aeg",
+    "oksekoed",
+    "svinekoed",
+    "gulerodder",
+    "kartofler",
+    "loeg",
+    "rodfrugter",
+    "graeskar",
+    "jordbaer",
+    "paalaeg",
+    "kylling"
+  ],
+  "saxenhoej": [
+    "andre-grontsager"
+  ],
+  "sdr-vissing-torvehal": [
+    "broed"
+  ],
+  "sidinge": [
+    "paalaeg",
+    "ost",
+    "marmelade",
+    "saft",
+    "olie"
+  ],
+  "skelbjerggaard": [],
+  "skodsboel-fjerkrae": [
+    "andet-fjerkrae"
+  ],
+  "skotsgaard": [
+    "vildt",
+    "paalaeg",
+    "ost",
+    "honning",
+    "saft",
+    "andet-fjerkrae"
+  ],
+  "skovloekke": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer"
+  ],
+  "skovloekke-munkebo": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer"
+  ],
+  "solhoejgaard-oekologi": [
+    "svinekoed"
+  ],
+  "solkaergaard": [
+    "oksekoed",
+    "honning"
+  ],
+  "solskin": [
+    "andre-grontsager",
+    "baer",
+    "kartofler",
+    "loeg",
+    "graeskar",
+    "anden-frugt",
+    "oksekoed",
+    "svinekoed",
+    "lam",
+    "paalaeg",
+    "honning",
+    "krydderurter"
+  ],
+  "sommergroent": [
+    "andre-grontsager"
+  ],
+  "stald-kaersgaard": [
+    "oksekoed",
+    "lam",
+    "honning",
+    "saft"
+  ],
+  "steensgaard": [
+    "ost",
+    "vildt",
+    "paalaeg",
+    "oksekoed"
+  ],
+  "stengaarden": [
+    "andre-grontsager",
+    "baer",
+    "anden-frugt",
+    "oksekoed",
+    "aeg",
+    "aebler",
+    "jordbaer",
+    "svinekoed",
+    "kylling",
+    "is"
+  ],
+  "stensboelgaard": [
+    "andre-grontsager",
+    "oksekoed",
+    "aeg",
+    "kartofler",
+    "loeg",
+    "tomater",
+    "salat",
+    "rodfrugter",
+    "lam",
+    "kylling",
+    "paalaeg",
+    "honning",
+    "krydderurter"
+  ],
+  "stevninggaard-frugt-og-baer": [
+    "andre-grontsager",
+    "baer",
+    "anden-frugt",
+    "gulerodder",
+    "kartofler",
+    "aebler",
+    "paerer",
+    "jordbaer",
+    "saft"
+  ],
+  "stokmosegaard": [
+    "andre-grontsager"
+  ],
+  "storhaven": [
+    "is",
+    "kartofler",
+    "aebler",
+    "baer",
+    "anden-frugt",
+    "aeg",
+    "mel",
+    "saft"
+  ],
+  "strandgaardens-frugtplantage": [
+    "kartofler",
+    "andre-grontsager",
+    "aebler",
+    "aeg"
+  ],
+  "svanholm": [
+    "andre-grontsager",
+    "tomater",
+    "salat",
+    "aebler"
+  ],
+  "soeagergaard": [
+    "oksekoed",
+    "aeg",
+    "honning",
+    "svinekoed",
+    "paalaeg",
+    "komaelk",
+    "ost",
+    "yoghurt"
+  ],
+  "soenderho": [
+    "aeg",
+    "ost",
+    "oksekoed"
+  ],
+  "soetofte-gaardmejeri": [
+    "ost",
+    "yoghurt",
+    "oksekoed",
+    "komaelk"
+  ],
+  "the-branding-garage": [
+    "andre-grontsager"
+  ],
+  "thorlin-spisested-og-gaardbutik": [
+    "lam",
+    "svinekoed"
+  ],
+  "thorshoejgaard": [
+    "oksekoed",
+    "lam",
+    "svinekoed",
+    "kartofler",
+    "kaal",
+    "andre-grontsager",
+    "aebler",
+    "paalaeg",
+    "mel",
+    "broed",
+    "saft"
+  ],
+  "thorslundgaard-gaardbutik": [
+    "andre-varer"
+  ],
+  "thy-gaardbutik": [
+    "marmelade"
+  ],
+  "thy-lam": [
+    "lam"
+  ],
+  "thy-oekobaer": [
+    "baer",
+    "saft"
+  ],
+  "tinnetgaard": [
+    "oksekoed",
+    "svinekoed",
+    "saft",
+    "krydderurter"
+  ],
+  "toftegaard-oekologi": [
+    "andre-grontsager",
+    "aeg",
+    "rodfrugter",
+    "jordbaer",
+    "marmelade"
+  ],
+  "toftegaarden": [
+    "oksekoed",
+    "lam",
+    "paalaeg"
+  ],
+  "toftegaards-oerbaek": [
+    "oksekoed",
+    "paalaeg"
+  ],
+  "torup-bakkegaard-orelund": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer",
+    "anden-frugt",
+    "mel",
+    "broed",
+    "kaal",
+    "loeg",
+    "salat",
+    "baer",
+    "oksekoed",
+    "svinekoed",
+    "lam",
+    "kylling",
+    "ost",
+    "is",
+    "honning",
+    "marmelade",
+    "saft",
+    "olie",
+    "krydderurter"
+  ],
+  "tothaven": [
+    "ost",
+    "yoghurt",
+    "is"
+  ],
+  "tranum-oekobrug": [
+    "oksekoed",
+    "aeg",
+    "paalaeg"
+  ],
+  "treshoeje-gaardbutik": [
+    "oksekoed",
+    "broed",
+    "andet-fjerkrae",
+    "kylling"
+  ],
+  "troldgaarden": [
+    "oksekoed",
+    "svinekoed",
+    "paalaeg",
+    "honning"
+  ],
+  "tvis-gaardbutik": [
+    "kylling",
+    "andet-fjerkrae"
+  ],
+  "uldum-moelle": [
+    "mel"
+  ],
+  "ulstrup-faar": [
+    "lam"
+  ],
+  "unika-by-ny-faurskovgaard": [
+    "oksekoed",
+    "paalaeg"
+  ],
+  "varde-aadal": [
+    "lam",
+    "andet-fjerkrae",
+    "aeg",
+    "ost",
+    "svinekoed",
+    "oksekoed",
+    "honning",
+    "marmelade"
+  ],
+  "velfaerdskoed-v-karen-torben": [
+    "aeg",
+    "oksekoed"
+  ],
+  "verningelund": [
+    "oksekoed",
+    "paalaeg",
+    "raa-maelk",
+    "komaelk"
+  ],
+  "vester-krogsgaard": [
+    "oksekoed",
+    "svinekoed",
+    "kylling",
+    "andet-fjerkrae"
+  ],
+  "vesterborg-fjerkrae": [
+    "andet-fjerkrae",
+    "vildt"
+  ],
+  "vestermark-skovlandbrug": [
+    "kartofler",
+    "graeskar",
+    "andre-grontsager",
+    "aebler",
+    "jordbaer",
+    "anden-frugt",
+    "aeg",
+    "saft"
+  ],
+  "vestkystens": [
+    "oksekoed",
+    "ost",
+    "is"
+  ],
+  "vibaekgaard": [
+    "kartofler",
+    "andre-grontsager",
+    "jordbaer"
+  ],
+  "vild-hvede": [
+    "mel",
+    "broed"
+  ],
+  "vores-lille-gaard": [
+    "aeg",
+    "svinekoed",
+    "kylling",
+    "andet-fjerkrae",
+    "paalaeg",
+    "honning",
+    "oksekoed"
+  ],
+  "wagyu-bornholm": [
+    "oksekoed",
+    "paalaeg"
+  ],
+  "yduns-have": [
+    "andre-grontsager"
+  ],
+  "oekobo-bjoernoe": [
+    "andre-grontsager",
+    "baer",
+    "oksekoed",
+    "aeg",
+    "is"
+  ],
+  "baksminde": [
+    "andre-grontsager",
+    "aebler",
+    "paerer",
+    "baer"
+  ],
+  "oekogaardene": [
+    "aeg",
+    "oksekoed",
+    "svinekoed",
+    "kylling",
+    "andet-fjerkrae",
+    "paalaeg",
+    "marmelade",
+    "saft"
+  ],
+  "oekoladen": [],
+  "oekomoelleriet-kragegaarden": [
+    "kartofler",
+    "andre-grontsager",
+    "mel"
+  ],
+  "oellingegaard": [
+    "komaelk",
+    "ost",
+    "yoghurt",
+    "smoer"
+  ],
+  "oester-hegnet": [
+    "kartofler",
+    "jordbaer",
+    "honning",
+    "saft",
+    "graeskar",
+    "andre-grontsager"
+  ],
+  "oestergaard-frugt-most": [
+    "aebler",
+    "paerer",
+    "honning",
+    "saft"
+  ],
+  "oesterlund": [
+    "aeg",
+    "mel",
+    "raa-maelk"
+  ],
+  "aakandegaard": [
+    "andre-grontsager",
+    "anden-frugt",
+    "aeg",
+    "tomater",
+    "aebler",
+    "paerer",
+    "honning",
+    "krydderurter"
+  ],
+  "aarstiderne": [
+    "andre-grontsager",
+    "anden-frugt",
+    "broed"
+  ]
+}

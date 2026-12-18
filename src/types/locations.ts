@@ -6,6 +6,10 @@ export type MapPosition = {
 };
 
 export type Location = {
+  premium?: boolean;
+  products?: import('../../shared/products').FarmProduct[];
+  productSearchText?: string;
+  productCategoryIds?: string[];
   editorial?: import('../../shared/content-types').FarmContent;
   kind?: "farm";
   id: string;
@@ -21,9 +25,14 @@ export type Location = {
   description: string;
   source?: string;
   openingHoursNote?: string;
+  openingHoursSource?: string;
 };
 
 export type OnlineShop = {
+  premium?: boolean;
+  products?: import('../../shared/products').FarmProduct[];
+  productSearchText?: string;
+  productCategoryIds?: string[];
   editorial?: import('../../shared/content-types').FarmContent;
   kind: "webshop";
   id: string;
@@ -33,6 +42,7 @@ export type OnlineShop = {
   phone?: string;
   source?: string;
   openingHoursNote?: string;
+  openingHoursSource?: string;
 };
 
 export type DirectoryEntry = Location | OnlineShop;

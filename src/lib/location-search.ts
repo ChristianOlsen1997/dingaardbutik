@@ -1,5 +1,7 @@
-import { hasRawMilk } from "../../shared/raw-milk";
-import postalCodes from "@/data/postal-codes.json";
+import { hasLocalProductPriority } from "../../shared/product-priority";
+import { matchesFarmQuery } from "../../shared/product-search";
+import postalCodes from "../data/postal-codes.json";
+import { resolveArea } from "../../shared/discovery";
 import type { DirectoryEntry } from "@/types/locations";
 import type { RegionId } from "@/types/regions";
 
@@ -15,23 +17,21 @@ function distanceKm(a: { latitude: number; longitude: number }, b: { latitude: n
   return 6371 * 2 * Math.asin(Math.sqrt(Math.min(1, h)));
 }
 
-export function searchLocations(entries: DirectoryEntry[], query: string, regionId?: RegionId) {
+export function searchLocations(entries: DirectoryEntry[], query: string, regionId?: RegionId, productCategory?: string, offersOnly = false) {
   const terms = normalize(query).trim().split(/\s+/).filter(Boolean);
   const postcode = terms.find((term) => /^\d{4}$/.test(term));
-  const center = postcode ? (postalCodes as Record<string, { name: string; latitude: number; longitude: number }>)[postcode] : undefined;
-  const textTerms = center ? terms.filter((term) => term !== postcode) : terms;
-  const matches = entries.flatMap<{ location: DirectoryEntry; distance: number | undefined }>((location) => {
+  const {center,text:productQuery} = resolveArea(query,postalCodes);
+  const textTerms = normalize(productQuery).trim().split(/\s+/).filter(Boolean);
+  const matches = entries.flatMap<{ location: DirectoryEntry; distance: number | undefined; promoted: boolean }>((location) => {
     if (regionId && (location.kind === "webshop" || location.region !== regionId)) return [];
-    const addressTerms = location.kind === "webshop" ? "online webshop" : [location.address, location.postalCode, location.city].join(" ");
-    const text = normalize([location.name, addressTerms, location.description, hasRawMilk(location) ? "rå mælk råmælk" : ""].join(" "));
-    if (!textTerms.every((term) => text.includes(term) || (term === "cph" && text.includes("copenhagen")))) return [];
+    if (!matchesFarmQuery(location, productQuery, offersOnly, productCategory)) return [];
     if (center) {
       if (location.kind === "webshop") return [];
       const distance = distanceKm(center, location.coordinates);
       if (distance > 50) return [];
-      return [{ location, distance }];
+      return [{ location, distance, promoted:hasLocalProductPriority(location.premium,location.products,textTerms.join(" "),distance,productCategory,offersOnly) }];
     }
-    return [{ location, distance: undefined }];
-  }).sort((a, b) => center ? (a.distance ?? 0) - (b.distance ?? 0) || a.location.name.localeCompare(b.location.name, "da") : a.location.name.localeCompare(b.location.name, "da"));
-  return { matches, postcode, center };
+    return [{ location, distance: undefined, promoted:false }];
+  }).sort((a, b) => Number(b.promoted)-Number(a.promoted) || (center ? (a.distance ?? 0) - (b.distance ?? 0) : 0) || a.location.name.localeCompare(b.location.name, "da"));
+  return { matches, postcode, center, productQuery };
 }

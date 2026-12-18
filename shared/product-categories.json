@@ -1,0 +1,202 @@
+[
+  {
+    "id": "gulerodder",
+    "label": "Gulerødder",
+    "group": "Grøntsager"
+  },
+  {
+    "id": "kartofler",
+    "label": "Kartofler",
+    "group": "Grøntsager"
+  },
+  {
+    "id": "kaal",
+    "label": "Kål",
+    "group": "Grøntsager"
+  },
+  {
+    "id": "loeg",
+    "label": "Løg",
+    "group": "Grøntsager"
+  },
+  {
+    "id": "tomater",
+    "label": "Tomater",
+    "group": "Grøntsager"
+  },
+  {
+    "id": "agurker",
+    "label": "Agurker",
+    "group": "Grøntsager"
+  },
+  {
+    "id": "salat",
+    "label": "Salat",
+    "group": "Grøntsager"
+  },
+  {
+    "id": "rodfrugter",
+    "label": "Rodfrugter",
+    "group": "Grøntsager"
+  },
+  {
+    "id": "graeskar",
+    "label": "Græskar",
+    "group": "Grøntsager"
+  },
+  {
+    "id": "andre-grontsager",
+    "label": "Andre grøntsager",
+    "group": "Grøntsager"
+  },
+  {
+    "id": "aebler",
+    "label": "Æbler",
+    "group": "Frugt og bær"
+  },
+  {
+    "id": "paerer",
+    "label": "Pærer",
+    "group": "Frugt og bær"
+  },
+  {
+    "id": "jordbaer",
+    "label": "Jordbær",
+    "group": "Frugt og bær"
+  },
+  {
+    "id": "baer",
+    "label": "Andre bær",
+    "group": "Frugt og bær"
+  },
+  {
+    "id": "anden-frugt",
+    "label": "Anden frugt",
+    "group": "Frugt og bær"
+  },
+  {
+    "id": "oksekoed",
+    "label": "Oksekød",
+    "group": "Kød og æg"
+  },
+  {
+    "id": "svinekoed",
+    "label": "Svinekød",
+    "group": "Kød og æg"
+  },
+  {
+    "id": "lam",
+    "label": "Lam",
+    "group": "Kød og æg"
+  },
+  {
+    "id": "gedekoed",
+    "label": "Gedekød",
+    "group": "Kød og æg"
+  },
+  {
+    "id": "kylling",
+    "label": "Kylling",
+    "group": "Kød og æg"
+  },
+  {
+    "id": "andet-fjerkrae",
+    "label": "Andet fjerkræ",
+    "group": "Kød og æg"
+  },
+  {
+    "id": "vildt",
+    "label": "Vildt",
+    "group": "Kød og æg"
+  },
+  {
+    "id": "aeg",
+    "label": "Æg",
+    "group": "Kød og æg"
+  },
+  {
+    "id": "paalaeg",
+    "label": "Pålæg",
+    "group": "Kød og æg"
+  },
+  {
+    "id": "raa-maelk",
+    "label": "Rå mælk",
+    "group": "Mælk og ost"
+  },
+  {
+    "id": "komaelk",
+    "label": "Komælk",
+    "group": "Mælk og ost"
+  },
+  {
+    "id": "gedemaelk",
+    "label": "Gedemælk",
+    "group": "Mælk og ost"
+  },
+  {
+    "id": "faaremaelk",
+    "label": "Fåremælk",
+    "group": "Mælk og ost"
+  },
+  {
+    "id": "ost",
+    "label": "Ost",
+    "group": "Mælk og ost"
+  },
+  {
+    "id": "yoghurt",
+    "label": "Yoghurt",
+    "group": "Mælk og ost"
+  },
+  {
+    "id": "smoer",
+    "label": "Smør",
+    "group": "Mælk og ost"
+  },
+  {
+    "id": "is",
+    "label": "Is",
+    "group": "Mælk og ost"
+  },
+  {
+    "id": "honning",
+    "label": "Honning",
+    "group": "Spisekammer"
+  },
+  {
+    "id": "mel",
+    "label": "Mel",
+    "group": "Spisekammer"
+  },
+  {
+    "id": "broed",
+    "label": "Brød",
+    "group": "Spisekammer"
+  },
+  {
+    "id": "marmelade",
+    "label": "Marmelade",
+    "group": "Spisekammer"
+  },
+  {
+    "id": "saft",
+    "label": "Saft og most",
+    "group": "Spisekammer"
+  },
+  {
+    "id": "olie",
+    "label": "Olie",
+    "group": "Spisekammer"
+  },
+  {
+    "id": "krydderurter",
+    "label": "Krydderurter",
+    "group": "Spisekammer"
+  },
+  {
+    "id": "andre-varer",
+    "label": "Andre varer",
+    "group": "Spisekammer"
+  }
+]

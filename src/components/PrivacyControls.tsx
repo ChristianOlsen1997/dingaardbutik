@@ -55,6 +55,7 @@ export function PrivacyControls() {
     {choice === "accepted" && <Analytics beforeSend={(event) => {
       if (getChoice() !== "accepted") return null;
       const url = new URL(event.url);
+      if (/^\/(login|min-gaard|admin|auth)(\/|$)/.test(url.pathname)) return null;
       url.search = "";
       url.hash = "";
       return { ...event, url: url.toString() };

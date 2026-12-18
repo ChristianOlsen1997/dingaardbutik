@@ -3,13 +3,24 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { useRef, useState } from 'react';
+import { useDirectoryContent } from './DirectoryContent';
 import { locationMedia, type LocationImage } from '../../shared/location-media';
 
-export function LocationGallery({ id, compact = false }: { id: string; compact?: boolean }) {
-  const media = locationMedia[id];
-  if (!media?.images?.length) return null;
-  if (!compact) return <Slideshow key={id} images={media.images} />;
-  const photo = media.images[0];
+export function LocationGallery({ id, compact = false, images: initialImages }: { id: string; compact?: boolean; images?: LocationImage[] }) {
+  const {profiles}=useDirectoryContent();
+  const images=profiles[id]?.images ?? initialImages ?? locationMedia[id]?.images;
+  if (!images?.length) return compact ? null : (
+    <div className="profile-photo-placeholder">
+      <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round">
+        <rect x="4" y="7" width="40" height="34" rx="6" />
+        <circle cx="16" cy="18" r="4" />
+        <path d="m4 34 10-8 7 6 11-13 12 13" />
+      </svg>
+      Ingen billeder endnu
+    </div>
+  );
+  if (!compact) return <Slideshow key={id+images.map(p=>p.src).join('|')} images={images} />;
+  const photo = images[0];
   return <div className="location-gallery compact"><Link href={`/gaardbutik/${id}`} aria-label="Om Gårdbutikken">
     <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} sizes="(max-width: 700px) 90vw, 500px" />
   </Link></div>;
@@ -36,7 +47,7 @@ function Slideshow({ images }: { images: LocationImage[] }) {
       }
     }}>
       {images.map((photo, i) => <a className="gallery-slide" href={photo.src} target="_blank" rel="noreferrer" key={photo.src} tabIndex={i === index ? 0 : -1} aria-label={`Åbn billede ${i + 1}: ${photo.alt}`}>
-        <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} sizes="(max-width: 870px) 90vw, 780px" loading={i === 0 ? 'eager' : 'lazy'} />
+        <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} sizes="(max-width: 800px) 95vw, (max-width: 1184px) 48vw, 550px" loading={i === 0 ? 'eager' : 'lazy'} />
       </a>)}
     </div>
     {images.length > 1 && <div className="gallery-controls">
@@ -44,5 +55,20 @@ function Slideshow({ images }: { images: LocationImage[] }) {
       <span role="status" aria-live="polite" aria-atomic="true">{index + 1} / {images.length}</span>
       <button type="button" onClick={() => go(index + 1)} disabled={index === images.length - 1} aria-label="Næste billede"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m10 6 6 6-6 6" /></svg></button>
     </div>}
+    {images.length > 1 && (
+      <div className="gallery-thumbs" role="group" aria-label="Vælg billede">
+        {images.map((photo, i) => (
+          <button
+            key={photo.src}
+            type="button"
+            aria-label={`Vis billede ${i + 1}: ${photo.alt}`}
+            aria-current={index === i ? 'true' : undefined}
+            onClick={() => go(i)}
+          >
+            <Image src={photo.src} alt="" width={photo.width} height={photo.height} sizes="130px" />
+          </button>
+        ))}
+      </div>
+    )}
   </div>;
 }
