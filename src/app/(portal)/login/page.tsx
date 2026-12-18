@@ -37,7 +37,7 @@ export default async function Login({ searchParams }: { searchParams: Promise<{ 
         <div className="portal-entry-card-heading"><h2>Log ind</h2></div>
         <p>Administrér din gårdbutik.</p>
         <div className="portal-entry-login-form">
-          <LoginForm configured={configured} initialMode="login" linkError={error} />
+          <LoginForm configured={configured} initialMode={requestedMode==="reset" || error==="browser" ? "reset" : "login"} linkError={error} />
         </div>
       </article>
       <article className="portal-card portal-entry-option">

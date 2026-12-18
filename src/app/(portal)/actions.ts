@@ -1,4 +1,5 @@
 "use server";
+import { createClient } from "@supabase/supabase-js";
 import { z } from "zod";
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
@@ -59,7 +60,7 @@ export async function requestPasswordReset(_state: FormResult, form: FormData): 
   if (!authConfigured()) return {error:"Login er endnu ikke tilsluttet."};
   const email=z.email().safeParse(String(form.get("email") || "").trim());
   if(!email.success) return {error:"Skriv en gyldig e-mailadresse."};
-  const client=await portalClient();
+  const client=recoveryClient();
   const {error}=await client.auth.resetPasswordForEmail(email.data,{redirectTo:portalOrigin()+"/auth/password"});
   if (error) {
     console.warn("Password reset request failed", {status:error.status, code:error.code});
@@ -73,21 +74,32 @@ export async function requestPasswordReset(_state: FormResult, form: FormData): 
   }
   return {success:"Hvis adressen har en konto, modtager du en mail. Brug linket i den nyeste mail til at vælge et nyt kodeord."};
 }
-// Only a deliberate form submission can redeem the email token.
+// Keep recovery separate from the current browser session, including on shared devices.
+function recoveryClient() {
+  return createClient(process.env.SUPABASE_URL!, process.env.SUPABASE_PUBLISHABLE_KEY!, {
+    auth: { flowType: "implicit", persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+  });
+}
+
 export async function confirmRecovery(_state: FormResult, form: FormData): Promise<FormResult> {
-  const hash = form.get("token_hash");
-  if (typeof hash !== "string" || !/^[a-zA-Z0-9_-]{32,256}$/.test(hash)) {
-    return {error:"Linket er ufuldstændigt. Bestil et nyt via Glemt kodeord."};
-  }
   if (!authConfigured()) return {error:"Login er midlertidigt utilgængeligt."};
-  const client = await portalClient();
-  const {error} = await client.auth.verifyOtp({type:"recovery", token_hash: hash});
-  if (error) {
-    return {error: error.code === "otp_expired"
-      ? "Linket er udløbet eller allerede brugt. Bestil et nyt via Glemt kodeord."
-      : "Vi kunne ikke bekræfte linket. Prøv igen, eller bestil et nyt via Glemt kodeord."};
-  }
-  redirect("/min-gaard/oplysninger#kodeord");
+  const password=passwordSchema.safeParse(form.get("password"));
+  if(!password.success) return {error:"Brug et kodeord på 10–128 tegn."};
+  if(password.data!==form.get("confirmPassword")) return {error:"De to kodeord er ikke ens."};
+  const client=recoveryClient();
+  const hash=String(form.get("recovery") || "");
+  const access_token=String(form.get("access_token") || "");
+  const refresh_token=String(form.get("refresh_token") || "");
+  const invalid={error:"Linket er udløbet eller allerede brugt. Få et nyt link, og åbn den nyeste mail."};
+  if(!hash && (!access_token || !refresh_token)) return invalid;
+  const auth = hash
+    ? await client.auth.verifyOtp({type:"recovery", token_hash:hash})
+    : await client.auth.setSession({access_token,refresh_token});
+  if(auth.error || !auth.data.session) return invalid;
+  const {error}=await client.auth.updateUser({password:password.data});
+  if(error) return {error:error.code==="same_password" ? "Vælg et andet kodeord end dit nuværende." : "Kodeordet kunne ikke gemmes. Få et nyt link, og prøv igen."};
+  await client.auth.signOut({scope:"local"});
+  return {success:"Dit kodeord er gemt."};
 }
 export async function setPassword(_state: FormResult, form: FormData): Promise<FormResult> {
   const {client}=await requireUser();

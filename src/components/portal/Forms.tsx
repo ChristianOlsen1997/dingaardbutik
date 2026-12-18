@@ -105,7 +105,7 @@ export function ActionForm({
 }
 export function LoginForm({ configured, initialMode = "login", farms = [], linkError }: {
   configured: boolean;
-  initialMode?: "login" | "signup";
+  initialMode?: "login" | "signup" | "reset";
   linkError?: string;
   farms?: ClaimableFarm[];
 }) {
@@ -115,8 +115,8 @@ export function LoginForm({ configured, initialMode = "login", farms = [], linkE
   if(!configured) return <p>Login åbner snart.</p>;
   return <>
     {showLinkError && <p role="alert" className="portal-message error">{linkError === "browser"
-      ? "Vi kunne ikke knytte linket til din seneste bestilling. Brug Glemt kodeord for at få et nyt link."
-      : "Linket kunne ikke bekræftes. Brug den nyeste mail, eller bestil et nyt link via Glemt kodeord."}</p>}
+      ? "Dette link til nulstilling af kodeord virker ikke i denne browser. Få et nyt link nedenfor."
+      : "Linket kunne ikke bekræftes. Åbn din nyeste mail, eller få et nyt link."}</p>}
     <ActionForm key={mode} action={mode==="login"?passwordLogin:mode==="signup"?passwordSignup:requestPasswordReset}>
       {mode==="signup" && <>
         <FarmChoice value={farmType} onChange={setFarmType} />
