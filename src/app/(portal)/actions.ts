@@ -4,6 +4,7 @@ import { z } from "zod";
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import sharp from "sharp";
+import { notifyApproval } from "@/lib/portal/approval-mail";
 import { resolveProfileAddress, mapPosition, type ProfileLocation } from "@/lib/portal/address";
 import {
   authConfigured,
@@ -12,7 +13,7 @@ import {
   requireAdmin,
   requireFarm,
 } from "@/lib/portal/auth";
-export type FormResult = { error?: string; success?: string };
+export type FormResult = { error?: string; success?: string; notice?: string };
 const errorText = (error: { message: string } | null) =>
   error?.message || "Noget gik galt. Prøv igen.";
 const passwordSchema = z.string().min(10).max(128);
@@ -196,7 +197,9 @@ export async function reviewNewFarm(_state: FormResult, form: FormData): Promise
   revalidatePath("/admin"); revalidatePath("/min-gaard"); revalidatePath("/login");
   revalidatePath("/gaardbutikker/[region]","page"); revalidatePath("/sitemap.xml");
   if (id) refreshFarm(id);
-  return {success:d.decision === "approve" ? "Gårdbutikken er oprettet, og ejeren har fået adgang. Profilen er tilgængelig på hjemmesiden og i appen." : "Ansøgningen er afvist. Beskeden vises i ansøgerens panel."};
+  if (d.decision === "reject") return {success:"Ansøgningen er afvist. Beskeden vises i ansøgerens panel."};
+  const mail = await notifyApproval(client, "farm_submissions", d.submission);
+  return {success:"Gårdbutikken er oprettet.", notice:"Gårdbutikken er oprettet. " + mail};
 }
 export async function reviewClaim(
   _state: FormResult,
@@ -220,7 +223,9 @@ export async function reviewClaim(
   });
   if (error) return { error: errorText(error) };
   revalidatePath("/admin");
-  return { success: "Ansøgningen er behandlet." };
+  if (parsed.data.decision === "reject") return { success: "Ansøgningen er afvist." };
+  const mail = await notifyApproval(client, "farm_claims", parsed.data.claim);
+  return { success: "Adgang godkendt.", notice: "Adgang godkendt. " + mail };
 }
 export async function revokeAccess(
   _state: FormResult,

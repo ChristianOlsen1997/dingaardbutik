@@ -3,6 +3,7 @@ import { AdminOverview, type ViewCounts } from "@/components/portal/AdminOvervie
 import { requireAdmin } from "@/lib/portal/auth";
 import { PortalNav } from "@/components/portal/PortalNav";
 import { ActionForm, Submit } from "@/components/portal/Forms";
+import { approvalMailEnabled } from "@/lib/portal/approval-mail";
 import { reviewClaim } from "../actions";
 const formatDate = new Intl.DateTimeFormat("da-DK", { dateStyle: "medium", timeZone: "Europe/Copenhagen" }).format;
 
@@ -47,7 +48,8 @@ export default async function Admin() {
         ) : <section>
           <h2>Afventer godkendelse</h2>
           {(pending.length > 0 || pendingNew.length > 0) &&
-            <p>Kontrollér ejerskab via gårdens kendte kontaktoplysninger, før du godkender en ansøgning.</p>}
+            <p>Kontrollér ejerskab via gårdens kendte kontaktoplysninger, før du godkender en ansøgning.{" "}
+              {approvalMailEnabled() ? "Ved godkendelse får ansøgeren automatisk en mail." : "Automatisk mail ved godkendelse er slået fra."}</p>}
           {!pending.length && !pendingNew.length && (
             <section className="portal-card portal-empty">
               <h3>Du er helt med</h3>

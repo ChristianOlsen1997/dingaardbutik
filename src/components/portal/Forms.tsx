@@ -65,7 +65,8 @@ export function ActionForm({
   const [state, dispatch, pending] = useActionState(async (previous: FormResult, form: FormData) => {
     const result = await action(previous, form);
     // Notify after the database confirms success, even if revalidation remounts this form.
-    if (result.success && !result.error && successNotice) notify(successNotice);
+    const notice = result.notice || successNotice;
+    if (result.success && !result.error && notice) notify(notice);
     return result;
   }, {});
   const ref = useRef<HTMLFormElement>(null);
