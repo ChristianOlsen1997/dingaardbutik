@@ -4,6 +4,8 @@ import { requireAdmin } from "@/lib/portal/auth";
 import { PortalNav } from "@/components/portal/PortalNav";
 import { ActionForm, Submit } from "@/components/portal/Forms";
 import { reviewClaim } from "../actions";
+const formatDate = new Intl.DateTimeFormat("da-DK", { dateStyle: "medium", timeZone: "Europe/Copenhagen" }).format;
+
 export default async function Admin() {
   const { client, user } = await requireAdmin();
   async function getViews(preview: boolean): Promise<ViewCounts[] | null> {
@@ -111,14 +113,41 @@ export default async function Admin() {
           </div>
           <details className="portal-card portal-history">
             <summary>Behandlede ansøgninger</summary>
-            {submissions.data?.filter(c => c.status !== "pending").map(c => <p key={c.id}>{c.name} · {c.contact_email} · {c.status === "approved" ? "Oprettet" : "Afvist"}</p>)}
-            {claims.data
-              ?.filter((c) => c.status !== "pending")
-              .map((c) => (
-                <p key={c.id}>
-                  {lookup.get(c.farm_id)?.name || c.farm_id} · {c.contact_email}{" "}
-                  · {c.status === "approved" ? "Godkendt" : "Afvist"}
-                </p>
+            {[
+              ...(submissions.data ?? []).map(c => ({
+                ...c, isNew: true,
+                addressLine: [c.address, c.postal_code, c.city].join(" "),
+              })),
+              ...(claims.data ?? []).map(c => {
+                const farm = lookup.get(c.farm_id);
+                return {
+                  ...c, isNew: false, name: farm?.name || c.farm_id,
+                  addressLine: [farm?.address, farm?.postal_code, farm?.city].filter(Boolean).join(" "),
+                  website_url: null, intro: null, region_id: null,
+                };
+              }),
+            ].filter(c => c.status !== "pending")
+              .sort((a, b) => Date.parse(b.reviewed_at || b.created_at) - Date.parse(a.reviewed_at || a.created_at))
+              .map(c => (
+                <details key={c.id} className="portal-review">
+                  <summary>
+                    <strong>{c.name}</strong> · {c.status === "approved" ? (c.isNew ? "Oprettet" : "Godkendt") : "Afvist"}
+                    {c.reviewed_at && <> · {formatDate(Date.parse(c.reviewed_at))}</>}
+                    <span>{c.contact_name} · {c.contact_email}</span>
+                  </summary>
+                  <dl className="portal-contact">
+                    <dt>Ansøgning</dt><dd>{c.isNew ? "Ny gårdbutik" : "Ejeradgang"} · {formatDate(Date.parse(c.created_at))}</dd>
+                    <dt>Ansøger</dt><dd>{c.contact_name}</dd>
+                    <dt>E-mail</dt><dd><a href={"mailto:" + c.contact_email}>{c.contact_email}</a></dd>
+                    <dt>Telefon</dt><dd>{c.phone}</dd>
+                    {c.addressLine && <><dt>Adresse</dt><dd>{c.addressLine}</dd></>}
+                    {c.region_id && <><dt>Region</dt><dd>{c.region_id}</dd></>}
+                    {c.website_url && <><dt>Hjemmeside</dt><dd>{c.website_url}</dd></>}
+                    {c.intro && <><dt>Beskrivelse</dt><dd>{c.intro}</dd></>}
+                    <dt>Tilknytning</dt><dd>{c.evidence}</dd>
+                    {c.review_note && <><dt>Besked til ansøger</dt><dd>{c.review_note}</dd></>}
+                  </dl>
+                </details>
               ))}
           </details>
         </section>}

@@ -420,9 +420,33 @@
 .portal-history {
   margin-top: 24px;
 }
-.portal-history p {
-  font-size: 0.8rem;
-  margin: 12px 0;
+.portal-history .portal-review {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  overflow-wrap: anywhere;
+}
+.portal-review summary span {
+  display: block;
+  margin-top: 5px;
+  line-height: 1.5;
+}
+.portal-review .portal-contact {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  padding: 16px;
+  border-radius: 10px;
+  background: var(--paper);
+}
+.portal-review dd {
+  white-space: pre-wrap;
+}
+@media (max-width: 560px) {
+  .portal-review .portal-contact {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+  .portal-review dd {
+    margin-bottom: 10px;
+  }
 }
 .portal-editor {
   display: grid;
