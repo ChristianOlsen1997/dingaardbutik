@@ -9,7 +9,9 @@ select pg_temp.assert_true(not has_function_privilege('anon','public.save_farm_p
 select set_config('request.jwt.claim.sub','40000000-0000-4000-8000-000000000002',true);
 set local role authenticated;
 select pg_temp.expect_error($q$select public.save_farm_profile_details('profile-details-test','No access test','{}','','','',null,'{}',null)$q$,'Du har ikke adgang');
+select pg_temp.expect_error($q$select public.save_profile_with_assortment('profile-details-test','No access test','{}','','','',null,'{}',null,'{}','{}')$q$,'Du har ikke adgang');
 select set_config('request.jwt.claim.sub','40000000-0000-4000-8000-000000000001',true);
+select pg_temp.expect_error($q$select public.save_profile_with_assortment('profile-details-test','Invalid category','{}','','','',null,'{}',null,'{invalid}','{}')$q$,'varekategorier');
 select pg_temp.expect_error($q$select public.save_farm_profile_details('profile-details-test','Bad filter data','{}','','','',null,'{"organic":null}',null)$q$,'produktionsfiltre');
 do $$declare production jsonb:='{"organic":{"enabled":true,"note":"Vores æg er økologiske og omfattet af økologikontrol."},"grass_fed":{"enabled":true,"note":"Eksisterende tekst om græsfodring."},"spray_free":{"enabled":false,"note":""}}'; original timestamptz; location jsonb:='{"address":"Nyvej 8","postal_code":"9500","city":"Hobro","region_id":"nordjylland","latitude":56.64,"longitude":9.79,"legacy_map_position":{"x":264,"y":300}}';
 begin
@@ -17,7 +19,8 @@ begin
  perform pg_temp.expect_error(format('select public.save_farm_profile_details(%L,%L,%L,%L,%L,%L,%L,%L,null)','profile-details-test','Missing explanation','{}','','','',original,jsonb_set(production,'{organic,note}','""')),'20–1500');
  perform pg_temp.expect_error(format('select public.save_farm_profile_details(%L,%L,%L,%L,%L,%L,%L,%L,%L)','profile-details-test','Bad address update','{}','','','',original,production,jsonb_set(location,'{latitude}','0')),'Danmark');
  perform pg_temp.assert_true((select intro='Original profile' from public.farm_content fc where farm_id='profile-details-test'),'invalid address cannot partially save text or filters');
- perform public.save_farm_profile_details('profile-details-test','New owner description',array['Owner story'],'12345678','','',original,production,location);
+ perform public.save_profile_with_assortment('profile-details-test','New owner description',array['Owner story'],'12345678','','',original,production,location,array['aeg'],array['Blomster']);
+ perform pg_temp.assert_true((select owner_assortment='{"categories":["aeg"],"specialties":["Blomster"]}'::jsonb from public.farms where id='profile-details-test'),'owner assortment saved with profile');
  perform pg_temp.assert_true((select fc.production->'organic'->>'status'='source-confirmed' and fc.production->'spray_free'='null'::jsonb from public.farm_content fc where farm_id='profile-details-test'),'organic never implicitly enables spray-free');
  perform pg_temp.assert_true((select fc.production->'grass_fed'->>'source_url'='https://example.com/evidence' and fc.production->'grass_fed'->>'checked_at'='2026-11-30' from public.farm_content fc where farm_id='profile-details-test'),'unchanged scraped evidence retained');
  perform pg_temp.assert_true((select fc.production->'organic'->>'source_kind'='owner-provided' and fc.production->'organic'->>'source_url' is null from public.farm_content fc where farm_id='profile-details-test'),'owner edits do not inherit misleading source attribution');

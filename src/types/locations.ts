@@ -6,6 +6,7 @@ export type MapPosition = {
 };
 
 export type Location = {
+  owner_assortment?: import("../../shared/assortment").OwnerAssortment | null;
   premium?: boolean;
   products?: import('../../shared/products').FarmProduct[];
   productSearchText?: string;
@@ -29,6 +30,7 @@ export type Location = {
 };
 
 export type OnlineShop = {
+  owner_assortment?: import("../../shared/assortment").OwnerAssortment | null;
   premium?: boolean;
   products?: import('../../shared/products').FarmProduct[];
   productSearchText?: string;

@@ -2,6 +2,8 @@ import { ImageEditor } from "@/components/portal/ImageEditor";
 import { LogoEditor } from "@/components/portal/LogoEditor";
 import { farmLogo } from "@/lib/farm-logo";
 import { PortalProfileLink } from "@/components/portal/PortalPageLinks";
+import { AssortmentFields } from "@/components/portal/AssortmentFields";
+import { assortmentForEditor, productCategoryIds } from "../../../../../shared/assortment";
 import { ProductionFields } from "@/components/portal/ProductionFields";
 import { productionForEditor } from "../../../../../shared/production";
 import { RegionField } from "@/components/portal/RegionField";
@@ -18,7 +20,7 @@ export default async function EditFarm({
   const { id } = await params;
   const { client, user } = await requireFarm(id);
   const [farmResult, contentResult, imagesResult, admin, imageLimit] = await Promise.all([
-    client.from("farms").select("*").eq("id", id).single(),
+    client.from("farms").select("*,farm_products(name,category_ids,is_available)").eq("id", id).single(),
     client
       .from("farm_content")
       .select("intro,paragraphs,production,updated_at")
@@ -90,6 +92,10 @@ export default async function EditFarm({
                   Brug en tom linje mellem afsnit.
                 </span>
               </label>
+              <AssortmentFields
+                initial={assortmentForEditor(farm)}
+                automatic={farm.farm_products.filter((p: { is_available: boolean }) => p.is_available).flatMap(productCategoryIds)}
+              />
               {farm.kind === "farm" && <div className="portal-profile-address">
                 <h3>Besøgsadresse</h3>
                 <label>Vej og husnummer<input name="address" autoComplete="street-address" defaultValue={farm.address || ""} minLength={3} maxLength={200} required /></label>

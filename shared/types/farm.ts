@@ -1,6 +1,7 @@
 /** Shared discovery contract. Existing web rendering remains unchanged. */
 export type FarmRegion = "nordjylland" | "midtjylland" | "syddanmark" | "sjaelland" | "hovedstaden" | "bornholm";
 export interface Farm {
+  owner_assortment?: import("../assortment").OwnerAssortment | null;
   premium_status?: boolean;
   farm_products?: import("../products").FarmProduct[];
   product_search_text?: string;

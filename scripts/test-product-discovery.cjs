@@ -87,3 +87,25 @@ assert(matchedIds('', 'oksekoed').includes('rosenbeck'));
 assert(matchedIds('Rosenbeck oksekød', 'oksekoed', 'nordjylland').includes('rosenbeck'));
 assert(!matchedIds('', 'oksekoed', 'midtjylland').includes('rosenbeck'));
 console.log('PASS: directory filters, free text, specialties and regional beef search.');
+
+// The same persisted owner selection is consumed by the web and native records.
+const {assortmentLabels,assortmentForEditor,parseSpecialties}=require('../shared/assortment.ts');
+const {applyPublicProfile}=require('../src/lib/public-profiles.ts');
+const editorialFarm=fixture('birkemosehus',[]);
+assert(assortmentForEditor(editorialFarm).specialties.includes('Uld'));
+const selection={categories:['aeg'],specialties:parseSpecialties('Havtornsirup, Havtornsirup\nVagtelæg')};
+const appFarm={...editorialFarm,owner_assortment:selection};
+const webFarm=applyPublicProfile(editorialFarm,{ownerUpdated:true,products:[],owner_assortment:selection});
+for(const record of [appFarm,webFarm]){
+  assert.deepEqual(assortmentLabels(record),['Æg','Havtornsirup','Vagtelæg']);
+  assert(matchesFarmQuery(record,'',false,'aeg'));
+  assert(matchesFarmQuery(record,'havtornsirup'));
+  assert(!matchesFarmQuery(record,'oksekød'));
+  assert(!matchesFarmQuery(record,'uld'));
+  assert(!matchesFarmQuery(record,'æg',true));
+  assert.deepEqual(assortmentLabels({...record,owner_assortment:{categories:[],specialties:[]}}),[]);
+}
+assert.equal(findFarms([appFarm],'havtornsirup').length,1);
+assert.equal(searchLocations([webFarm],'havtornsirup').matches.length,1);
+assert(farmAssortment({...appFarm,farm_products:[product('ost',false)]}).some(item=>item.id==='ost'));
+console.log('PASS: owner assortment overrides, removals, free text, live products and web/app discovery');

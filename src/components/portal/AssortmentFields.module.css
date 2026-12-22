@@ -1,0 +1,21 @@
+.picker, .preview {
+  padding: 14px;
+  border: 1px solid #dfdccf;
+  border-radius: 12px;
+  background: #faf9f3;
+  font-size: 13px;
+}
+.picker summary, .picker legend { font-weight: 600; }
+.picker legend { margin: 14px 0 7px; }
+.picker fieldset :global(.portal-category-options) label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 7px;
+  margin: 0;
+  font-size: 13px;
+  min-height: 38px;
+}
+.picker input[type="checkbox"] { width: 16px; height: 16px; margin: 0; accent-color: var(--forest); }
+.preview ul { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+.preview li { background: #e5eddf; padding: 5px 9px; border-radius: 7px; overflow-wrap: anywhere; }

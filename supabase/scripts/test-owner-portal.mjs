@@ -44,6 +44,7 @@ try {
  if(await snapshots()!==snapshot)throw new Error('Region migration changed unrelated profile fields');
  await db.exec(migration);
  if(await snapshots()!==snapshot)throw new Error('Region migration replay changed unrelated profile fields');
+ await db.exec(await readFile('supabase/migrations/20261222190000_owner_assortment.sql','utf8'));
  const bornholm=await db.exec(await readFile('supabase/tests/bornholm-region.sql','utf8'));
  for(const result of bornholm)for(const row of result.rows)if(row.test_result)console.log(row.test_result);
  await db.exec("delete from public.farms where id like 'region-migration-%';");

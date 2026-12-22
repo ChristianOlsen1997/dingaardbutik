@@ -4,6 +4,8 @@ import { z } from "zod";
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import sharp from "sharp";
+import { parseSpecialties } from "../../../shared/assortment";
+import { productCategories } from "../../../shared/products";
 import { notifyApproval } from "@/lib/portal/approval-mail";
 import { resolveProfileAddress, mapPosition, type ProfileLocation } from "@/lib/portal/address";
 import {
@@ -290,7 +292,23 @@ export async function saveProfile(
       location = { address: a.address, postal_code: a.postal, city: a.city, region_id: a.region, latitude: current.latitude, longitude: current.longitude, legacy_map_position: current.legacy_map_position || mapPosition(current.longitude, current.latitude) };
     }
   }
-  const { error } = await client.rpc("save_farm_profile_details", {
+  const categories = new Set(form.getAll("assortmentCategory").map(String));
+  const custom = form.get("assortmentCustom");
+  if (typeof custom !== "string" || custom.length > 3000 ||
+      [...categories].some(id => !productCategories.some(c => c.id === id))) {
+    return { error: "Kontrollér vareudvalget og prøv igen." };
+  }
+  const specialties = parseSpecialties(custom).filter(label => {
+    const known = productCategories.find(c => c.label.toLocaleLowerCase("da") === label.toLocaleLowerCase("da"));
+    if (known) categories.add(known.id);
+    return !known;
+  });
+  if (specialties.length > 40 || specialties.some(label => label.length > 60)) {
+    return { error: "Skriv højst 40 egne varer med maks. 60 tegn pr. vare." };
+  }
+  const { error } = await client.rpc("save_profile_with_assortment", {
+    p_categories: [...categories],
+    p_specialties: specialties,
     p_farm_id: id,
     p_intro: d.intro,
     p_paragraphs: d.story

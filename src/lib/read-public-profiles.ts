@@ -15,7 +15,7 @@ export async function readPublicProfiles(
   for (let offset = 0; ; offset += 500) {
     const query = new URLSearchParams({
       select:
-        "id,name,description,premium_status,kind,address,postal_code,city,region_id,latitude,longitude,logo_path,phone,website_url,opening_hours_note,opening_hours_source_name,opening_hours_source_url,opening_hours_checked_at,farm_opening_hours(farm_id,weekday,status,periods),owner_profile_updated_at,gallery_managed,farm_images(id,url,alt_text,caption,sort_order,width,height),farm_products(id,farm_id,name,price_ore,quantity,unit,image_path,category_ids,is_available,updated_at,is_on_offer,previous_price_ore)",
+        "id,name,description,owner_assortment,premium_status,kind,address,postal_code,city,region_id,latitude,longitude,logo_path,phone,website_url,opening_hours_note,opening_hours_source_name,opening_hours_source_url,opening_hours_checked_at,farm_opening_hours(farm_id,weekday,status,periods),owner_profile_updated_at,gallery_managed,farm_images(id,url,alt_text,caption,sort_order,width,height),farm_products(id,farm_id,name,price_ore,quantity,unit,image_path,category_ids,is_available,updated_at,is_on_offer,previous_price_ore)",
       published: "eq.true",
       order: "id",
       limit: "500",
@@ -29,6 +29,7 @@ export async function readPublicProfiles(
     });
     if (!response.ok) throw new Error("Butiksdata kunne ikke hentes.");
     const rows = (await response.json()) as {
+      owner_assortment: PublicProfile["owner_assortment"];
       id: string; name: string; description: string; premium_status: boolean;
       kind: string; address: string | null; postal_code: string | null; city: string | null;
       region_id: import("@/types/regions").RegionId | null; latitude: number | null; longitude: number | null;
@@ -68,6 +69,7 @@ export async function readPublicProfiles(
         }));
       const hours = openingHoursFor(row);
       result[row.id] = {
+        owner_assortment: row.owner_assortment,
         name:row.name,description:row.description,premium:row.premium_status === true,
         logo: farmLogo(row.id,row.logo_path,url),
         products:(row.farm_products || []).filter(p=>p.is_available),

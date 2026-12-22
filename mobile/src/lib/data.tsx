@@ -1,3 +1,4 @@
+import { AppState } from "react-native";
 import { openingHoursFor } from "../../../shared/opening-hours";
 import { productSearchText } from "../../../shared/products";
 import { loadFarmContent } from "../../../shared/load-farm-content";
@@ -74,17 +75,31 @@ export function FarmProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     let active = true;
 
-    loadFarms().then(loaded => {
-      const overrides: Record<string, string> = descriptions;
-      const data = loaded.map(farm => ({
-        ...farm,
-        ...openingHoursFor(farm),
-        description: (!farm.editorial && overrides[farm.id]) || farm.description,
-      }));
-      if (active) { setFarms(data); setError(null); } })
-      .catch(e => { if (active) setError(e instanceof Error ? e.message : "Der opstod en fejl."); })
-      .finally(() => { if (active) setLoading(false); });
-    return () => { active = false; };
+    let pending = false;
+    let lastRefresh = 0;
+    function refresh(background = false) {
+      if (pending || (background && (localData || Date.now() - lastRefresh < 60000))) return;
+      pending = true;
+      lastRefresh = Date.now();
+      void loadFarms().then(loaded => {
+        const overrides: Record<string, string> = descriptions;
+        const data = loaded.map(farm => ({
+          ...farm,
+          ...openingHoursFor(farm),
+          description: (!farm.editorial && overrides[farm.id]) || farm.description,
+        }));
+        if (active) { setFarms(data); setError(null); } })
+        .catch(e => { if (active && !background) setError(e instanceof Error ? e.message : "Der opstod en fejl."); })
+        .finally(() => { pending = false; if (active) setLoading(false); });
+    }
+    refresh();
+    const subscription = AppState.addEventListener("change", state => {
+      if (state === "active") refresh(true);
+    });
+    const timer = setInterval(() => {
+      if (AppState.currentState === "active") refresh(true);
+    }, 300000);
+    return () => { active = false; subscription.remove(); clearInterval(timer); };
   }, [attempt]);
   return <Context.Provider value={{ sprayFreeOnly, setSprayFreeOnly, grassFedOnly, setGrassFedOnly, filtersActive, clearFilters, organicOnly, setOrganicOnly, farms, loading, error, reload: () => { setLoading(true); setError(null); setAttempt(n => n + 1); } }}>{children}</Context.Provider>;
 }

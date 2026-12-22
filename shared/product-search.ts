@@ -70,7 +70,11 @@ export function createFarmMatcher(query: string, offersOnly = false, category?: 
     const ids = categories.map(c => c.id);
     // Some shops sell meat outside the named categories, e.g. bison or rabbit.
     if (farmSpecialties(farm).some(label => label.toLowerCase().endsWith("kød"))) ids.push("koed");
-    return matchesCategories(ids, text, requirements) && words.every(word => textHas(text, word));
+    // Historical descriptions can mention goods the owner has removed.
+    const goods = farm.owner_assortment
+      ? normalize([...farmSpecialties(farm), ...availableProducts(farm).map(p => p.name)].join(" "))
+      : text;
+    return matchesCategories(ids, goods, requirements) && words.every(word => textHas(text, word));
   };
 }
 

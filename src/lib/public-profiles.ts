@@ -3,6 +3,7 @@ import type { Location } from "@/types/locations";
 import { productSearchText, type FarmProduct } from "../../shared/products";
 import type { LocationImage } from "../../shared/location-media";
 export type PublicProfile = {
+  owner_assortment?: import("../../shared/assortment").OwnerAssortment | null;
   ownerUpdated: boolean;
   premium?: boolean;
   name?: string;
@@ -31,7 +32,7 @@ export function applyPublicProfile<T extends { id: string }>(
     };
   }
   const products=profile.products || [];
-  const withProducts={...farm, premium:profile.premium === true, products, productSearchText:productSearchText(products), productCategoryIds:[...new Set(products.filter(p=>p.is_available).flatMap(p=>p.category_ids))]};
+  const withProducts={...farm, owner_assortment:profile.owner_assortment, premium:profile.premium === true, products, productSearchText:productSearchText(products), productCategoryIds:[...new Set(products.filter(p=>p.is_available).flatMap(p=>p.category_ids))]};
   const withHours = {
     ...withProducts,
     openingHoursNote: profile.hours || undefined,
