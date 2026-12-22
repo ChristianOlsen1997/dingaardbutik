@@ -30,6 +30,21 @@ export default async function Admin() {
   const pending = claims.data?.filter((c) => c.status === "pending") || [];
   const pendingNew = submissions.data?.filter(c => c.status === "pending") || [];
   const lookup = new Map((farms.data || []).map((f) => [f.id, f]));
+  const history = [
+    ...(submissions.data ?? []).map(c => ({
+      ...c, isNew: true,
+      addressLine: [c.address, c.postal_code, c.city].join(" "),
+    })),
+    ...(claims.data ?? []).map(c => {
+      const farm = lookup.get(c.farm_id);
+      return {
+        ...c, isNew: false, name: farm?.name || c.farm_id,
+        addressLine: [farm?.address, farm?.postal_code, farm?.city].filter(Boolean).join(" "),
+        website_url: null, intro: null, region_id: null,
+      };
+    }),
+  ].filter(c => c.status !== "pending")
+    .sort((a, b) => Date.parse(b.reviewed_at || b.created_at) - Date.parse(a.reviewed_at || a.created_at));
   const claimed = new Set(memberships.data?.map(m => m.farm_id));
   const directory = farms.data?.map(({ id, name, address, city, postal_code, published }) =>
     ({ id, name, address, city, postal_code, published, hasOwner: claimed.has(id) })) ?? null;
@@ -113,45 +128,41 @@ export default async function Admin() {
               );
             })}
           </div>
-          <details className="portal-card portal-history">
-            <summary>Behandlede ansøgninger</summary>
-            {[
-              ...(submissions.data ?? []).map(c => ({
-                ...c, isNew: true,
-                addressLine: [c.address, c.postal_code, c.city].join(" "),
-              })),
-              ...(claims.data ?? []).map(c => {
-                const farm = lookup.get(c.farm_id);
-                return {
-                  ...c, isNew: false, name: farm?.name || c.farm_id,
-                  addressLine: [farm?.address, farm?.postal_code, farm?.city].filter(Boolean).join(" "),
-                  website_url: null, intro: null, region_id: null,
-                };
-              }),
-            ].filter(c => c.status !== "pending")
-              .sort((a, b) => Date.parse(b.reviewed_at || b.created_at) - Date.parse(a.reviewed_at || a.created_at))
-              .map(c => (
-                <details key={c.id} className="portal-review">
-                  <summary>
-                    <strong>{c.name}</strong> · {c.status === "approved" ? (c.isNew ? "Oprettet" : "Godkendt") : "Afvist"}
-                    {c.reviewed_at && <> · {formatDate(Date.parse(c.reviewed_at))}</>}
-                    <span>{c.contact_name} · {c.contact_email}</span>
-                  </summary>
-                  <dl className="portal-contact">
-                    <dt>Ansøgning</dt><dd>{c.isNew ? "Ny gårdbutik" : "Ejeradgang"} · {formatDate(Date.parse(c.created_at))}</dd>
-                    <dt>Ansøger</dt><dd>{c.contact_name}</dd>
-                    <dt>E-mail</dt><dd><a href={"mailto:" + c.contact_email}>{c.contact_email}</a></dd>
-                    <dt>Telefon</dt><dd>{c.phone}</dd>
-                    {c.addressLine && <><dt>Adresse</dt><dd>{c.addressLine}</dd></>}
-                    {c.region_id && <><dt>Region</dt><dd>{c.region_id}</dd></>}
-                    {c.website_url && <><dt>Hjemmeside</dt><dd>{c.website_url}</dd></>}
-                    {c.intro && <><dt>Beskrivelse</dt><dd>{c.intro}</dd></>}
-                    <dt>Tilknytning</dt><dd>{c.evidence}</dd>
-                    {c.review_note && <><dt>Besked til ansøger</dt><dd>{c.review_note}</dd></>}
-                  </dl>
-                </details>
-              ))}
-          </details>
+          {[
+            { status: "approved", title: "Godkendte ansøgninger" },
+            { status: "rejected", title: "Afviste ansøgninger" },
+          ].map(({ status, title }) => {
+            const entries = history.filter(c => c.status === status);
+            return (
+              <details key={status} className="portal-card portal-history">
+                <summary>
+                  {title} <span className={`portal-tag ${status}`}>{entries.length}</span>
+                </summary>
+                {!entries.length && <p>Ingen {title.toLowerCase()} endnu.</p>}
+                {entries.map(c => (
+                  <details key={c.id} className="portal-review">
+                    <summary>
+                      <strong>{c.name}</strong> · {c.status === "approved" ? (c.isNew ? "Oprettet" : "Godkendt") : "Afvist"}
+                      {c.reviewed_at && <> · {formatDate(Date.parse(c.reviewed_at))}</>}
+                      <span>{c.contact_name} · {c.contact_email}</span>
+                    </summary>
+                    <dl className="portal-contact">
+                      <dt>Ansøgning</dt><dd>{c.isNew ? "Ny gårdbutik" : "Ejeradgang"} · {formatDate(Date.parse(c.created_at))}</dd>
+                      <dt>Ansøger</dt><dd>{c.contact_name}</dd>
+                      <dt>E-mail</dt><dd><a href={"mailto:" + c.contact_email}>{c.contact_email}</a></dd>
+                      <dt>Telefon</dt><dd>{c.phone}</dd>
+                      {c.addressLine && <><dt>Adresse</dt><dd>{c.addressLine}</dd></>}
+                      {c.region_id && <><dt>Region</dt><dd>{c.region_id}</dd></>}
+                      {c.website_url && <><dt>Hjemmeside</dt><dd>{c.website_url}</dd></>}
+                      {c.intro && <><dt>Beskrivelse</dt><dd>{c.intro}</dd></>}
+                      <dt>Tilknytning</dt><dd>{c.evidence}</dd>
+                      {c.review_note && <><dt>Besked til ansøger</dt><dd>{c.review_note}</dd></>}
+                    </dl>
+                  </details>
+                ))}
+              </details>
+            );
+          })}
         </section>}
       </AdminOverview>
     </>

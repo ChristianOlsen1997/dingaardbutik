@@ -420,6 +420,10 @@
 .portal-history {
   margin-top: 24px;
 }
+.portal-history > summary .portal-tag {
+  margin: 0 0 0 6px;
+  font-variant-numeric: tabular-nums;
+}
 .portal-history .portal-review {
   border-top: 1px solid var(--line);
   padding-top: 10px;
