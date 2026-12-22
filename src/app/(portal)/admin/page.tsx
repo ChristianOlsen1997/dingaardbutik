@@ -13,7 +13,7 @@ export default async function Admin() {
     const { data, error } = await client.rpc("admin_app_profile_views", { p_preview: preview });
     return error ? null : data;
   }
-  const [claims, memberships, farms, submissions, visits, previewVisits] = await Promise.all([
+  const [claims, memberships, farms, submissions, visits, previewVisits, web] = await Promise.all([
     client
       .from("farm_claims")
       .select("*")
@@ -26,6 +26,7 @@ export default async function Admin() {
     client.from("farm_submissions").select("*").order("created_at",{ascending:false}),
     getViews(false),
     process.env.NODE_ENV === "development" ? getViews(true) : undefined,
+    client.rpc("admin_web_views"),
   ]);
   const pending = claims.data?.filter((c) => c.status === "pending") || [];
   const pendingNew = submissions.data?.filter(c => c.status === "pending") || [];
@@ -56,7 +57,7 @@ export default async function Admin() {
         <PortalNav email={user.email || ""} />
       </div>
       {memberships.error && <p role="alert">Ejeradgange kunne ikke hentes. Genindlæs siden.</p>}
-      <AdminOverview farms={directory} visits={visits} previewVisits={previewVisits}
+      <AdminOverview farms={directory} visits={visits} web={web.error ? null : web.data} previewVisits={previewVisits}
         pending={reviewsUnavailable ? null : pending.length + pendingNew.length}>
         {reviewsUnavailable ? (
           <p role="alert" className="portal-message error">Ansøgningerne kunne ikke hentes. Genindlæs siden.</p>

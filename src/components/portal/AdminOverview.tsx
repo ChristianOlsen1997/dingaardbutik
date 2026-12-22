@@ -27,9 +27,10 @@ const pageSize = 20;
 const number = new Intl.NumberFormat("da-DK");
 const byName = new Intl.Collator("da").compare;
 
-export function AdminOverview({ farms, visits, previewVisits, pending, children }: {
+export function AdminOverview({ farms, visits, web, previewVisits, pending, children }: {
   farms: Farm[] | null;
   visits: ViewCounts[] | null;
+  web: (Omit<ViewCounts, "farm_id"> & { farm_id: string | null })[] | null;
   previewVisits?: ViewCounts[] | null;
   pending: number | null;
   children: ReactNode;
@@ -40,17 +41,31 @@ export function AdminOverview({ farms, visits, previewVisits, pending, children 
   const [limit, setLimit] = useState(pageSize);
   const [preview, setPreview] = useState(false);
   const counts = preview ? previewVisits : visits;
-  const byFarm = new Map(counts?.map(row => [row.farm_id, Number(row[`views_${period}`])]));
-  const total = [...byFarm.values()].reduce((sum, n) => sum + n, 0);
+  const metric = `views_${period}` as const;
+  const appViews = new Map(counts?.map(row => [row.farm_id, Number(row[metric])]));
+  const webViews = new Map(web?.map(row => [row.farm_id, Number(row[metric])]));
+  const sessions = webViews.get(null) ?? 0;
+  webViews.delete(null);
+  const sum = (values: Iterable<number>) => Array.from(values).reduce((a, b) => a + b, 0);
+  const appTotal = sum(appViews.values());
+  const webTotal = sum(webViews.values());
+  const available = !!counts && (preview || !!web);
+  const total = appTotal + (preview ? 0 : webTotal);
+  const metrics = [
+    ["Besøg på hjemmesiden", web && sessions],
+    ["Profilvisninger på hjemmesiden", web && webTotal],
+    ["Profilvisninger i appen", counts && appTotal],
+    ["Profilvisninger i alt", available ? total : null],
+  ] as const;
   const term = search.trim().toLocaleLowerCase("da");
   const rows = (farms ?? []).filter(farm =>
     [farm.name, farm.address, farm.city, farm.postal_code].join(" ").toLocaleLowerCase("da").includes(term)
-  ).map(farm => ({ ...farm, views: byFarm.get(farm.id) ?? 0 }))
+  ).map(farm => ({ ...farm, views: (appViews.get(farm.id) ?? 0) + (preview ? 0 : webViews.get(farm.id) ?? 0) }))
     .sort((a, b) => (panel === "visits" ? b.views - a.views : 0) || byName(a.name, b.name));
 
   const cards = [
     { key: "farms", title: "Gårdbutikker", count: farms?.length },
-    { key: "visits", title: preview ? "Testvisninger" : "Profilvisninger i appen", count: counts ? total : null },
+    { key: "visits", title: preview ? "Testvisninger" : "Profilvisninger i alt", count: available ? total : null },
     { key: "pending", title: "Afventer godkendelse", count: pending },
   ] as const;
   return <div className={s.root}>
@@ -71,22 +86,30 @@ export function AdminOverview({ farms, visits, previewVisits, pending, children 
             aria-pressed={period === days} onClick={() => setPeriod(days)}>{days} dage</button>)}
         </div>
       </div>
+      {!preview && <dl className={s.metrics}>
+        {metrics.map(([label, count]) => <div key={label}>
+          <dt>{label}</dt>
+          <dd>{count == null ? "–" : number.format(count)}</dd>
+        </div>)}
+      </dl>}
       <div className={s.note}>
-        <p>Hver åbning af en gårdbutiks profil i appen tæller én gang. Samme person kan tælle flere gange.</p>
+        <p>{preview ? "Kun testvisninger fra appen." :
+          "I alt er summen af profilåbninger i appen og på hjemmesiden. Samme person kan åbne flere profiler."}</p>
+        {!preview && <p>Hjemmesiden tæller fra 22. december 2026 med samtykke. Et nyt besøg starter i en ny fane eller efter 30 minutter uden sideskift. Appen tæller fra 18. december 2026.</p>}
         {previewVisits !== undefined && <label>
           <input type="checkbox" checked={preview} onChange={e => setPreview(e.target.checked)} />
           Vis kun Expo-test
         </label>}
       </div>
-      {!counts ? <p role="alert" className="portal-message error">Besøgstal kunne ikke hentes. Genindlæs siden for at prøve igen.</p> :
-        total === 0 && <p className={s.empty}>{preview ? "Ingen testvisninger i perioden." : "Der er endnu ingen registrerede visninger i perioden. Tællingen starter med den nye appversion."}</p>}
+      {!available ? <p role="alert" className="portal-message error">Besøgstal kunne ikke hentes. Genindlæs siden for at prøve igen.</p> :
+        total === 0 && <p className={s.empty}>{preview ? "Ingen testvisninger i perioden." : "Der er endnu ingen registrerede profilvisninger i perioden."}</p>}
       {!farms ? <p role="alert">Butikkerne kunne ikke hentes. Prøv at genindlæse siden.</p> : <>
         <input aria-label="Søg blandt gårdbutikker" type="search" value={search}
           placeholder="Søg på gårdbutik, adresse, postnummer eller by"
           onChange={e => { setSearch(e.target.value); setLimit(pageSize); }} />
         <div className={s.labels}>
           <span aria-live="polite">{number.format(rows.length)} {rows.length === 1 ? "gårdbutik" : "gårdbutikker"}</span>
-          <span>Visninger · {period} dage</span>
+          <span>{preview ? "Testvisninger" : "Profilvisninger"} · {period} dage</span>
         </div>
         <ul className={s.rows}>
           {rows.slice(0, limit).map(farm => {
@@ -97,7 +120,12 @@ export function AdminOverview({ farms, visits, previewVisits, pending, children 
                 <span>{[farm.postal_code, farm.city].filter(Boolean).join(" ") || "Onlinebutik"}
                   {!farm.published && " · Skjult"}</span>
               </Link>
-              <strong className={s.views}>{counts ? number.format(farm.views) : "–"}</strong>
+              <div className={s.views}>
+                <strong>{available ? number.format(farm.views) : "–"}</strong>
+                {!preview && <small>
+                  App {counts ? number.format(appViews.get(farm.id) ?? 0) : "–"} · Web {web ? number.format(webViews.get(farm.id) ?? 0) : "–"}
+                </small>}
+              </div>
               <div className={s.actions}>
                 <Link prefetch={false} href={path}>Redigér profil</Link>
                 <Link prefetch={false} href={path + "/produkter"}>Produkter</Link>
